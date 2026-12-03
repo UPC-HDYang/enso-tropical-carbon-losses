@@ -1,0 +1,1508 @@
+{
+ "year": 2023,
+ "note": "post-hoc diagnostic, not pre-specified; design check 3 threshold 1e-5 on global_rel",
+ "max_global_rel": 1.005847525159775e-05,
+ "n_over_1e-5": 1,
+ "worst_per_category": {
+  "BiomassBurn": {
+   "M": 9,
+   "global_rel": 1.005847525159775e-05,
+   "L1_rel": 1.897977074927265e-05,
+   "net_over_gross": 1.0,
+   "global_PgC_yr": 3.202060767615637
+  },
+  "NetTerrExch": {
+   "M": 2,
+   "global_rel": 5.811393445436081e-06,
+   "L1_rel": 2.8681286396425756e-05,
+   "net_over_gross": 0.7674339250360698,
+   "global_PgC_yr": -5.283625015462659
+  },
+  "Ocean": {
+   "M": 9,
+   "global_rel": 4.6720326063972096e-06,
+   "L1_rel": 2.6343964044768106e-05,
+   "net_over_gross": 0.5167948767752032,
+   "global_PgC_yr": -2.064374993074788
+  },
+  "Ship": {
+   "M": 6,
+   "global_rel": 2.7590909839651153e-06,
+   "L1_rel": 2.537132332054585e-05,
+   "net_over_gross": 1.0,
+   "global_PgC_yr": 0.23180095227545972
+  },
+  "Aviation": {
+   "M": 8,
+   "global_rel": 2.3115999541226153e-06,
+   "L1_rel": 1.6570796098263147e-05,
+   "net_over_gross": 1.0,
+   "global_PgC_yr": 0.23394265558006494
+  },
+  "CO2SurfCorr": {
+   "M": 2,
+   "global_rel": 1.4917976692342618e-06,
+   "L1_rel": 5.631850193631277e-06,
+   "net_over_gross": 1.0,
+   "global_PgC_yr": -0.6968216882812206
+  },
+  "BalBiosph": {
+   "M": 8,
+   "global_rel": 1.2155502706925963e-06,
+   "L1_rel": 2.9194914317347114e-06,
+   "net_over_gross": 0.3285500581147117,
+   "global_PgC_yr": -5.487633849612429
+  },
+  "FossilFuel": {
+   "M": 3,
+   "global_rel": 7.573072412604747e-07,
+   "L1_rel": 4.55088977165243e-06,
+   "net_over_gross": 1.0,
+   "global_PgC_yr": 9.983995053941014
+  }
+ },
+ "top10": [
+  {
+   "M": 9,
+   "cat": "BiomassBurn",
+   "global_rel": 1.005847525159775e-05,
+   "global_signed_rel": -1.005847525159775e-05,
+   "global_PgC_yr": 3.202060767615637,
+   "net_over_gross": 1.0,
+   "L1_rel": 1.897977074927265e-05,
+   "top10_share_of_L1": 0.7716967740937705,
+   "max_cell": [
+    58.0,
+    -120.0
+   ],
+   "max_cell_rel": 5.9828394739964617e-05,
+   "n_cells_nonzero": 779
+  },
+  {
+   "M": 2,
+   "cat": "NetTerrExch",
+   "global_rel": 5.811393445436081e-06,
+   "global_signed_rel": 5.811393445436081e-06,
+   "global_PgC_yr": -5.283625015462659,
+   "net_over_gross": 0.7674339250360698,
+   "L1_rel": 2.8681286396425756e-05,
+   "top10_share_of_L1": 0.06938996670897969,
+   "max_cell": [
+    -14.0,
+    35.0
+   ],
+   "max_cell_rel": 5.618402847321304e-05,
+   "n_cells_nonzero": 1016
+  },
+  {
+   "M": 9,
+   "cat": "Ocean",
+   "global_rel": 4.6720326063972096e-06,
+   "global_signed_rel": -4.6720326063972096e-06,
+   "global_PgC_yr": -2.064374993074788,
+   "net_over_gross": 0.5167948767752032,
+   "L1_rel": 2.6343964044768106e-05,
+   "top10_share_of_L1": 0.05535930376713464,
+   "max_cell": [
+    -14.0,
+    -85.0
+   ],
+   "max_cell_rel": 7.11903771887927e-05,
+   "n_cells_nonzero": 1897
+  },
+  {
+   "M": 3,
+   "cat": "NetTerrExch",
+   "global_rel": 3.928208019270123e-06,
+   "global_signed_rel": 3.928208019270123e-06,
+   "global_PgC_yr": -5.283622319491632,
+   "net_over_gross": 0.7674337342231263,
+   "L1_rel": 3.0774535470174156e-05,
+   "top10_share_of_L1": 0.06611006138447788,
+   "max_cell": [
+    -2.0,
+    40.0
+   ],
+   "max_cell_rel": 6.453377622503615e-05,
+   "n_cells_nonzero": 1016
+  },
+  {
+   "M": 4,
+   "cat": "NetTerrExch",
+   "global_rel": 3.928208019270123e-06,
+   "global_signed_rel": 3.928208019270123e-06,
+   "global_PgC_yr": -5.283622319491632,
+   "net_over_gross": 0.7674337342231263,
+   "L1_rel": 3.0774535470174156e-05,
+   "top10_share_of_L1": 0.06611006138447788,
+   "max_cell": [
+    -2.0,
+    40.0
+   ],
+   "max_cell_rel": 6.453377622503615e-05,
+   "n_cells_nonzero": 1016
+  },
+  {
+   "M": 5,
+   "cat": "NetTerrExch",
+   "global_rel": 3.928208019270123e-06,
+   "global_signed_rel": 3.928208019270123e-06,
+   "global_PgC_yr": -5.283622319491632,
+   "net_over_gross": 0.7674337342231263,
+   "L1_rel": 3.0774535470174156e-05,
+   "top10_share_of_L1": 0.06611006138447788,
+   "max_cell": [
+    -2.0,
+    40.0
+   ],
+   "max_cell_rel": 6.453377622503615e-05,
+   "n_cells_nonzero": 1016
+  },
+  {
+   "M": 6,
+   "cat": "NetTerrExch",
+   "global_rel": 3.928208019270123e-06,
+   "global_signed_rel": 3.928208019270123e-06,
+   "global_PgC_yr": -5.283622319491632,
+   "net_over_gross": 0.7674337342231263,
+   "L1_rel": 3.0774535470174156e-05,
+   "top10_share_of_L1": 0.06611006138447788,
+   "max_cell": [
+    -2.0,
+    40.0
+   ],
+   "max_cell_rel": 6.453377622503615e-05,
+   "n_cells_nonzero": 1016
+  },
+  {
+   "M": 8,
+   "cat": "NetTerrExch",
+   "global_rel": 3.928208019270123e-06,
+   "global_signed_rel": 3.928208019270123e-06,
+   "global_PgC_yr": -5.283622319491632,
+   "net_over_gross": 0.7674337342231263,
+   "L1_rel": 3.0774535470174156e-05,
+   "top10_share_of_L1": 0.06611006138447788,
+   "max_cell": [
+    -2.0,
+    40.0
+   ],
+   "max_cell_rel": 6.453377622503615e-05,
+   "n_cells_nonzero": 1016
+  },
+  {
+   "M": 9,
+   "cat": "NetTerrExch",
+   "global_rel": 3.928208019270123e-06,
+   "global_signed_rel": 3.928208019270123e-06,
+   "global_PgC_yr": -5.283622319491632,
+   "net_over_gross": 0.7674337342231263,
+   "L1_rel": 3.0774535470174156e-05,
+   "top10_share_of_L1": 0.06611006138447788,
+   "max_cell": [
+    -2.0,
+    40.0
+   ],
+   "max_cell_rel": 6.453377622503615e-05,
+   "n_cells_nonzero": 1016
+  },
+  {
+   "M": 10,
+   "cat": "NetTerrExch",
+   "global_rel": 3.928208019270123e-06,
+   "global_signed_rel": 3.928208019270123e-06,
+   "global_PgC_yr": -5.283622319491632,
+   "net_over_gross": 0.7674337342231263,
+   "L1_rel": 3.0774535470174156e-05,
+   "top10_share_of_L1": 0.06611006138447788,
+   "max_cell": [
+    -2.0,
+    40.0
+   ],
+   "max_cell_rel": 6.453377622503615e-05,
+   "n_cells_nonzero": 1016
+  }
+ ],
+ "rows": [
+  {
+   "M": 9,
+   "cat": "BiomassBurn",
+   "global_rel": 1.005847525159775e-05,
+   "global_signed_rel": -1.005847525159775e-05,
+   "global_PgC_yr": 3.202060767615637,
+   "net_over_gross": 1.0,
+   "L1_rel": 1.897977074927265e-05,
+   "top10_share_of_L1": 0.7716967740937705,
+   "max_cell": [
+    58.0,
+    -120.0
+   ],
+   "max_cell_rel": 5.9828394739964617e-05,
+   "n_cells_nonzero": 779
+  },
+  {
+   "M": 2,
+   "cat": "NetTerrExch",
+   "global_rel": 5.811393445436081e-06,
+   "global_signed_rel": 5.811393445436081e-06,
+   "global_PgC_yr": -5.283625015462659,
+   "net_over_gross": 0.7674339250360698,
+   "L1_rel": 2.8681286396425756e-05,
+   "top10_share_of_L1": 0.06938996670897969,
+   "max_cell": [
+    -14.0,
+    35.0
+   ],
+   "max_cell_rel": 5.618402847321304e-05,
+   "n_cells_nonzero": 1016
+  },
+  {
+   "M": 9,
+   "cat": "Ocean",
+   "global_rel": 4.6720326063972096e-06,
+   "global_signed_rel": -4.6720326063972096e-06,
+   "global_PgC_yr": -2.064374993074788,
+   "net_over_gross": 0.5167948767752032,
+   "L1_rel": 2.6343964044768106e-05,
+   "top10_share_of_L1": 0.05535930376713464,
+   "max_cell": [
+    -14.0,
+    -85.0
+   ],
+   "max_cell_rel": 7.11903771887927e-05,
+   "n_cells_nonzero": 1897
+  },
+  {
+   "M": 3,
+   "cat": "NetTerrExch",
+   "global_rel": 3.928208019270123e-06,
+   "global_signed_rel": 3.928208019270123e-06,
+   "global_PgC_yr": -5.283622319491632,
+   "net_over_gross": 0.7674337342231263,
+   "L1_rel": 3.0774535470174156e-05,
+   "top10_share_of_L1": 0.06611006138447788,
+   "max_cell": [
+    -2.0,
+    40.0
+   ],
+   "max_cell_rel": 6.453377622503615e-05,
+   "n_cells_nonzero": 1016
+  },
+  {
+   "M": 4,
+   "cat": "NetTerrExch",
+   "global_rel": 3.928208019270123e-06,
+   "global_signed_rel": 3.928208019270123e-06,
+   "global_PgC_yr": -5.283622319491632,
+   "net_over_gross": 0.7674337342231263,
+   "L1_rel": 3.0774535470174156e-05,
+   "top10_share_of_L1": 0.06611006138447788,
+   "max_cell": [
+    -2.0,
+    40.0
+   ],
+   "max_cell_rel": 6.453377622503615e-05,
+   "n_cells_nonzero": 1016
+  },
+  {
+   "M": 5,
+   "cat": "NetTerrExch",
+   "global_rel": 3.928208019270123e-06,
+   "global_signed_rel": 3.928208019270123e-06,
+   "global_PgC_yr": -5.283622319491632,
+   "net_over_gross": 0.7674337342231263,
+   "L1_rel": 3.0774535470174156e-05,
+   "top10_share_of_L1": 0.06611006138447788,
+   "max_cell": [
+    -2.0,
+    40.0
+   ],
+   "max_cell_rel": 6.453377622503615e-05,
+   "n_cells_nonzero": 1016
+  },
+  {
+   "M": 6,
+   "cat": "NetTerrExch",
+   "global_rel": 3.928208019270123e-06,
+   "global_signed_rel": 3.928208019270123e-06,
+   "global_PgC_yr": -5.283622319491632,
+   "net_over_gross": 0.7674337342231263,
+   "L1_rel": 3.0774535470174156e-05,
+   "top10_share_of_L1": 0.06611006138447788,
+   "max_cell": [
+    -2.0,
+    40.0
+   ],
+   "max_cell_rel": 6.453377622503615e-05,
+   "n_cells_nonzero": 1016
+  },
+  {
+   "M": 8,
+   "cat": "NetTerrExch",
+   "global_rel": 3.928208019270123e-06,
+   "global_signed_rel": 3.928208019270123e-06,
+   "global_PgC_yr": -5.283622319491632,
+   "net_over_gross": 0.7674337342231263,
+   "L1_rel": 3.0774535470174156e-05,
+   "top10_share_of_L1": 0.06611006138447788,
+   "max_cell": [
+    -2.0,
+    40.0
+   ],
+   "max_cell_rel": 6.453377622503615e-05,
+   "n_cells_nonzero": 1016
+  },
+  {
+   "M": 9,
+   "cat": "NetTerrExch",
+   "global_rel": 3.928208019270123e-06,
+   "global_signed_rel": 3.928208019270123e-06,
+   "global_PgC_yr": -5.283622319491632,
+   "net_over_gross": 0.7674337342231263,
+   "L1_rel": 3.0774535470174156e-05,
+   "top10_share_of_L1": 0.06611006138447788,
+   "max_cell": [
+    -2.0,
+    40.0
+   ],
+   "max_cell_rel": 6.453377622503615e-05,
+   "n_cells_nonzero": 1016
+  },
+  {
+   "M": 10,
+   "cat": "NetTerrExch",
+   "global_rel": 3.928208019270123e-06,
+   "global_signed_rel": 3.928208019270123e-06,
+   "global_PgC_yr": -5.283622319491632,
+   "net_over_gross": 0.7674337342231263,
+   "L1_rel": 3.0774535470174156e-05,
+   "top10_share_of_L1": 0.06611006138447788,
+   "max_cell": [
+    -2.0,
+    40.0
+   ],
+   "max_cell_rel": 6.453377622503615e-05,
+   "n_cells_nonzero": 1016
+  },
+  {
+   "M": 11,
+   "cat": "NetTerrExch",
+   "global_rel": 3.928208019270123e-06,
+   "global_signed_rel": 3.928208019270123e-06,
+   "global_PgC_yr": -5.283622319491632,
+   "net_over_gross": 0.7674337342231263,
+   "L1_rel": 3.0774535470174156e-05,
+   "top10_share_of_L1": 0.06611006138447788,
+   "max_cell": [
+    -2.0,
+    40.0
+   ],
+   "max_cell_rel": 6.453377622503615e-05,
+   "n_cells_nonzero": 1016
+  },
+  {
+   "M": 6,
+   "cat": "Ship",
+   "global_rel": 2.7590909839651153e-06,
+   "global_signed_rel": -2.7590909839651153e-06,
+   "global_PgC_yr": 0.23180095227545972,
+   "net_over_gross": 1.0,
+   "L1_rel": 2.537132332054585e-05,
+   "top10_share_of_L1": 0.08428609646464454,
+   "max_cell": [
+    6.0,
+    95.0
+   ],
+   "max_cell_rel": 5.8652015968430754e-05,
+   "n_cells_nonzero": 2444
+  },
+  {
+   "M": 4,
+   "cat": "Ocean",
+   "global_rel": 2.738284772743258e-06,
+   "global_signed_rel": 2.738284772743258e-06,
+   "global_PgC_yr": -2.7303180218280194,
+   "net_over_gross": 0.6465149040563246,
+   "L1_rel": 2.8739261753411383e-05,
+   "top10_share_of_L1": 0.04414725895307079,
+   "max_cell": [
+    34.0,
+    150.0
+   ],
+   "max_cell_rel": 6.940992218640848e-05,
+   "n_cells_nonzero": 1897
+  },
+  {
+   "M": 2,
+   "cat": "BiomassBurn",
+   "global_rel": 2.6942860798999816e-06,
+   "global_signed_rel": -2.6942860798999816e-06,
+   "global_PgC_yr": 1.2316212170431833,
+   "net_over_gross": 1.0,
+   "L1_rel": 9.240424600675884e-06,
+   "top10_share_of_L1": 0.6299276142805565,
+   "max_cell": [
+    14.0,
+    105.0
+   ],
+   "max_cell_rel": 1.9993918293941576e-05,
+   "n_cells_nonzero": 678
+  },
+  {
+   "M": 7,
+   "cat": "BiomassBurn",
+   "global_rel": 2.449692403092634e-06,
+   "global_signed_rel": -2.449692403092634e-06,
+   "global_PgC_yr": 4.102647791308981,
+   "net_over_gross": 1.0,
+   "L1_rel": 1.0573765963387694e-05,
+   "top10_share_of_L1": 0.43138595921533296,
+   "max_cell": [
+    58.0,
+    -115.0
+   ],
+   "max_cell_rel": 1.8076113014926652e-05,
+   "n_cells_nonzero": 859
+  },
+  {
+   "M": 7,
+   "cat": "Ship",
+   "global_rel": 2.432944513687365e-06,
+   "global_signed_rel": -2.432944513687365e-06,
+   "global_PgC_yr": 0.24140510747165936,
+   "net_over_gross": 1.0,
+   "L1_rel": 2.8076730062708055e-05,
+   "top10_share_of_L1": 0.09694288693247394,
+   "max_cell": [
+    6.0,
+    80.0
+   ],
+   "max_cell_rel": 6.188890547296634e-05,
+   "n_cells_nonzero": 2444
+  },
+  {
+   "M": 7,
+   "cat": "NetTerrExch",
+   "global_rel": 2.423220921070437e-06,
+   "global_signed_rel": 2.423220921070437e-06,
+   "global_PgC_yr": -5.283620382078229,
+   "net_over_gross": 0.7674336222230599,
+   "L1_rel": 3.1426725880475384e-05,
+   "top10_share_of_L1": 0.062431754180570835,
+   "max_cell": [
+    -2.0,
+    40.0
+   ],
+   "max_cell_rel": 6.584410670676277e-05,
+   "n_cells_nonzero": 1016
+  },
+  {
+   "M": 5,
+   "cat": "BiomassBurn",
+   "global_rel": 2.344943903210313e-06,
+   "global_signed_rel": 2.344943903210313e-06,
+   "global_PgC_yr": 2.7478766988699346,
+   "net_over_gross": 1.0,
+   "L1_rel": 7.63421617704451e-06,
+   "top10_share_of_L1": 0.6261268276388061,
+   "max_cell": [
+    58.0,
+    -120.0
+   ],
+   "max_cell_rel": 8.666030760930784e-06,
+   "n_cells_nonzero": 825
+  },
+  {
+   "M": 11,
+   "cat": "Ocean",
+   "global_rel": 2.318268421508535e-06,
+   "global_signed_rel": -2.318268421508535e-06,
+   "global_PgC_yr": -3.3988561056910753,
+   "net_over_gross": 0.7406643758081943,
+   "L1_rel": 2.492659397796175e-05,
+   "top10_share_of_L1": 0.041089063681504515,
+   "max_cell": [
+    54.0,
+    -50.0
+   ],
+   "max_cell_rel": 5.41992540524307e-05,
+   "n_cells_nonzero": 1897
+  },
+  {
+   "M": 8,
+   "cat": "Aviation",
+   "global_rel": 2.3115999541226153e-06,
+   "global_signed_rel": -2.3115999541226153e-06,
+   "global_PgC_yr": 0.23394265558006494,
+   "net_over_gross": 1.0,
+   "L1_rel": 1.6570796098263147e-05,
+   "top10_share_of_L1": 0.11897820419496499,
+   "max_cell": [
+    50.0,
+    5.0
+   ],
+   "max_cell_rel": 3.411379282643864e-05,
+   "n_cells_nonzero": 2348
+  },
+  {
+   "M": 7,
+   "cat": "Ocean",
+   "global_rel": 2.232025858405414e-06,
+   "global_signed_rel": -2.232025858405414e-06,
+   "global_PgC_yr": -1.7826755916965462,
+   "net_over_gross": 0.4483745973427079,
+   "L1_rel": 2.622433505184459e-05,
+   "top10_share_of_L1": 0.06974035266064849,
+   "max_cell": [
+    14.0,
+    55.0
+   ],
+   "max_cell_rel": 5.2906414711141294e-05,
+   "n_cells_nonzero": 1897
+  },
+  {
+   "M": 11,
+   "cat": "Aviation",
+   "global_rel": 2.091250743509023e-06,
+   "global_signed_rel": 2.091250743509023e-06,
+   "global_PgC_yr": 0.21267292403604052,
+   "net_over_gross": 1.0,
+   "L1_rel": 1.6018347455729984e-05,
+   "top10_share_of_L1": 0.10682182892629138,
+   "max_cell": [
+    26.0,
+    115.0
+   ],
+   "max_cell_rel": 3.2976220905419524e-05,
+   "n_cells_nonzero": 2337
+  },
+  {
+   "M": 8,
+   "cat": "BiomassBurn",
+   "global_rel": 1.9147547118914878e-06,
+   "global_signed_rel": -1.9147547118914878e-06,
+   "global_PgC_yr": 4.257731703057112,
+   "net_over_gross": 1.0,
+   "L1_rel": 8.425807521517117e-06,
+   "top10_share_of_L1": 0.5297557419427418,
+   "max_cell": [
+    58.0,
+    -120.0
+   ],
+   "max_cell_rel": 6.409949380206019e-06,
+   "n_cells_nonzero": 831
+  },
+  {
+   "M": 7,
+   "cat": "Aviation",
+   "global_rel": 1.912155882603925e-06,
+   "global_signed_rel": -1.912155882603925e-06,
+   "global_PgC_yr": 0.23862173733313424,
+   "net_over_gross": 1.0,
+   "L1_rel": 1.6296685013354042e-05,
+   "top10_share_of_L1": 0.11903815133902952,
+   "max_cell": [
+    26.0,
+    115.0
+   ],
+   "max_cell_rel": 4.088225662268266e-05,
+   "n_cells_nonzero": 2348
+  },
+  {
+   "M": 10,
+   "cat": "Ship",
+   "global_rel": 1.6077013719200555e-06,
+   "global_signed_rel": -1.6077013719200555e-06,
+   "global_PgC_yr": 0.24952426037225853,
+   "net_over_gross": 1.0,
+   "L1_rel": 2.8581372259150764e-05,
+   "top10_share_of_L1": 0.08509410323365263,
+   "max_cell": [
+    22.0,
+    -85.0
+   ],
+   "max_cell_rel": 6.345879283659188e-05,
+   "n_cells_nonzero": 2444
+  },
+  {
+   "M": 2,
+   "cat": "CO2SurfCorr",
+   "global_rel": 1.4917976692342618e-06,
+   "global_signed_rel": -1.4917976692342618e-06,
+   "global_PgC_yr": -0.6968216882812206,
+   "net_over_gross": 1.0,
+   "L1_rel": 5.631850193631277e-06,
+   "top10_share_of_L1": 0.2936183916061153,
+   "max_cell": [
+    30.0,
+    120.0
+   ],
+   "max_cell_rel": 2.4651464795193993e-05,
+   "n_cells_nonzero": 1713
+  },
+  {
+   "M": 11,
+   "cat": "Ship",
+   "global_rel": 1.4704545862290226e-06,
+   "global_signed_rel": 1.4704545862290226e-06,
+   "global_PgC_yr": 0.24775754889967128,
+   "net_over_gross": 1.0,
+   "L1_rel": 2.828318579195142e-05,
+   "top10_share_of_L1": 0.08519882118238982,
+   "max_cell": [
+    6.0,
+    80.0
+   ],
+   "max_cell_rel": 6.140898521730605e-05,
+   "n_cells_nonzero": 2444
+  },
+  {
+   "M": 3,
+   "cat": "Ship",
+   "global_rel": 1.469832778698314e-06,
+   "global_signed_rel": 1.469832778698314e-06,
+   "global_PgC_yr": 0.22995294955112594,
+   "net_over_gross": 1.0,
+   "L1_rel": 2.5720357554086085e-05,
+   "top10_share_of_L1": 0.07735504117726898,
+   "max_cell": [
+    46.0,
+    -85.0
+   ],
+   "max_cell_rel": 6.421323829604391e-05,
+   "n_cells_nonzero": 2444
+  },
+  {
+   "M": 6,
+   "cat": "Ocean",
+   "global_rel": 1.4614369355204896e-06,
+   "global_signed_rel": 1.4614369355204896e-06,
+   "global_PgC_yr": -2.2052052736710497,
+   "net_over_gross": 0.5675708404448093,
+   "L1_rel": 2.7902076536409756e-05,
+   "top10_share_of_L1": 0.045985467093482925,
+   "max_cell": [
+    -42.0,
+    70.0
+   ],
+   "max_cell_rel": 6.226495070137999e-05,
+   "n_cells_nonzero": 1897
+  },
+  {
+   "M": 2,
+   "cat": "Aviation",
+   "global_rel": 1.4113291117003423e-06,
+   "global_signed_rel": 1.4113291117003423e-06,
+   "global_PgC_yr": 0.21383211229098756,
+   "net_over_gross": 1.0,
+   "L1_rel": 1.558651542471897e-05,
+   "top10_share_of_L1": 0.09612071071644945,
+   "max_cell": [
+    42.0,
+    -80.0
+   ],
+   "max_cell_rel": 2.7072459218670906e-05,
+   "n_cells_nonzero": 2325
+  },
+  {
+   "M": 2,
+   "cat": "Ship",
+   "global_rel": 1.4107814038944404e-06,
+   "global_signed_rel": 1.4107814038944404e-06,
+   "global_PgC_yr": 0.22070139906120154,
+   "net_over_gross": 1.0,
+   "L1_rel": 2.461256491814735e-05,
+   "top10_share_of_L1": 0.0981582141727236,
+   "max_cell": [
+    2.0,
+    105.0
+   ],
+   "max_cell_rel": 4.1072173061372025e-05,
+   "n_cells_nonzero": 2444
+  },
+  {
+   "M": 8,
+   "cat": "BalBiosph",
+   "global_rel": 1.2155502706925963e-06,
+   "global_signed_rel": -1.2155502706925963e-06,
+   "global_PgC_yr": -5.487633849612429,
+   "net_over_gross": 0.3285500581147117,
+   "L1_rel": 2.9194914317347114e-06,
+   "top10_share_of_L1": 0.11994940855344491,
+   "max_cell": [
+    10.0,
+    35.0
+   ],
+   "max_cell_rel": 4.908385854011906e-06,
+   "n_cells_nonzero": 1085
+  },
+  {
+   "M": 8,
+   "cat": "CO2SurfCorr",
+   "global_rel": 1.1554336072162552e-06,
+   "global_signed_rel": 1.1554336072162552e-06,
+   "global_PgC_yr": -0.7742693537431402,
+   "net_over_gross": 1.0,
+   "L1_rel": 5.205523181473313e-06,
+   "top10_share_of_L1": 0.2149400090933334,
+   "max_cell": [
+    -2.0,
+    20.0
+   ],
+   "max_cell_rel": 5.7972021253871554e-05,
+   "n_cells_nonzero": 1713
+  },
+  {
+   "M": 2,
+   "cat": "Ocean",
+   "global_rel": 9.95971717790673e-07,
+   "global_signed_rel": 9.95971717790673e-07,
+   "global_PgC_yr": -3.0153074695010114,
+   "net_over_gross": 0.6160926489989216,
+   "L1_rel": 2.6560196888135867e-05,
+   "top10_share_of_L1": 0.05332247503999846,
+   "max_cell": [
+    34.0,
+    165.0
+   ],
+   "max_cell_rel": 5.883201156165395e-05,
+   "n_cells_nonzero": 1897
+  },
+  {
+   "M": 10,
+   "cat": "Ocean",
+   "global_rel": 9.839730738691615e-07,
+   "global_signed_rel": 9.839730738691615e-07,
+   "global_PgC_yr": -2.806129231350032,
+   "net_over_gross": 0.6636806048169182,
+   "L1_rel": 2.522793095233101e-05,
+   "top10_share_of_L1": 0.042229364113586694,
+   "max_cell": [
+    -6.0,
+    -115.0
+   ],
+   "max_cell_rel": 5.190698423887e-05,
+   "n_cells_nonzero": 1897
+  },
+  {
+   "M": 2,
+   "cat": "BalBiosph",
+   "global_rel": 9.633505362270208e-07,
+   "global_signed_rel": 9.633505362270208e-07,
+   "global_PgC_yr": 9.610964545029892,
+   "net_over_gross": 0.4942028795726336,
+   "L1_rel": 2.5101305918533497e-06,
+   "top10_share_of_L1": 0.09612182038388126,
+   "max_cell": [
+    10.0,
+    5.0
+   ],
+   "max_cell_rel": 9.289528353795723e-06,
+   "n_cells_nonzero": 1085
+  },
+  {
+   "M": 10,
+   "cat": "BiomassBurn",
+   "global_rel": 8.977593061579814e-07,
+   "global_signed_rel": 8.977593061579814e-07,
+   "global_PgC_yr": 1.7713398878410205,
+   "net_over_gross": 1.0,
+   "L1_rel": 1.0614688856071569e-05,
+   "top10_share_of_L1": 0.5196621986052516,
+   "max_cell": [
+    -14.0,
+    -65.0
+   ],
+   "max_cell_rel": 1.9107808618568997e-05,
+   "n_cells_nonzero": 739
+  },
+  {
+   "M": 3,
+   "cat": "Ocean",
+   "global_rel": 8.727625121839733e-07,
+   "global_signed_rel": 8.727625121839733e-07,
+   "global_PgC_yr": -2.8330904696482784,
+   "net_over_gross": 0.6293470846423801,
+   "L1_rel": 2.6174409137815072e-05,
+   "top10_share_of_L1": 0.050855089281124456,
+   "max_cell": [
+    34.0,
+    165.0
+   ],
+   "max_cell_rel": 5.6880169790281096e-05,
+   "n_cells_nonzero": 1897
+  },
+  {
+   "M": 8,
+   "cat": "Ocean",
+   "global_rel": 8.109978407464286e-07,
+   "global_signed_rel": -8.109978407464286e-07,
+   "global_PgC_yr": -1.6821335611049617,
+   "net_over_gross": 0.41270032155401654,
+   "L1_rel": 2.769062513255128e-05,
+   "top10_share_of_L1": 0.05375685595009959,
+   "max_cell": [
+    10.0,
+    55.0
+   ],
+   "max_cell_rel": 8.532227630396981e-05,
+   "n_cells_nonzero": 1897
+  },
+  {
+   "M": 3,
+   "cat": "BalBiosph",
+   "global_rel": 7.966021558044548e-07,
+   "global_signed_rel": -7.966021558044548e-07,
+   "global_PgC_yr": 4.518344519422573,
+   "net_over_gross": 0.28031367046767836,
+   "L1_rel": 2.5928946276214154e-06,
+   "top10_share_of_L1": 0.09841877019655715,
+   "max_cell": [
+    10.0,
+    35.0
+   ],
+   "max_cell_rel": 5.49051839302363e-06,
+   "n_cells_nonzero": 1085
+  },
+  {
+   "M": 3,
+   "cat": "FossilFuel",
+   "global_rel": 7.573072412604747e-07,
+   "global_signed_rel": 7.573072412604747e-07,
+   "global_PgC_yr": 9.983995053941014,
+   "net_over_gross": 1.0,
+   "L1_rel": 4.55088977165243e-06,
+   "top10_share_of_L1": 0.28916194042408644,
+   "max_cell": [
+    38.0,
+    115.0
+   ],
+   "max_cell_rel": 9.618422952890742e-06,
+   "n_cells_nonzero": 1132
+  },
+  {
+   "M": 9,
+   "cat": "BalBiosph",
+   "global_rel": 7.484329878854953e-07,
+   "global_signed_rel": 7.484329878854953e-07,
+   "global_PgC_yr": 7.032366181078112,
+   "net_over_gross": 0.3715048758565771,
+   "L1_rel": 2.324493273084538e-06,
+   "top10_share_of_L1": 0.13295637291628662,
+   "max_cell": [
+    -10.0,
+    -55.0
+   ],
+   "max_cell_rel": 4.35579889275234e-06,
+   "n_cells_nonzero": 1085
+  },
+  {
+   "M": 9,
+   "cat": "Ship",
+   "global_rel": 7.429687682019549e-07,
+   "global_signed_rel": -7.429687682019549e-07,
+   "global_PgC_yr": 0.24383418939387594,
+   "net_over_gross": 1.0,
+   "L1_rel": 2.701155573372337e-05,
+   "top10_share_of_L1": 0.09086575726878152,
+   "max_cell": [
+    6.0,
+    80.0
+   ],
+   "max_cell_rel": 6.33163316714533e-05,
+   "n_cells_nonzero": 2444
+  },
+  {
+   "M": 3,
+   "cat": "Aviation",
+   "global_rel": 7.227742222025463e-07,
+   "global_signed_rel": -7.227742222025463e-07,
+   "global_PgC_yr": 0.21767153082285112,
+   "net_over_gross": 1.0,
+   "L1_rel": 1.4691313866422895e-05,
+   "top10_share_of_L1": 0.09561375368599345,
+   "max_cell": [
+    34.0,
+    -80.0
+   ],
+   "max_cell_rel": 3.175037891473555e-05,
+   "n_cells_nonzero": 2328
+  },
+  {
+   "M": 3,
+   "cat": "BiomassBurn",
+   "global_rel": 7.13214685054478e-07,
+   "global_signed_rel": -7.13214685054478e-07,
+   "global_PgC_yr": 0.9288821777232844,
+   "net_over_gross": 1.0,
+   "L1_rel": 8.972221985083567e-06,
+   "top10_share_of_L1": 0.4674360582584873,
+   "max_cell": [
+    22.0,
+    95.0
+   ],
+   "max_cell_rel": 1.592086589290712e-05,
+   "n_cells_nonzero": 719
+  },
+  {
+   "M": 5,
+   "cat": "CO2SurfCorr",
+   "global_rel": 7.101474682600799e-07,
+   "global_signed_rel": 7.101474682600799e-07,
+   "global_PgC_yr": -0.7420505462925332,
+   "net_over_gross": 1.0,
+   "L1_rel": 4.752498392716949e-06,
+   "top10_share_of_L1": 0.24912508185717416,
+   "max_cell": [
+    -2.0,
+    20.0
+   ],
+   "max_cell_rel": 6.064137441815713e-05,
+   "n_cells_nonzero": 1713
+  },
+  {
+   "M": 11,
+   "cat": "CO2SurfCorr",
+   "global_rel": 6.52698170761027e-07,
+   "global_signed_rel": -6.52698170761027e-07,
+   "global_PgC_yr": -0.7041619533200191,
+   "net_over_gross": 1.0,
+   "L1_rel": 4.8514317905277246e-06,
+   "top10_share_of_L1": 0.27405180904628745,
+   "max_cell": [
+    2.0,
+    20.0
+   ],
+   "max_cell_rel": 4.2077222518887245e-05,
+   "n_cells_nonzero": 1713
+  },
+  {
+   "M": 6,
+   "cat": "FossilFuel",
+   "global_rel": 6.128997921783123e-07,
+   "global_signed_rel": 6.128997921783123e-07,
+   "global_PgC_yr": 9.767504748022834,
+   "net_over_gross": 1.0,
+   "L1_rel": 4.225206188595003e-06,
+   "top10_share_of_L1": 0.29786285384270217,
+   "max_cell": [
+    30.0,
+    120.0
+   ],
+   "max_cell_rel": 6.96571728120756e-06,
+   "n_cells_nonzero": 1132
+  },
+  {
+   "M": 5,
+   "cat": "Ocean",
+   "global_rel": 5.709469634402427e-07,
+   "global_signed_rel": 5.709469634402427e-07,
+   "global_PgC_yr": -2.5843950577710224,
+   "net_over_gross": 0.6374255837566631,
+   "L1_rel": 2.5827043836207737e-05,
+   "top10_share_of_L1": 0.042436865340523655,
+   "max_cell": [
+    -38.0,
+    65.0
+   ],
+   "max_cell_rel": 5.903167669029503e-05,
+   "n_cells_nonzero": 1897
+  },
+  {
+   "M": 4,
+   "cat": "CO2SurfCorr",
+   "global_rel": 5.202555132179673e-07,
+   "global_signed_rel": 5.202555132179673e-07,
+   "global_PgC_yr": -0.698738759952386,
+   "net_over_gross": 1.0,
+   "L1_rel": 4.931226321839147e-06,
+   "top10_share_of_L1": 0.22336418779018807,
+   "max_cell": [
+    -2.0,
+    20.0
+   ],
+   "max_cell_rel": 4.964458240881741e-05,
+   "n_cells_nonzero": 1713
+  },
+  {
+   "M": 4,
+   "cat": "Ship",
+   "global_rel": 5.199330436430036e-07,
+   "global_signed_rel": -5.199330436430036e-07,
+   "global_PgC_yr": 0.23088009770451615,
+   "net_over_gross": 1.0,
+   "L1_rel": 2.5918100753872132e-05,
+   "top10_share_of_L1": 0.09020554231841753,
+   "max_cell": [
+    2.0,
+    105.0
+   ],
+   "max_cell_rel": 5.155928758611821e-05,
+   "n_cells_nonzero": 2444
+  },
+  {
+   "M": 2,
+   "cat": "FossilFuel",
+   "global_rel": 5.137997151881746e-07,
+   "global_signed_rel": -5.137997151881746e-07,
+   "global_PgC_yr": 10.284712544536067,
+   "net_over_gross": 1.0,
+   "L1_rel": 4.435619894237636e-06,
+   "top10_share_of_L1": 0.2651871457868374,
+   "max_cell": [
+    30.0,
+    120.0
+   ],
+   "max_cell_rel": 8.556443546475706e-06,
+   "n_cells_nonzero": 1132
+  },
+  {
+   "M": 3,
+   "cat": "CO2SurfCorr",
+   "global_rel": 5.12353065739934e-07,
+   "global_signed_rel": 5.12353065739934e-07,
+   "global_PgC_yr": -0.687910606947961,
+   "net_over_gross": 1.0,
+   "L1_rel": 4.876340919291429e-06,
+   "top10_share_of_L1": 0.2045685742910056,
+   "max_cell": [
+    38.0,
+    115.0
+   ],
+   "max_cell_rel": 9.469760733745592e-06,
+   "n_cells_nonzero": 1713
+  },
+  {
+   "M": 10,
+   "cat": "FossilFuel",
+   "global_rel": 4.5129741165588456e-07,
+   "global_signed_rel": -4.5129741165588456e-07,
+   "global_PgC_yr": 10.144014619269658,
+   "net_over_gross": 1.0,
+   "L1_rel": 4.2849251556829204e-06,
+   "top10_share_of_L1": 0.2428533923994514,
+   "max_cell": [
+    34.0,
+    120.0
+   ],
+   "max_cell_rel": 1.0465401437798736e-05,
+   "n_cells_nonzero": 1132
+  },
+  {
+   "M": 11,
+   "cat": "BiomassBurn",
+   "global_rel": 4.0551263611411854e-07,
+   "global_signed_rel": -4.0551263611411854e-07,
+   "global_PgC_yr": 1.1203957674756668,
+   "net_over_gross": 1.0,
+   "L1_rel": 8.129687912538105e-06,
+   "top10_share_of_L1": 0.403681021997937,
+   "max_cell": [
+    10.0,
+    20.0
+   ],
+   "max_cell_rel": 1.213680847676572e-05,
+   "n_cells_nonzero": 673
+  },
+  {
+   "M": 9,
+   "cat": "Aviation",
+   "global_rel": 4.024147146597589e-07,
+   "global_signed_rel": -4.024147146597589e-07,
+   "global_PgC_yr": 0.2252594152517749,
+   "net_over_gross": 1.0,
+   "L1_rel": 1.672563991113304e-05,
+   "top10_share_of_L1": 0.11269384852466957,
+   "max_cell": [
+    30.0,
+    120.0
+   ],
+   "max_cell_rel": 2.1512861015121322e-05,
+   "n_cells_nonzero": 2328
+  },
+  {
+   "M": 7,
+   "cat": "FossilFuel",
+   "global_rel": 3.9364903019428554e-07,
+   "global_signed_rel": 3.9364903019428554e-07,
+   "global_PgC_yr": 9.739865348906429,
+   "net_over_gross": 1.0,
+   "L1_rel": 4.239716669934835e-06,
+   "top10_share_of_L1": 0.26698378125841504,
+   "max_cell": [
+    30.0,
+    120.0
+   ],
+   "max_cell_rel": 1.0062169733551275e-05,
+   "n_cells_nonzero": 1132
+  },
+  {
+   "M": 6,
+   "cat": "BiomassBurn",
+   "global_rel": 3.3362505835049066e-07,
+   "global_signed_rel": -3.3362505835049066e-07,
+   "global_PgC_yr": 3.668326541050812,
+   "net_over_gross": 1.0,
+   "L1_rel": 8.678472916896511e-06,
+   "top10_share_of_L1": 0.6739630460334771,
+   "max_cell": [
+    50.0,
+    -75.0
+   ],
+   "max_cell_rel": 3.056067068548131e-05,
+   "n_cells_nonzero": 859
+  },
+  {
+   "M": 6,
+   "cat": "Aviation",
+   "global_rel": 3.2355295966429967e-07,
+   "global_signed_rel": 3.2355295966429967e-07,
+   "global_PgC_yr": 0.2354995492415797,
+   "net_over_gross": 1.0,
+   "L1_rel": 1.5980644590031853e-05,
+   "top10_share_of_L1": 0.10247473979747741,
+   "max_cell": [
+    50.0,
+    5.0
+   ],
+   "max_cell_rel": 1.9416516364297703e-05,
+   "n_cells_nonzero": 2328
+  },
+  {
+   "M": 4,
+   "cat": "Aviation",
+   "global_rel": 3.032714314023594e-07,
+   "global_signed_rel": -3.032714314023594e-07,
+   "global_PgC_yr": 0.22083559119393648,
+   "net_over_gross": 1.0,
+   "L1_rel": 1.5970572148156873e-05,
+   "top10_share_of_L1": 0.11956520463437638,
+   "max_cell": [
+    26.0,
+    115.0
+   ],
+   "max_cell_rel": 3.2799737085335464e-05,
+   "n_cells_nonzero": 2328
+  },
+  {
+   "M": 10,
+   "cat": "BalBiosph",
+   "global_rel": 2.786330637841647e-07,
+   "global_signed_rel": 2.786330637841647e-07,
+   "global_PgC_yr": 13.368360279547623,
+   "net_over_gross": 0.6541625904589373,
+   "L1_rel": 2.5722559443756593e-06,
+   "top10_share_of_L1": 0.09258903751327396,
+   "max_cell": [
+    -10.0,
+    -55.0
+   ],
+   "max_cell_rel": 6.244172189503419e-06,
+   "n_cells_nonzero": 1085
+  },
+  {
+   "M": 8,
+   "cat": "Ship",
+   "global_rel": 2.5065158045337216e-07,
+   "global_signed_rel": 2.5065158045337216e-07,
+   "global_PgC_yr": 0.24098029717015268,
+   "net_over_gross": 1.0,
+   "L1_rel": 2.8161305380449823e-05,
+   "top10_share_of_L1": 0.08994326596709312,
+   "max_cell": [
+    2.0,
+    105.0
+   ],
+   "max_cell_rel": 4.636166224283845e-05,
+   "n_cells_nonzero": 2444
+  },
+  {
+   "M": 6,
+   "cat": "CO2SurfCorr",
+   "global_rel": 2.440836860128256e-07,
+   "global_signed_rel": -2.440836860128256e-07,
+   "global_PgC_yr": -0.7920937616041505,
+   "net_over_gross": 1.0,
+   "L1_rel": 4.66036282667175e-06,
+   "top10_share_of_L1": 0.18438217397047718,
+   "max_cell": [
+    2.0,
+    20.0
+   ],
+   "max_cell_rel": 1.6222625480671012e-05,
+   "n_cells_nonzero": 1713
+  },
+  {
+   "M": 5,
+   "cat": "BalBiosph",
+   "global_rel": 2.418483251508025e-07,
+   "global_signed_rel": -2.418483251508025e-07,
+   "global_PgC_yr": -19.806151570173153,
+   "net_over_gross": 0.7092204917383286,
+   "L1_rel": 2.2853705521620472e-06,
+   "top10_share_of_L1": 0.11830488568080642,
+   "max_cell": [
+    50.0,
+    15.0
+   ],
+   "max_cell_rel": 6.674599907360322e-06,
+   "n_cells_nonzero": 1085
+  },
+  {
+   "M": 9,
+   "cat": "CO2SurfCorr",
+   "global_rel": 2.415698251157002e-07,
+   "global_signed_rel": -2.415698251157002e-07,
+   "global_PgC_yr": -0.737633493430316,
+   "net_over_gross": 1.0,
+   "L1_rel": 5.122830758111419e-06,
+   "top10_share_of_L1": 0.18576472605235858,
+   "max_cell": [
+    -2.0,
+    20.0
+   ],
+   "max_cell_rel": 2.9395050831066036e-05,
+   "n_cells_nonzero": 1713
+  },
+  {
+   "M": 4,
+   "cat": "BiomassBurn",
+   "global_rel": 2.39838287792414e-07,
+   "global_signed_rel": -2.39838287792414e-07,
+   "global_PgC_yr": 1.491617450989797,
+   "net_over_gross": 1.0,
+   "L1_rel": 4.331621035831295e-06,
+   "top10_share_of_L1": 0.3440192784816391,
+   "max_cell": [
+    26.0,
+    95.0
+   ],
+   "max_cell_rel": 3.08101571399163e-05,
+   "n_cells_nonzero": 782
+  },
+  {
+   "M": 8,
+   "cat": "FossilFuel",
+   "global_rel": 2.2233536455608722e-07,
+   "global_signed_rel": 2.2233536455608722e-07,
+   "global_PgC_yr": 9.822911319575242,
+   "net_over_gross": 1.0,
+   "L1_rel": 5.155755006959985e-06,
+   "top10_share_of_L1": 0.3383245347020903,
+   "max_cell": [
+    30.0,
+    120.0
+   ],
+   "max_cell_rel": 1.0288849864143432e-05,
+   "n_cells_nonzero": 1132
+  },
+  {
+   "M": 5,
+   "cat": "Ship",
+   "global_rel": 2.1936350080784506e-07,
+   "global_signed_rel": -2.1936350080784506e-07,
+   "global_PgC_yr": 0.22827779112273494,
+   "net_over_gross": 1.0,
+   "L1_rel": 3.0061481016158337e-05,
+   "top10_share_of_L1": 0.09531098833468925,
+   "max_cell": [
+    54.0,
+    10.0
+   ],
+   "max_cell_rel": 5.882453540811301e-05,
+   "n_cells_nonzero": 2444
+  },
+  {
+   "M": 5,
+   "cat": "Aviation",
+   "global_rel": 2.056127710138231e-07,
+   "global_signed_rel": 2.056127710138231e-07,
+   "global_PgC_yr": 0.22651670766198462,
+   "net_over_gross": 1.0,
+   "L1_rel": 1.4691902331873055e-05,
+   "top10_share_of_L1": 0.10530769037843765,
+   "max_cell": [
+    50.0,
+    5.0
+   ],
+   "max_cell_rel": 2.1557807362703423e-05,
+   "n_cells_nonzero": 2328
+  },
+  {
+   "M": 10,
+   "cat": "Aviation",
+   "global_rel": 2.0119455156682702e-07,
+   "global_signed_rel": -2.0119455156682702e-07,
+   "global_PgC_yr": 0.21620834807890865,
+   "net_over_gross": 1.0,
+   "L1_rel": 1.543746494918404e-05,
+   "top10_share_of_L1": 0.11910465320043684,
+   "max_cell": [
+    26.0,
+    115.0
+   ],
+   "max_cell_rel": 3.2792336374932574e-05,
+   "n_cells_nonzero": 2332
+  },
+  {
+   "M": 4,
+   "cat": "FossilFuel",
+   "global_rel": 1.9442981795620647e-07,
+   "global_signed_rel": -1.9442981795620647e-07,
+   "global_PgC_yr": 9.687288310186606,
+   "net_over_gross": 1.0,
+   "L1_rel": 4.919633499625852e-06,
+   "top10_share_of_L1": 0.2898851361994017,
+   "max_cell": [
+    38.0,
+    115.0
+   ],
+   "max_cell_rel": 1.0165261981115953e-05,
+   "n_cells_nonzero": 1132
+  },
+  {
+   "M": 11,
+   "cat": "FossilFuel",
+   "global_rel": 1.755735420469455e-07,
+   "global_signed_rel": 1.755735420469455e-07,
+   "global_PgC_yr": 10.554326266373838,
+   "net_over_gross": 1.0,
+   "L1_rel": 4.1733451142046765e-06,
+   "top10_share_of_L1": 0.26177536120493367,
+   "max_cell": [
+    34.0,
+    110.0
+   ],
+   "max_cell_rel": 1.8492351206950138e-05,
+   "n_cells_nonzero": 1132
+  },
+  {
+   "M": 5,
+   "cat": "FossilFuel",
+   "global_rel": 1.5211107223907937e-07,
+   "global_signed_rel": 1.5211107223907937e-07,
+   "global_PgC_yr": 9.696714963984201,
+   "net_over_gross": 1.0,
+   "L1_rel": 4.051989812460202e-06,
+   "top10_share_of_L1": 0.2314012965706171,
+   "max_cell": [
+    50.0,
+    5.0
+   ],
+   "max_cell_rel": 1.0680163325555997e-05,
+   "n_cells_nonzero": 1132
+  },
+  {
+   "M": 7,
+   "cat": "CO2SurfCorr",
+   "global_rel": 1.0736148522552178e-07,
+   "global_signed_rel": 1.0736148522552178e-07,
+   "global_PgC_yr": -0.7979079484937298,
+   "net_over_gross": 1.0,
+   "L1_rel": 5.52250392716619e-06,
+   "top10_share_of_L1": 0.2575027837984409,
+   "max_cell": [
+    -2.0,
+    20.0
+   ],
+   "max_cell_rel": 6.192553495341808e-05,
+   "n_cells_nonzero": 1713
+  },
+  {
+   "M": 7,
+   "cat": "BalBiosph",
+   "global_rel": 1.0733402825495375e-07,
+   "global_signed_rel": -1.0733402825495375e-07,
+   "global_PgC_yr": -18.329489103341324,
+   "net_over_gross": 0.6744700091091765,
+   "L1_rel": 2.5600678593355867e-06,
+   "top10_share_of_L1": 0.0875347440226663,
+   "max_cell": [
+    58.0,
+    115.0
+   ],
+   "max_cell_rel": 1.1544893820457044e-05,
+   "n_cells_nonzero": 1085
+  },
+  {
+   "M": 11,
+   "cat": "BalBiosph",
+   "global_rel": 9.455710776576996e-08,
+   "global_signed_rel": 9.455710776576996e-08,
+   "global_PgC_yr": 14.969342369408105,
+   "net_over_gross": 0.7547065427466296,
+   "L1_rel": 2.2725622260703584e-06,
+   "top10_share_of_L1": 0.11162415091419796,
+   "max_cell": [
+    42.0,
+    -75.0
+   ],
+   "max_cell_rel": 9.533315990130605e-06,
+   "n_cells_nonzero": 1085
+  },
+  {
+   "M": 6,
+   "cat": "BalBiosph",
+   "global_rel": 7.598327699428789e-08,
+   "global_signed_rel": -7.598327699428789e-08,
+   "global_PgC_yr": -25.265241252711935,
+   "net_over_gross": 0.7903673968466732,
+   "L1_rel": 2.2997799758975317e-06,
+   "top10_share_of_L1": 0.08839911656980683,
+   "max_cell": [
+    50.0,
+    135.0
+   ],
+   "max_cell_rel": 6.559998634711046e-06,
+   "n_cells_nonzero": 1085
+  },
+  {
+   "M": 4,
+   "cat": "BalBiosph",
+   "global_rel": 7.147706959317292e-08,
+   "global_signed_rel": -7.147706959317292e-08,
+   "global_PgC_yr": -6.394682333391922,
+   "net_over_gross": 0.36353437006720224,
+   "L1_rel": 2.1592044324394343e-06,
+   "top10_share_of_L1": 0.14840901279144408,
+   "max_cell": [
+    26.0,
+    80.0
+   ],
+   "max_cell_rel": 5.58768607772761e-06,
+   "n_cells_nonzero": 1085
+  },
+  {
+   "M": 9,
+   "cat": "FossilFuel",
+   "global_rel": 6.076248305568564e-08,
+   "global_signed_rel": -6.076248305568564e-08,
+   "global_PgC_yr": 9.899864773805644,
+   "net_over_gross": 1.0,
+   "L1_rel": 3.71379022951466e-06,
+   "top10_share_of_L1": 0.22028496764126054,
+   "max_cell": [
+    30.0,
+    115.0
+   ],
+   "max_cell_rel": 1.4893741565138458e-05,
+   "n_cells_nonzero": 1132
+  },
+  {
+   "M": 10,
+   "cat": "CO2SurfCorr",
+   "global_rel": 5.646822661078101e-08,
+   "global_signed_rel": 5.646822661078101e-08,
+   "global_PgC_yr": -0.7128188021095891,
+   "net_over_gross": 1.0,
+   "L1_rel": 4.980976436025058e-06,
+   "top10_share_of_L1": 0.17561325813321366,
+   "max_cell": [
+    -2.0,
+    20.0
+   ],
+   "max_cell_rel": 2.900136882241537e-05,
+   "n_cells_nonzero": 1713
+  }
+ ]
+}

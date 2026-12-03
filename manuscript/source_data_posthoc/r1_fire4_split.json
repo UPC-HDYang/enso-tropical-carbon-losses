@@ -1,0 +1,235 @@
+{
+ "label": "post hoc, not pre-specified (addendum 14, 14a, 14b); GFED4.1s, 2017-2025 beta",
+ "docs_sha256": {
+  "ADDENDUM_14_R1_FIRE4_SPLIT_20261121.md": "2eb94cf6ce1a21359ae1fc56af054f921e628b720b138ed6a9ac835e228e0ccd",
+  "ADDENDUM_B6a_14a_FIRE4_ON_SERVER_20261121.md": "59c4ac5d5293444e828d974b4c69b68de3dbf7077c043419e4353188180eafea",
+  "ADDENDUM_B6b_14b_GFED41S_BETA_CLASSES_20261121.md": "4ef198ab2c24b68ac4edcae35bfd0d5ec99048ac82215bd79ae40a0fcb340758"
+ },
+ "design_sha256": "cc7c0c74e50c38cc75c63fb21a8c48f8bf7ce271f3e32e31a61149cc4df6409a",
+ "script_sha256": "25530f2b1f24cef811d2a34c6209b1c7c61dc0bc4b9bd7fea916a91ace3d371c",
+ "products": {
+  "CT2026_grid": {
+   "base_years": [
+    2001,
+    2024
+   ],
+   "n_neutral_months": 139,
+   "months_used": "2000-01..2025-12",
+   "events": {
+    "2009": {
+     "net_tropical": 0.3136853304674504,
+     "fire_gfed41s_tropical": 0.08412297284073664,
+     "fire_gfed51_tropical": 0.08365549929676577,
+     "nonfire_gfed41s_tropical": 0.22956235762671376,
+     "share_gfed41s": 0.2681763049466723,
+     "share_gfed51": 0.26668604225802744,
+     "eqas_net": 0.11974981016295164,
+     "eqas_fire_gfed41s": 0.12125644302813068,
+     "eqas_fire_gfed51": 0.0688847863979795
+    },
+    "2015": {
+     "net_tropical": 2.4480381930992885,
+     "fire_gfed41s_tropical": 0.4356029612352804,
+     "fire_gfed51_tropical": 0.5843302671434798,
+     "nonfire_gfed41s_tropical": 2.012435231864008,
+     "share_gfed41s": 0.17793960995510213,
+     "share_gfed51": 0.23869328051769506,
+     "eqas_net": 0.2383910510499717,
+     "eqas_fire_gfed41s": 0.3353097029563523,
+     "eqas_fire_gfed51": 0.2850642010556463
+    },
+    "2023": {
+     "net_tropical": 1.2302693018045756,
+     "fire_gfed41s_tropical": 0.02427485504556515,
+     "fire_gfed51_tropical": 0.12120377159201501,
+     "nonfire_gfed41s_tropical": 1.2059944467590105,
+     "share_gfed41s": 0.019731334440320072,
+     "share_gfed51": 0.09851808170311303,
+     "eqas_net": -0.039037886035453495,
+     "eqas_fire_gfed41s": 0.012662370554426292,
+     "eqas_fire_gfed51": 0.012586792504677126
+    }
+   }
+  },
+  "CAMS_surface": {
+   "base_years": [
+    2001,
+    2024
+   ],
+   "n_neutral_months": 139,
+   "months_used": "1997-01..2025-12",
+   "events": {
+    "2009": {
+     "net_tropical": 0.5990269593243382,
+     "fire_gfed41s_tropical": 0.0841229728407366,
+     "fire_gfed51_tropical": 0.08365549929676584,
+     "nonfire_gfed41s_tropical": 0.5149039864836017,
+     "share_gfed41s": 0.1404326992822186,
+     "share_gfed51": 0.13965231112657028,
+     "eqas_net": 0.3175881889867932,
+     "eqas_fire_gfed41s": 0.12125644302813068,
+     "eqas_fire_gfed51": 0.0688847863979795
+    },
+    "2015": {
+     "net_tropical": 1.8204304553093564,
+     "fire_gfed41s_tropical": 0.4356029612352804,
+     "fire_gfed51_tropical": 0.5843302671434798,
+     "nonfire_gfed41s_tropical": 1.384827494074076,
+     "share_gfed41s": 0.23928569199928917,
+     "share_gfed51": 0.32098466900466194,
+     "eqas_net": 0.37258610455883695,
+     "eqas_fire_gfed41s": 0.3353097029563523,
+     "eqas_fire_gfed51": 0.2850642010556463
+    },
+    "2023": {
+     "net_tropical": 2.0017269517246654,
+     "fire_gfed41s_tropical": 0.024274855045565126,
+     "fire_gfed51_tropical": 0.12120377159201498,
+     "nonfire_gfed41s_tropical": 1.9774520966791003,
+     "share_gfed41s": 0.012126956188829943,
+     "share_gfed51": 0.06054960267562325,
+     "eqas_net": -0.05886188405128634,
+     "eqas_fire_gfed41s": 0.012662370554426287,
+     "eqas_fire_gfed51": 0.012586792504677119
+    }
+   }
+  },
+  "CAMS_satellite": {
+   "base_years": [
+    2015,
+    2024
+   ],
+   "n_neutral_months": 45,
+   "months_used": "2015-01..2025-09",
+   "events": {
+    "2015": {
+     "net_tropical": 2.0346133290594937,
+     "fire_gfed41s_tropical": 0.6291360638571302,
+     "fire_gfed51_tropical": 0.8470919801781318,
+     "nonfire_gfed41s_tropical": 1.4054772652023635,
+     "share_gfed41s": 0.30921652525885607,
+     "share_gfed51": 0.4163405243047841,
+     "eqas_net": 0.2627936520676832,
+     "eqas_fire_gfed41s": 0.3471593522573886,
+     "eqas_fire_gfed51": 0.2982752350317198
+    },
+    "2023": {
+     "net_tropical": 1.576278946087544,
+     "fire_gfed41s_tropical": -0.1543940470705489,
+     "fire_gfed51_tropical": -0.1064962805463902,
+     "nonfire_gfed41s_tropical": 1.7306729931580929,
+     "share_gfed41s": -0.09794842940316359,
+     "share_gfed51": -0.06756182388321741,
+     "eqas_net": 0.42655942045361583,
+     "eqas_fire_gfed41s": 0.027144102212807338,
+     "eqas_fire_gfed51": 0.02880707682237689
+    }
+   }
+  },
+  "Jena_r57_v2025": {
+   "base_years": [
+    2001,
+    2024
+   ],
+   "n_neutral_months": 139,
+   "months_used": "1997-01..2024-12",
+   "events": {
+    "2009": {
+     "net_tropical": 1.08537180541741,
+     "fire_gfed41s_tropical": 0.0841229728407366,
+     "fire_gfed51_tropical": 0.08365549929676584,
+     "nonfire_gfed41s_tropical": 1.0012488325766733,
+     "share_gfed41s": 0.07750613423055039,
+     "share_gfed51": 0.07707543063051447,
+     "eqas_net": 0.05119431748549416,
+     "eqas_fire_gfed41s": 0.12125644302813068,
+     "eqas_fire_gfed51": 0.0688847863979795
+    },
+    "2015": {
+     "net_tropical": 2.0338384103834444,
+     "fire_gfed41s_tropical": 0.4356029612352804,
+     "fire_gfed51_tropical": 0.5843302671434798,
+     "nonfire_gfed41s_tropical": 1.5982354491481638,
+     "share_gfed41s": 0.21417776309630968,
+     "share_gfed51": 0.2873041752777767,
+     "eqas_net": 0.09508306850585438,
+     "eqas_fire_gfed41s": 0.3353097029563523,
+     "eqas_fire_gfed51": 0.2850642010556463
+    },
+    "2023": {
+     "net_tropical": 1.6814381970690089,
+     "fire_gfed41s_tropical": 0.024274855045565126,
+     "fire_gfed51_tropical": 0.12120377159201498,
+     "nonfire_gfed41s_tropical": 1.6571633420234437,
+     "share_gfed41s": 0.014436959436201536,
+     "share_gfed51": 0.07208339373001682,
+     "eqas_net": 0.0739592349163978,
+     "eqas_fire_gfed41s": 0.012662370554426287,
+     "eqas_fire_gfed51": 0.012586792504677119
+    }
+   }
+  },
+  "MIP_LNLGOGIS_EnsMean": {
+   "base_years": [
+    2015,
+    2020
+   ],
+   "n_neutral_months": 29,
+   "months_used": "2015-01..2020-12",
+   "events": {
+    "2015": {
+     "net_tropical": 2.1375419675744634,
+     "fire_gfed41s_tropical": 0.5693985325737525,
+     "fire_gfed51_tropical": 0.6990469138818549,
+     "nonfire_gfed41s_tropical": 1.5681434350007109,
+     "share_gfed41s": 0.2663800483037379,
+     "share_gfed51": 0.3270330709226194,
+     "eqas_net": 0.547007781746232,
+     "eqas_fire_gfed41s": 0.4324890837291789,
+     "eqas_fire_gfed51": 0.3713810498040558
+    }
+   }
+  }
+ },
+ "summary": {
+  "2009": {
+   "n_products": 3,
+   "share_gfed41s_range": [
+    0.07750613423055039,
+    0.2681763049466723
+   ],
+   "share_gfed51_range": [
+    0.07707543063051447,
+    0.26668604225802744
+   ]
+  },
+  "2015": {
+   "n_products": 5,
+   "share_gfed41s_range": [
+    0.17793960995510213,
+    0.30921652525885607
+   ],
+   "share_gfed51_range": [
+    0.23869328051769506,
+    0.4163405243047841
+   ]
+  },
+  "2023": {
+   "n_products": 4,
+   "share_gfed41s_range": [
+    -0.09794842940316359,
+    0.019731334440320072
+   ],
+   "share_gfed51_range": [
+    -0.06756182388321741,
+    0.09851808170311303
+   ]
+  }
+ },
+ "inputs_sha256": {
+  "enso_carbon/analysis/repay_posthoc_b6_fire.json": "4a693bf3d497f2dc12bf37da771e4542a2a3c182541a190092bcd406b40f0c86",
+  "enso_carbon/processed/repay/gfed41s_regional_monthly.npz": "00b67950a74346411fc40968e5c59234d6ef0d542427fbb3c9f0e0fc88c3b76b",
+  "enso_carbon/analysis/r1_process_split.json": "e2f82166a476561ec8cc1634e43306635bcf3f5579acc54d5ba858fa4d412003",
+  "enso_carbon/data/raw/enso_indices/oni.ascii.txt": "118c563331335c8649cdc2677e6be7ae89d1259d901345fcddbc2857af280f7f"
+ }
+}

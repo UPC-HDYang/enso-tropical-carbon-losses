@@ -1,0 +1,402 @@
+{
+ "design_sha256": "cc7c0c74e50c38cc75c63fb21a8c48f8bf7ce271f3e32e31a61149cc4df6409a",
+ "addendum1_sha256": "6914e4fa13b438965da75299195d15cf0a2478379be05e1033bec06635404a71",
+ "addendum2_sha256": "a77857c9e7661017c0010cf9c3023c9b2eeb3049e71327df6d2142779315b1bc",
+ "addendum3_sha256": "35be99aa3c1032b0068b337ac0fb93a718ab191f4916c8fd155f2a6cd845496b",
+ "script_sha256": "fb52784fa94a5fc6dfc90121ecd4a7eee914d7f176ec6fa90217c47cfc6a1124",
+ "model": "M1_nino34_ersst",
+ "lag_months": 5,
+ "fits": {
+  "global_growth": {
+   "coef_intercept_E_N": [
+    0.08616562337593732,
+    0.44520237763937937,
+    0.47595988385344173
+   ],
+   "loeo_rmse": 0.4711286577583236,
+   "fit_rmse": 0.31960476280891625
+  },
+  "mlo_annual_mean_increase": {
+   "coef_intercept_E_N": [
+    0.060561306315051716,
+    0.4538070125161497,
+    0.42102864005314056
+   ],
+   "loeo_rmse": 0.4860937806242744,
+   "fit_rmse": 0.35475953307637464
+  }
+ },
+ "emissions_PgC": {
+  "fossil_2025": 10.360958703261112,
+  "luc_2025_2026_2027": 1.1189956331877728,
+  "carbon_monitor_jan_aug_2026_over_2025": 0.9972699222651915,
+  "carbon_monitor_last_day": "2026-08-31",
+  "fossil_growth_2015_2024_per_yr": 0.009454636731525357,
+  "E_2026": 11.45166811378184,
+  "E_2027": 11.549359778551686
+ },
+ "observed_nino34_jul_oct_2026": {
+  "a_oni_recursion": {
+   "2026-07": 1.5659999999999998,
+   "2026-08": 2.1300000000000003,
+   "2026-09": 2.52,
+   "2026-10": 2.465999999999999
+  },
+  "b_oisst_mapped": {
+   "2026-07": 2.1596662086216947,
+   "2026-08": 2.6688082142114764,
+   "2026-09": 3.085378946057661,
+   "2026-10": 3.4402354954081154
+  },
+  "diagnostics": {
+   "delta": 0.08800000000000002,
+   "delta_months": 5,
+   "oisst_map_intercept_slope": [
+    0.020241215436349522,
+    1.0285697082621852
+   ],
+   "oisst_map_resid_sd": 0.1440330554797836,
+   "oisst_map_n": 534,
+   "oisst_monthly_2026_jul_oct": {
+    "2026-07": 2.08,
+    "2026-08": 2.5749999999999997,
+    "2026-09": 2.9799999999999995,
+    "2026-10": 3.325
+   }
+  }
+ },
+ "nmme_raw_nino34": {
+  "CanESM5": {
+   "2026-10": 3.295604751191642,
+   "2026-11": 3.686462747023213,
+   "2026-12": 3.8244114511411675,
+   "2027-01": 3.5616224958471663,
+   "2027-02": 3.048924324345309,
+   "2027-03": 2.3752248828207416,
+   "2027-04": 1.7868288016595872,
+   "2027-05": 1.5858509457988255,
+   "2027-06": 1.108187873613942
+  },
+  "CFSv2": {
+   "2026-10": 3.1546107335635742,
+   "2026-11": 3.3534610167369285,
+   "2026-12": 3.376765668870883,
+   "2027-01": 2.801284014152975,
+   "2027-02": 2.4582509330819455,
+   "2027-03": 1.8182326415560952,
+   "2027-04": 1.2746350760100131,
+   "2027-05": 0.8182502174270819,
+   "2027-06": 0.4310046019993485
+  },
+  "GEM5.2_NEMO": {
+   "2026-10": 3.7113250582730326,
+   "2026-11": 4.208121817819001,
+   "2026-12": 4.175573551716069,
+   "2027-01": 3.8916700937505992,
+   "2027-02": 3.4492411364998943,
+   "2027-03": 2.9095217161975215,
+   "2027-04": 2.585257866367422,
+   "2027-05": 1.8492386990424008,
+   "2027-06": 0.32236520302262434
+  },
+  "NASA_GEOS5v2": {
+   "2026-10": 3.913877960371754,
+   "2026-11": 4.361304449440999,
+   "2026-12": 4.714888213133776,
+   "2027-01": 4.993690004451844,
+   "2027-02": 5.306108272603531,
+   "2027-03": 5.19075818726752,
+   "2027-04": 4.787218795013937,
+   "2027-05": 4.619785174690022,
+   "2027-06": 4.330774070940603
+  },
+  "NCAR_CCSM4": {
+   "2026-10": 3.1076892528860043,
+   "2026-11": 3.250364945582031,
+   "2026-12": 3.150867422481536,
+   "2027-01": 2.905957185651638,
+   "2027-02": 2.35445955267429,
+   "2027-03": 1.8483349518684382,
+   "2027-04": 1.755582033125391,
+   "2027-05": 1.6979149387182413,
+   "2027-06": 1.4338938165499624
+  },
+  "NCAR_CESM1": {
+   "2026-10": 3.1433976699831367,
+   "2026-11": 3.399670224045198,
+   "2026-12": 3.8584552882344836,
+   "2027-01": 3.9649617782453284,
+   "2027-02": 3.7637699216455114,
+   "2027-03": 3.145457562140393,
+   "2027-04": 2.4848784573452987,
+   "2027-05": 2.021069935319259,
+   "2027-06": 1.8114295733146297
+  }
+ },
+ "N_window_by_basis_and_model": {
+  "a_oni_recursion|CanESM5": {
+   "2026": 0.05300000000000001,
+   "2027": 1.8112715529282584
+  },
+  "a_oni_recursion|CFSv2": {
+   "2026": 0.05300000000000001,
+   "2027": 1.4734493474802035
+  },
+  "a_oni_recursion|GEM5.2_NEMO": {
+   "2026": 0.05300000000000001,
+   "2027": 1.6351191469150714
+  },
+  "a_oni_recursion|NASA_GEOS5v2": {
+   "2026": 0.05300000000000001,
+   "2027": 3.0600332995947532
+  },
+  "a_oni_recursion|NCAR_CCSM4": {
+   "2026": 0.05300000000000001,
+   "2027": 1.7643387822689534
+  },
+  "a_oni_recursion|NCAR_CESM1": {
+   "2026": 0.05300000000000001,
+   "2027": 2.2733786069797075
+  },
+  "b_oisst_mapped|CanESM5": {
+   "2026": 0.10247218405180791,
+   "2027": 2.7151500624574503
+  },
+  "b_oisst_mapped|CFSv2": {
+   "2026": 0.10247218405180791,
+   "2027": 2.377327857009395
+  },
+  "b_oisst_mapped|GEM5.2_NEMO": {
+   "2026": 0.10247218405180791,
+   "2027": 2.538997656444263
+  },
+  "b_oisst_mapped|NASA_GEOS5v2": {
+   "2026": 0.10247218405180791,
+   "2027": 3.9639118091239456
+  },
+  "b_oisst_mapped|NCAR_CCSM4": {
+   "2026": 0.10247218405180791,
+   "2027": 2.668217291798145
+  },
+  "b_oisst_mapped|NCAR_CESM1": {
+   "2026": 0.10247218405180791,
+   "2027": 3.177257116508899
+  }
+ },
+ "forecasts": {
+  "global_growth": {
+   "2026": {
+    "ppm_per_yr": {
+     "median": 2.5169981158406003,
+     "p10_p90": [
+      1.9160193209188767,
+      3.1242773748195933
+     ],
+     "p2.5_p97.5": [
+      1.5852403443412726,
+      3.4461587206413764
+     ]
+    },
+    "median_by_basis": {
+     "a_oni_recursion": 2.5101575729819317,
+     "b_oisst_mapped": 2.523469204304168
+    },
+    "enso_attributable_PgC": {
+     "median": 0.05357975604514966,
+     "p10_p90": [
+      0.05357975604514966,
+      0.10359310609263286
+     ],
+     "p2.5_p97.5": [
+      0.05357975604514966,
+      0.10359310609263286
+     ]
+    },
+    "record_observed": {
+     "year": 2024,
+     "value": 3.76,
+     "p_exceed": 0.0045
+    },
+    "central_by_basis_model": {
+     "a_oni_recursion|CanESM5": 2.5117257120001804,
+     "a_oni_recursion|CFSv2": 2.5117257120001804,
+     "a_oni_recursion|GEM5.2_NEMO": 2.5117257120001804,
+     "a_oni_recursion|NASA_GEOS5v2": 2.5117257120001804,
+     "a_oni_recursion|NCAR_CCSM4": 2.5117257120001804,
+     "a_oni_recursion|NCAR_CESM1": 2.5117257120001804,
+     "b_oisst_mapped|CanESM5": 2.535272486975455,
+     "b_oisst_mapped|CFSv2": 2.535272486975455,
+     "b_oisst_mapped|GEM5.2_NEMO": 2.535272486975455,
+     "b_oisst_mapped|NASA_GEOS5v2": 2.535272486975455,
+     "b_oisst_mapped|NCAR_CCSM4": 2.535272486975455,
+     "b_oisst_mapped|NCAR_CESM1": 2.535272486975455
+    }
+   },
+   "2027": {
+    "ppm_per_yr": {
+     "median": 3.664786475050626,
+     "p10_p90": [
+      2.948595097306199,
+      4.412593148244785
+     ],
+     "p2.5_p97.5": [
+      2.587036731750974,
+      4.837785646056822
+     ]
+    },
+    "median_by_basis": {
+     "a_oni_recursion": 3.4641098810718116,
+     "b_oisst_mapped": 3.87199248668548
+    },
+    "enso_attributable_PgC": {
+     "median": 2.403332955054751,
+     "p10_p90": [
+      1.6530053772917497,
+      3.21201247538231
+     ],
+     "p2.5_p97.5": [
+      1.48956710533725,
+      4.007272221082053
+     ]
+    },
+    "record_observed": {
+     "year": 2024,
+     "value": 3.76,
+     "p_exceed": 0.4345
+    },
+    "central_by_basis_model": {
+     "a_oni_recursion|CanESM5": 3.369069159952335,
+     "a_oni_recursion|CFSv2": 3.2082793422841656,
+     "a_oni_recursion|GEM5.2_NEMO": 3.2852276812457943,
+     "a_oni_recursion|NASA_GEOS5v2": 3.9634296558563413,
+     "a_oni_recursion|NCAR_CCSM4": 3.3467310438804123,
+     "a_oni_recursion|NCAR_CESM1": 3.589013579726519,
+     "b_oisst_mapped|CanESM5": 3.799279070365471,
+     "b_oisst_mapped|CFSv2": 3.6384892526973016,
+     "b_oisst_mapped|GEM5.2_NEMO": 3.7154375916589304,
+     "b_oisst_mapped|NASA_GEOS5v2": 4.393639566269478,
+     "b_oisst_mapped|NCAR_CCSM4": 3.776940954293548,
+     "b_oisst_mapped|NCAR_CESM1": 4.019223490139655
+    }
+   }
+  },
+  "mlo_annual_mean_increase": {
+   "2026": {
+    "ppm_per_yr": {
+     "median": 2.5376885433257286,
+     "p10_p90": [
+      1.9141502423192445,
+      3.165668325330272
+     ],
+     "p2.5_p97.5": [
+      1.5840090343019284,
+      3.4942910819157222
+     ]
+    },
+    "median_by_basis": {
+     "a_oni_recursion": 2.5186057432999887,
+     "b_oisst_mapped": 2.5587002034158886
+    },
+    "enso_attributable_PgC": {
+     "median": 0.04739603606806215,
+     "p10_p90": [
+      0.04739603606806215,
+      0.09163727040174698
+     ],
+     "p2.5_p97.5": [
+      0.04739603606806215,
+      0.09163727040174698
+     ]
+    },
+    "record_observed": {
+     "year": 2024,
+     "value": 3.5300000000000296,
+     "p_exceed": 0.0218
+    },
+    "central_by_basis_model": {
+     "a_oni_recursion|CanESM5": 2.5296024226567893,
+     "a_oni_recursion|CFSv2": 2.5296024226567893,
+     "a_oni_recursion|GEM5.2_NEMO": 2.5296024226567893,
+     "a_oni_recursion|NASA_GEOS5v2": 2.5296024226567893,
+     "a_oni_recursion|NCAR_CCSM4": 2.5296024226567893,
+     "a_oni_recursion|NCAR_CESM1": 2.5296024226567893,
+     "b_oisst_mapped|CanESM5": 2.550431629028581,
+     "b_oisst_mapped|CFSv2": 2.550431629028581,
+     "b_oisst_mapped|GEM5.2_NEMO": 2.550431629028581,
+     "b_oisst_mapped|NASA_GEOS5v2": 2.550431629028581,
+     "b_oisst_mapped|NCAR_CCSM4": 2.550431629028581,
+     "b_oisst_mapped|NCAR_CESM1": 2.550431629028581
+    }
+   },
+   "2027": {
+    "ppm_per_yr": {
+     "median": 3.558089051859951,
+     "p10_p90": [
+      2.8324146821050795,
+      4.284634673036129
+     ],
+     "p2.5_p97.5": [
+      2.473649416404083,
+      4.7094651725980095
+     ]
+    },
+    "median_by_basis": {
+     "a_oni_recursion": 3.3514951990806927,
+     "b_oisst_mapped": 3.7516024857436894
+    },
+    "enso_attributable_PgC": {
+     "median": 2.1259606954042676,
+     "p10_p90": [
+      1.4622295483540704,
+      2.8413092998408094
+     ],
+     "p2.5_p97.5": [
+      1.3176539324081953,
+      3.5447869259595466
+     ]
+    },
+    "record_observed": {
+     "year": 2024,
+     "value": 3.5300000000000296,
+     "p_exceed": 0.5176
+    },
+    "central_by_basis_model": {
+     "a_oni_recursion|CanESM5": 3.2907575905004163,
+     "a_oni_recursion|CFSv2": 3.148524766760869,
+     "a_oni_recursion|GEM5.2_NEMO": 3.2165923825545955,
+     "a_oni_recursion|NASA_GEOS5v2": 3.816522050449795,
+     "a_oni_recursion|NCAR_CCSM4": 3.270997549895803,
+     "a_oni_recursion|NCAR_CESM1": 3.485317895026661,
+     "b_oisst_mapped|CanESM5": 3.671316330140751,
+     "b_oisst_mapped|CFSv2": 3.5290835064012045,
+     "b_oisst_mapped|GEM5.2_NEMO": 3.597151122194931,
+     "b_oisst_mapped|NASA_GEOS5v2": 4.19708079009013,
+     "b_oisst_mapped|NCAR_CCSM4": 3.6515562895361384,
+     "b_oisst_mapped|NCAR_CESM1": 3.8658766346669964
+    }
+   }
+  }
+ },
+ "mlo_annual_mean_ppm": {
+  "2025_observed": 427.35,
+  "2026_median": 429.88768854332574,
+  "2027_median": 433.4457775951857
+ },
+ "inputs_sha256": {
+  "enso_carbon/analysis/r2_model_selection.json": "bc8483e0cc9e88193c67895a063fab6b21a0f440f110b9dccc58fda764c87bf7",
+  "enso_carbon/analysis/r1r2_global.json": "a01ab85d2e6c5100854a7d2e20ef20a5111fbe5d487d3fc4832e57dbc16a92d1",
+  "enso_carbon/data/raw/enso_indices/ersst5.nino.mth.91-20.ascii": "bedcd0683c07f7ccb2ae358a90cb39d57413dcc8881027e0c30a1811f6d58012",
+  "enso_carbon/data/raw/enso_indices/oni.ascii.txt": "118c563331335c8649cdc2677e6be7ae89d1259d901345fcddbc2857af280f7f",
+  "enso_carbon/data/raw/gcb2025/Global_Carbon_Budget_2025_v1.0.xlsx": "a928cf06c57576b66761d1fec8224c9a41a781eb63442afc03ba902858dd64a9",
+  "enso_carbon/data/raw/carbon_monitor/carbonmonitor_global_20261105.csv": "4988bbc4877a909d262790cb67bd416e113620a5bee964b7d394626e7308fb54",
+  "enso_carbon/data/raw/noaa_co2/co2_gr_gl.txt": "7436b8f62038f4e9a19e8ef5e2e83e4151dd282f6ac46e19c9886892ab815960",
+  "enso_carbon/data/raw/noaa_co2/co2_annmean_mlo.txt": "42acfe30569dd7134bda3ac3eb74e347a55b5133c3926557410e1b4ec4423f7f",
+  "enso_carbon/data/raw/enso_indices/wksst9120.for": "4c285fbc49aa100712431d072251a975613aec377aeeaefea139e0193e775205",
+  "enso_carbon/data/raw/nmme_2026100800/CanESM5.tmpsfc.202610.ENSMEAN.anom.nc": "6d0e6f7e1b2547e44bfdef009e0cca1525fb902f87c1cf3e7093c5d899aef60b",
+  "enso_carbon/data/raw/nmme_2026100800/CFSv2.tmpsfc.202610.ENSMEAN.anom.nc": "a200cda22571126c04ee910d6ea5ca2190ed43b596feeaafe5ca9437c291d9cc",
+  "enso_carbon/data/raw/nmme_2026100800/GEM5.2_NEMO.tmpsfc.202610.ENSMEAN.anom.nc": "03f5024ae4e72417f34c1b2b43d49d0a37ffdac86e651d3dd03f0a74865cbbac",
+  "enso_carbon/data/raw/nmme_2026100800/NASA_GEOS5v2.tmpsfc.202610.ENSMEAN.anom.nc": "4a412be68d6d9b1c8793e7558da002d8ed8e3ad3e0f78fa4cc1eb95a5ac99b7d",
+  "enso_carbon/data/raw/nmme_2026100800/NCAR_CCSM4.tmpsfc.202610.ENSMEAN.anom.nc": "0d8959ffebbd3f4e63b95218ca8f320ef3019f8a329b5833730792a035e6eea5",
+  "enso_carbon/data/raw/nmme_2026100800/NCAR_CESM1.tmpsfc.202610.ENSMEAN.anom.nc": "5c7d7204fcae6cf41291dd4d2971f2f780bd1864a5d8249c74541bb7a1f6d7d2"
+ }
+}

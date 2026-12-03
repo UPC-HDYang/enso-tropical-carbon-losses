@@ -1,0 +1,9 @@
+# Versions used to check the scientific and plotting entry points with Python 3.12.
+numpy==2.2.6
+scipy==1.13.1
+matplotlib==3.11.2
+cartopy==0.26.0
+netCDF4==1.7.5
+pillow==13.0.0
+pandas==2.3.3
+openpyxl>=3.1,<4

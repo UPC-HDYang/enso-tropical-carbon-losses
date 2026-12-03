@@ -1,0 +1,200 @@
+{
+ "design_sha256": "cc7c0c74e50c38cc75c63fb21a8c48f8bf7ce271f3e32e31a61149cc4df6409a",
+ "addendum8_sha256": "f0a97088c2f325bf35b4be8722cb9c7718eada41fe4b8108c7a019bb2750246f",
+ "script_sha256": "ed1768771882edd0b932a9cb490010138b77300101a525caaad7014e9c808478",
+ "spatial_correlation_11_regions": {
+  "CT2026": {
+   "2009-2015": 0.232337586186029,
+   "2009-2023": 0.26953077465238556,
+   "2015-2023": -0.010518405828093045
+  },
+  "CAMS_surface": {
+   "2009-2015": 0.276588617068569,
+   "2009-2023": 0.3359866364293928,
+   "2015-2023": 0.5766575483069036
+  },
+  "CAMS_satellite": {
+   "2015-2023": 0.603918485822547
+  },
+  "Jena_r57_v2025": {
+   "2009-2015": 0.4676339116999872,
+   "2009-2023": 0.5164279271115229,
+   "2015-2023": 0.8809462804696827
+  }
+ },
+ "conversions": {
+  "1982": {
+   "atmospheric_growth": {
+    "PgC": 0.5736853957026269,
+    "GtCO2": 2.101983289854425,
+    "budget_share": {
+     "GCB2025": 0.012364607587378972,
+     "IGCC2025": 0.016169102229649422
+    },
+    "days_of_y0_global_fossil": 40.9628646009844,
+    "x_indonesia_y0_fossil": 19.913708223602168
+   },
+   "residual_land": {
+    "PgC": -1.2090804060982399,
+    "GtCO2": -4.430070607943951,
+    "budget_share": {
+     "GCB2025": -0.026059238870258534,
+     "IGCC2025": -0.034077466214953465
+    },
+    "days_of_y0_global_fossil": -86.3319814966638,
+    "x_indonesia_y0_fossil": -41.969474221016
+   },
+   "fossil_y0_PgC": 5.11182925000872,
+   "indonesia_y0_MtC": 28.8085669058203
+  },
+  "1987": {
+   "atmospheric_growth": {
+    "PgC": 4.048275911107497,
+    "GtCO2": 14.832882938297871,
+    "budget_share": {
+     "GCB2025": 0.08725225257822278,
+     "IGCC2025": 0.11409909952536824
+    },
+    "days_of_y0_global_fossil": 256.51253045731863,
+    "x_indonesia_y0_fossil": 119.80096847800608
+   },
+   "residual_land": {
+    "PgC": -3.729969278809333,
+    "GtCO2": -13.666607437557397,
+    "budget_share": {
+     "GCB2025": -0.08039180845621999,
+     "IGCC2025": -0.10512774951967228
+    },
+    "days_of_y0_global_fossil": -236.343539631342,
+    "x_indonesia_y0_fossil": -110.38129361897198
+   },
+   "fossil_y0_PgC": 5.76042310650434,
+   "indonesia_y0_MtC": 33.7916793373061
+  },
+  "1991": {
+   "atmospheric_growth": {
+    "PgC": -3.668859676568605,
+    "GtCO2": -13.44270185494737,
+    "budget_share": {
+     "GCB2025": -0.07907471679380805,
+     "IGCC2025": -0.10340539888421053
+    },
+    "days_of_y0_global_fossil": -211.43982872407452,
+    "x_indonesia_y0_fossil": -76.92347509851756
+   },
+   "residual_land": {
+    "PgC": 3.04687811922472,
+    "GtCO2": 11.163761428839374,
+    "budget_share": {
+     "GCB2025": 0.06566918487552573,
+     "IGCC2025": 0.08587508791414902
+    },
+    "days_of_y0_global_fossil": 175.59444744818884,
+    "x_indonesia_y0_fossil": 63.88264305371508
+   },
+   "fossil_y0_PgC": 6.33340364503931,
+   "indonesia_y0_MtC": 47.6949289130505
+  },
+  "1997": {
+   "atmospheric_growth": {
+    "PgC": 2.5226969419172978,
+    "GtCO2": 9.24316159518498,
+    "budget_share": {
+     "GCB2025": 0.05437153879520576,
+     "IGCC2025": 0.07110124303988445
+    },
+    "days_of_y0_global_fossil": 138.38020987689615,
+    "x_indonesia_y0_fossil": 33.04721798614249
+   },
+   "residual_land": {
+    "PgC": -2.5860752197390626,
+    "GtCO2": -9.475379605123926,
+    "budget_share": {
+     "GCB2025": -0.055737527088964275,
+     "IGCC2025": -0.0728875354240302
+    },
+    "days_of_y0_global_fossil": -141.8567667477926,
+    "x_indonesia_y0_fossil": -33.87747061298808
+   },
+   "fossil_y0_PgC": 6.65401782970953,
+   "indonesia_y0_MtC": 76.3361364631397
+  },
+  "2009": {
+   "atmospheric_growth": {
+    "PgC": -1.1303898211110117,
+    "GtCO2": -4.141748304550747,
+    "budget_share": {
+     "GCB2025": -0.024363225320886746,
+     "IGCC2025": -0.03185960234269805
+    },
+    "days_of_y0_global_fossil": -47.97186810387896,
+    "x_indonesia_y0_fossil": -10.3901015615542
+   },
+   "residual_land": {
+    "PgC": 1.8256472246235644,
+    "GtCO2": 6.68917143102074,
+    "budget_share": {
+     "GCB2025": 0.03934806724129847,
+     "IGCC2025": 0.05145516485400569
+    },
+    "days_of_y0_global_fossil": 77.47743851565824,
+    "x_indonesia_y0_fossil": 16.780635958633194
+   },
+   "fossil_y0_PgC": 8.60071331414666,
+   "indonesia_y0_MtC": 108.794876971532
+  },
+  "2015": {
+   "atmospheric_growth": {
+    "PgC": 1.8964067973748904,
+    "GtCO2": 6.948434505581599,
+    "budget_share": {
+     "GCB2025": 0.04087314415047999,
+     "IGCC2025": 0.05344949619678153
+    },
+    "days_of_y0_global_fossil": 71.63632475857538,
+    "x_indonesia_y0_fossil": 12.606927597775675
+   },
+   "residual_land": {
+    "PgC": -1.8598691265849217,
+    "GtCO2": -6.814560479807153,
+    "budget_share": {
+     "GCB2025": -0.04008564988121855,
+     "IGCC2025": -0.05241969599851656
+    },
+    "days_of_y0_global_fossil": -70.25612276064156,
+    "x_indonesia_y0_fossil": -12.36403257605453
+   },
+   "fossil_y0_PgC": 9.66253480164719,
+   "indonesia_y0_MtC": 150.425770487449
+  },
+  "2023": {
+   "atmospheric_growth": {
+    "PgC": 2.052295622022684,
+    "GtCO2": 7.519611159091115,
+    "budget_share": {
+     "GCB2025": 0.04423300681818303,
+     "IGCC2025": 0.057843162762239345
+    },
+    "days_of_y0_global_fossil": 72.04953248961743,
+    "x_indonesia_y0_fossil": 9.86362800076775
+   },
+   "residual_land": {
+    "PgC": -2.8412624009726275,
+    "GtCO2": -10.410385437163708,
+    "budget_share": {
+     "GCB2025": -0.06123756139508063,
+     "IGCC2025": -0.08007988797818237
+    },
+    "days_of_y0_global_fossil": -99.74763161490733,
+    "x_indonesia_y0_fossil": -13.655515840423332
+   },
+   "fossil_y0_PgC": 10.3968461161941,
+   "indonesia_y0_MtC": 208.067013665047
+  }
+ },
+ "inputs_sha256": {
+  "enso_carbon/analysis/r1_regional_products.json": "196c32001282f52389866a1054017f26a51dc8d0b225163456d4f726367663b0",
+  "enso_carbon/analysis/r1r2_global.json": "a01ab85d2e6c5100854a7d2e20ef20a5111fbe5d487d3fc4832e57dbc16a92d1",
+  "enso_carbon/data/raw/gcb2025/National_Fossil_Carbon_Emissions_2025_v1.0.xlsx": "968097cacb1a6a5bfa0cf74ee90763f74a90ef10499e060ab43d1a74c671d46b"
+ }
+}

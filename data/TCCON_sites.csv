@@ -1,0 +1,42 @@
+input_filename,station,location,data_doi,data_revision
+ae20120522_20181031.public.nc,,,,
+an20150202_20180418.public.nc,,,,
+an20230209_20240303.public.qc.nc,anmeyondo01,"Anmyeondo, South Korea",10.14291/tccon.ggg2020p1.anmeyondo01.R0,R0
+bi20090313_20181001.public.qc.nc,bialystok01,"Bialystok, Poland",10.14291/tccon.ggg2020p1.bialystok01.R0,R0
+br20060213_20250616.public.qc.nc,bremen01,"Bremen, Germany",10.14291/tccon.ggg2020p1.bremen01.R1,R1
+bu20170303_20250409.public.qc.nc,burgos01,"Burgos, Ilocos Norte, Philippines",10.14291/tccon.ggg2020p1.burgos01.R0,R0
+ci20120920_20260302.public.qc.nc,pasadena01,"California Institute of Technology, Pasadena, California, USA",10.14291/tccon.ggg2020p1.pasadena01.R0,R0
+db20130101_20250731.public.qc.nc,darwin01,"Darwin, Australia",10.14291/tccon.ggg2020p1.darwin01.R0,R0
+df20130720_20260302.public.qc.nc,edwards01,"Armstrong Flight Research Center, Edwards, CA, USA",10.14291/tccon.ggg2020p1.edwards01.R0,R0
+et20161003_20260510.public.qc.nc,easttroutlake01,"East Trout Lake, Canada",10.14291/tccon.ggg2020p1.easttroutlake01.R0,R0
+eu20100725_20200707.public.qc.nc,eureka01,"Eureka, Canada",10.14291/tccon.ggg2020p1.eureka01.R0,R0
+fc20130316_20131003.public.qc.nc,fourcorners01,"Four Corners, NM, USA",10.14291/tccon.ggg2020p1.fourcorners01.R0,R0
+gm20070718_20240116.public.qc.nc,garmisch01,"Garmisch, Germany",10.14291/tccon.ggg2020p1.garmisch01.R1,R1
+hf20150918_20181023.public.nc,,,,
+hf20151102_20251230.public.qc.nc,hefei01,"Hefei, China",10.14291/tccon.ggg2020p1.hefei01.R1,R1
+hw20210530_20260331.public.qc.nc,harwell01,"Space Sciecne and Technology Department, STFC Rutherford Appleton Laboratory, Harwell Campus, Didcot, Oxfordshire, OX11 0QX, UK",10.14291/tccon.ggg2020p1.harwell01.R0,R0
+if20120823_20121201.public.qc.nc,indianapolis01,"Indianapolis, Indiana, USA",10.14291/tccon.ggg2020p1.indianapolis01.R1,R1
+iz20140102_20230830.public.qc.nc,izana01,"Izana, Tenerife, Spain",10.14291/tccon.ggg2020p1.izana01.R1,R1
+jc20070701_20080623.public.qc.nc,jpl01,"Jet Propulsion Laboratory, Pasadena, California, USA",10.14291/tccon.ggg2020p1.jpl01.R0,R0
+jf20110519_20180514.public.qc.nc,jpl02,"Jet Propulsion Laboratory, Pasadena, California, USA",10.14291/tccon.ggg2020p1.jpl02.R0,R0
+js20110728_20231213.public.qc.nc,saga01,"Saga, Japan",10.14291/tccon.ggg2020p1.saga01.R0,R0
+ka20140115_20241227.public.qc.nc,karlsruhe01,"Karlsruhe, Germany",10.14291/tccon.ggg2020p1.karlsruhe01.R3,R3
+lh20040628_20100219.public.qc.nc,lauder01,"Lauder, New Zealand, 120HR",10.14291/tccon.ggg2020p1.lauder01.R0,R0
+ll20100202_20180930.public.qc.nc,lauder02,"Lauder, New Zealand, 125HR",10.14291/tccon.ggg2020p1.lauder02.R0,R0
+lr20181002_20250629.public.qc.nc,lauder03,"Lauder, New Zealand, 125HR",10.14291/tccon.ggg2020p1.lauder03.R0,R0
+ma20140930_20150727.public.qc.nc,manaus01,"Manaus, Brazil",10.14291/tccon.ggg2020p1.manaus01.R0,R0
+ni20190831_20210309.public.nc,,,,
+ni20190901_20250630.public.qc.nc,nicosia01,"Nicosia (CY), The Cyprus Institute",10.14291/tccon.ggg2020p1.nicosia01.R1,R1
+ny20050316_20250627.public.qc.nc,nyalesund01,"Ny-Ålesund, Svalbard, Norway",10.14291/tccon.ggg2020p1.nyalesund01.R0,R0
+oc20110416_20260228.public.qc.nc,lamont01,"Lamont, Oklahoma, USA",10.14291/tccon.ggg2020p1.lamont01.R1,R1
+or20090906_20250411.public.qc.nc,orleans01,"Orleans, France",10.14291/tccon.ggg2020p1.orleans01.R1,R1
+pa20040602_20260302.public.qc.nc,parkfalls01,"Park Falls, Wisconsin, USA",10.14291/tccon.ggg2020p1.parkfalls01.R1,R1
+pr20140923_20251229.public.qc.nc,paris01,"LERMA, Sorbonne Université, Campus Pierre et Marie Curie, 4 Place Jussieu, Paris 05, France",10.14291/tccon.ggg2020p1.paris01.R0,R0
+ra20150301_20200718.public.qc.nc,reunion01,"Reunion Island (Ile de La Reunion), France",10.14291/tccon.ggg2020p1.reunion01.R0,R0
+rj20140624_20250625.public.qc.nc,rikubetsu01,"Rikubetsu, Hokkaido, Japan",10.14291/tccon.ggg2020p1.rikubetsu01.R0,R0
+so20090516_20251025.public.qc.nc,sodankyla01,"Sodankylä, Finland",10.14291/tccon.ggg2020p1.sodankyla01.R1,R1
+sp20060328_20180427.public.nc,,,,
+tk20140328_20210331.public.qc.nc,tsukuba02,"Tsukuba, Ibaraki, Japan, 125HR",10.14291/tccon.ggg2020p1.tsukuba02.R0,R0
+wg20130104_20260331.public.qc.nc,wollongong01,"Wollongong, Australia",10.14291/tccon.ggg2020p1.wollongong01.R0,R0
+xh20180614_20241231.public.qc.nc,xianghe01,"Xianghe, China",10.14291/tccon.ggg2020p1.xianghe01.R0,R0
+zs20150424_20210401.public.nc,,,,

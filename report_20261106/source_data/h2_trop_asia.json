@@ -1,0 +1,56 @@
+{
+ "design_sha256": "cc7c0c74e50c38cc75c63fb21a8c48f8bf7ce271f3e32e31a61149cc4df6409a",
+ "addendum1_sha256": "6914e4fa13b438965da75299195d15cf0a2478379be05e1033bec06635404a71",
+ "script_sha256": "6611104575729aa4bdc7de131115e829df22fe648b0539793978b84fc9b9d3c2",
+ "inputs_sha256": {
+  "inversion_system/multiyear_2015_2020/oco_noind/y2015_orig.json": "5148aa96f787d51d8ff4521adcef9169fecf46d6112fd49b4ebb65a4843644ec",
+  "inversion_system/multiyear_2015_2020/oco_noind/y2016_orig.json": "b7eb6f05871bcc3e882e7eb06fb47220d6e45d1bbc25007f09303e29f362c8e8",
+  "inversion_system/multiyear_2015_2020/oco_noind/y2017_orig.json": "18f707c5916b19634a01503656d06759dd08e0a9349cc0501c4cdc70139c31ad",
+  "inversion_system/multiyear_2015_2020/oco_noind/y2018_orig.json": "1085fc22c4f8232c77a010e878c39f1c3c8a2cc7b00e0e79762abaa6d817a7b4",
+  "inversion_system/multiyear_2015_2020/oco_noind/y2019_orig.json": "d49ee3e2e1a5e3df6d6c2f83be8a951179a6a0cc806f00e348663ab0d2b32326",
+  "inversion_system/multiyear_2015_2020/oco_noind/y2020_orig.json": "a46da3b4ace1a697a0f673be445d72fb360a221f0c8b2c6d1071e215d369079d",
+  "enso_carbon/data/raw/enso_indices/oni.ascii.txt": "118c563331335c8649cdc2677e6be7ae89d1259d901345fcddbc2857af280f7f"
+ },
+ "annual_mean_oni": {
+  "2015": 1.4749999999999999,
+  "2016": 0.4875,
+  "2017": -0.05916666666666665,
+  "2018": 0.14250000000000004,
+  "2019": 0.6491666666666666,
+  "2020": -0.21083333333333334
+ },
+ "trop_asia_B0_PgC_yr": {
+  "all": {
+   "2015": -1.043010840179858,
+   "2016": -1.0068587535200832,
+   "2017": -0.9684910381808995,
+   "2018": -1.5180753662617539,
+   "2019": -1.0249893761060798,
+   "2020": -1.7297452049350752
+  },
+  "noOGind": {
+   "2015": -0.6803878176708966,
+   "2016": -0.7295771287418786,
+   "2017": -0.6507074980909999,
+   "2018": -1.1749643816700535,
+   "2019": -0.6623515829845384,
+   "2020": -1.2832408346637738
+  }
+ },
+ "event_years": [
+  2015,
+  2016
+ ],
+ "baseline_years": [
+  2017,
+  2018,
+  2020
+ ],
+ "event_anomaly_PgC_yr": {
+  "all": 0.38050240627593923,
+  "noOGind": 0.33132176493522136
+ },
+ "difference_all_minus_noOGind": 0.04918064134071787,
+ "criterion": "|diff| < 0.5 |anomaly(all)|",
+ "H2": "robust"
+}

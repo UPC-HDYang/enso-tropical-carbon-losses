@@ -1,0 +1,668 @@
+{
+ "labels": {
+  "2023": "NOT pre-specified (PLANB_ADDENDUM_1)",
+  "2026": "last 3 h of 08-31 interpolated to a local MERRA-2 file (PLANB_ADDENDUM_3a)"
+ },
+ "windows": {
+  "Jan_Aug": {
+   "baseline_mean_PgC_yr": {
+    "all": {
+     "SA_tropical": -0.9970573180520189,
+     "N_Africa": 2.153225696711647,
+     "S_Africa": -1.3657571058527687,
+     "Trop_Asia": -1.1253566982838032,
+     "tropical_land": -1.3349454254769437
+    },
+    "noOGind": {
+     "SA_tropical": -1.0701285537598733,
+     "N_Africa": 2.1168812077822534,
+     "S_Africa": -1.3437566351760102,
+     "Trop_Asia": -0.7726666771897494,
+     "tropical_land": -1.069670658343379
+    }
+   },
+   "2015": {
+    "TA_level_all_minus_noOGind_PgC_yr": -0.42404073676481246,
+    "TA_anomaly_PgC_yr": {
+     "all": 0.061098417880599776,
+     "noOGind": 0.13244913355135834
+    },
+    "TA_anomaly_diff_all_minus_noOGind": -0.07135071567075857,
+    "TA_ratio_absdiff_over_absanom_all": 1.16779972617612,
+    "anomaly_all_PgC_yr": {
+     "SA_tropical": -0.00541610647737889,
+     "N_Africa": 0.3240947059933914,
+     "S_Africa": 0.6462466540827364,
+     "Trop_Asia": 0.061098417880599776,
+     "tropical_land": 1.026023671479348
+    },
+    "anomaly_noOGind_PgC_yr": {
+     "SA_tropical": -0.04406248694524284,
+     "N_Africa": 0.30146107372546194,
+     "S_Africa": 0.7070065697896316,
+     "Trop_Asia": 0.13244913355135834,
+     "tropical_land": 1.0968542901212086
+    },
+    "increment_sd_all_PgC_yr": {
+     "SA_tropical": 0.1593885768650458,
+     "N_Africa": 0.15552565527467455,
+     "S_Africa": 0.12336030487677312,
+     "Trop_Asia": 0.15584246522826023,
+     "tropical_land": 0.2642392915905559
+    }
+   },
+   "2023": {
+    "TA_level_all_minus_noOGind_PgC_yr": -0.35190260979853616,
+    "TA_anomaly_PgC_yr": {
+     "all": -0.06874901847786252,
+     "noOGind": -0.06953642977338026
+    },
+    "TA_anomaly_diff_all_minus_noOGind": 0.000787411295517737,
+    "TA_ratio_absdiff_over_absanom_all": 0.011453418724389307,
+    "anomaly_all_PgC_yr": {
+     "SA_tropical": 0.8070577778935588,
+     "N_Africa": -0.07320951472651727,
+     "S_Africa": 0.4437344328645959,
+     "Trop_Asia": -0.06874901847786252,
+     "tropical_land": 1.1088336775537744
+    },
+    "anomaly_noOGind_PgC_yr": {
+     "SA_tropical": 0.775965794380912,
+     "N_Africa": -0.04370316100185789,
+     "S_Africa": 0.44394764720842395,
+     "Trop_Asia": -0.06953642977338026,
+     "tropical_land": 1.1066738508140976
+    },
+    "increment_sd_all_PgC_yr": {
+     "SA_tropical": 0.14707085615289137,
+     "N_Africa": 0.14271278404965285,
+     "S_Africa": 0.11487057905393971,
+     "Trop_Asia": 0.17117148068763938,
+     "tropical_land": 0.2559525929884202
+    }
+   },
+   "2026": {
+    "TA_level_all_minus_noOGind_PgC_yr": -0.33465316059003924,
+    "TA_anomaly_PgC_yr": {
+     "all": 0.23298663093820604,
+     "noOGind": 0.2149497704341914
+    },
+    "TA_anomaly_diff_all_minus_noOGind": 0.01803686050401465,
+    "TA_ratio_absdiff_over_absanom_all": 0.0774158604353504,
+    "anomaly_all_PgC_yr": {
+     "SA_tropical": 0.44798925601060857,
+     "N_Africa": -0.13340314733887393,
+     "S_Africa": -0.0918277185644838,
+     "Trop_Asia": 0.23298663093820604,
+     "tropical_land": 0.4557450210454569
+    },
+    "anomaly_noOGind_PgC_yr": {
+     "SA_tropical": 0.4286864877350257,
+     "N_Africa": -0.1148150985991947,
+     "S_Africa": -0.10515714558286171,
+     "Trop_Asia": 0.2149497704341914,
+     "tropical_land": 0.42366401398716047
+    },
+    "increment_sd_all_PgC_yr": {
+     "SA_tropical": 0.1567569354292728,
+     "N_Africa": 0.13528405567232224,
+     "S_Africa": 0.12035315372319726,
+     "Trop_Asia": 0.15588344234836723,
+     "tropical_land": 0.25553231304390284
+    }
+   }
+  },
+  "Jul_Aug": {
+   "baseline_mean_PgC_yr": {
+    "all": {
+     "SA_tropical": -0.5980707895750738,
+     "N_Africa": -2.4493081326727215,
+     "S_Africa": 1.794454579941472,
+     "Trop_Asia": -0.5449374035271437,
+     "tropical_land": -1.7978617458334678
+    },
+    "noOGind": {
+     "SA_tropical": -0.5662843348238428,
+     "N_Africa": -2.441167746950879,
+     "S_Africa": 1.7428211407085528,
+     "Trop_Asia": -0.47259940643076237,
+     "tropical_land": -1.7372303474969313
+    }
+   },
+   "2015": {
+    "TA_level_all_minus_noOGind_PgC_yr": 0.04257720078995564,
+    "TA_anomaly_PgC_yr": {
+     "all": -1.2886690194064996,
+     "noOGind": -1.4035842172928366
+    },
+    "TA_anomaly_diff_all_minus_noOGind": 0.11491519788633697,
+    "TA_ratio_absdiff_over_absanom_all": 0.08917355516101529,
+    "anomaly_all_PgC_yr": {
+     "SA_tropical": 0.3135393371622136,
+     "N_Africa": 0.5420374217293735,
+     "S_Africa": 0.9286615806892209,
+     "Trop_Asia": -1.2886690194064996,
+     "tropical_land": 0.49556932017430944
+    },
+    "anomaly_noOGind_PgC_yr": {
+     "SA_tropical": 0.33102476461052954,
+     "N_Africa": 0.5619573329301293,
+     "S_Africa": 0.9760721827176766,
+     "Trop_Asia": -1.4035842172928366,
+     "tropical_land": 0.46547006296549887
+    },
+    "increment_sd_all_PgC_yr": {
+     "SA_tropical": 0.4037644425358891,
+     "N_Africa": 0.3939540660824632,
+     "S_Africa": 0.3451107908515641,
+     "Trop_Asia": 0.4348094856726292,
+     "tropical_land": 0.7936145734912589
+    }
+   },
+   "2023": {
+    "TA_level_all_minus_noOGind_PgC_yr": -0.09241321770094729,
+    "TA_anomaly_PgC_yr": {
+     "all": 0.34071147618419817,
+     "noOGind": 0.3607866967887641
+    },
+    "TA_anomaly_diff_all_minus_noOGind": -0.020075220604565958,
+    "TA_ratio_absdiff_over_absanom_all": 0.05892146877292954,
+    "anomaly_all_PgC_yr": {
+     "SA_tropical": 1.1926793751275224,
+     "N_Africa": 0.5553138475640425,
+     "S_Africa": 0.313471631870905,
+     "Trop_Asia": 0.34071147618419817,
+     "tropical_land": 2.402176330746668
+    },
+    "anomaly_noOGind_PgC_yr": {
+     "SA_tropical": 1.1776617068174196,
+     "N_Africa": 0.548626357850855,
+     "S_Africa": 0.3503951154008125,
+     "Trop_Asia": 0.3607866967887641,
+     "tropical_land": 2.4374698768578513
+    },
+    "increment_sd_all_PgC_yr": {
+     "SA_tropical": 0.3812475986304126,
+     "N_Africa": 0.4178976672454692,
+     "S_Africa": 0.31823713474958276,
+     "Trop_Asia": 0.4668711683840112,
+     "tropical_land": 0.766816330376591
+    }
+   },
+   "2026": {
+    "TA_level_all_minus_noOGind_PgC_yr": -0.03478301437870089,
+    "TA_anomaly_PgC_yr": {
+     "all": 0.6423477083323821,
+     "noOGind": 0.6047927256147017
+    },
+    "TA_anomaly_diff_all_minus_noOGind": 0.03755498271768043,
+    "TA_ratio_absdiff_over_absanom_all": 0.05846519296406931,
+    "anomaly_all_PgC_yr": {
+     "SA_tropical": 0.08571681625311789,
+     "N_Africa": 0.9903158830237206,
+     "S_Africa": 0.15385427393417284,
+     "Trop_Asia": 0.6423477083323821,
+     "tropical_land": 1.8722346815433946
+    },
+    "anomaly_noOGind_PgC_yr": {
+     "SA_tropical": 0.08232373782844965,
+     "N_Africa": 0.9823455103647807,
+     "S_Africa": 0.18196205830805146,
+     "Trop_Asia": 0.6047927256147017,
+     "tropical_land": 1.8514240321159834
+    },
+    "increment_sd_all_PgC_yr": {
+     "SA_tropical": 0.4224593031037415,
+     "N_Africa": 0.34923564110922656,
+     "S_Africa": 0.3469791796825518,
+     "Trop_Asia": 0.4127436734107977,
+     "tropical_land": 0.7571491297514669
+    }
+   }
+  }
+ },
+ "holdout_2026": {
+  "all_B0_minus_A0": {
+   "obspack_all": {
+    "n_sites": 35,
+    "mean_site_rmse_difference": -0.31170163073983703,
+    "ci95": [
+     -0.7347742431525993,
+     0.07089175549879095
+    ],
+    "frac_sites_better": 0.45714285714285713
+   },
+   "obspack_remote_surface": {
+    "n_sites": 5,
+    "mean_site_rmse_difference": -0.27917166867600357,
+    "ci95": [
+     -0.7422169008699925,
+     0.19795528632031462
+    ],
+    "frac_sites_better": 0.6
+   },
+   "obspack_free_trop_aircraft": {
+    "n_sites": 5,
+    "mean_site_rmse_difference": -0.04349329223920319,
+    "ci95": [
+     -0.09907523811049229,
+     0.01537743672552636
+    ],
+    "frac_sites_better": 0.6
+   },
+   "obspack_nonremote_surface": {
+    "n_sites": 19,
+    "mean_site_rmse_difference": 0.03514961267278549,
+    "ci95": [
+     -0.4293313505492822,
+     0.4341340597216592
+    ],
+    "frac_sites_better": 0.3684210526315789
+   },
+   "obspack_tower": {
+    "n_sites": 6,
+    "mean_site_rmse_difference": -1.7607455614171699,
+    "ci95": [
+     -3.110658942695644,
+     -0.4775108672211001
+    ],
+    "frac_sites_better": 0.6666666666666666
+   },
+   "obspack_other_flag1": {
+    "n_sites": 5,
+    "mean_site_rmse_difference": 0.10630865944435039,
+    "ci95": [
+     -0.10640892698462964,
+     0.39211273611027486
+    ],
+    "frac_sites_better": 0.4
+   },
+   "tccon_x2019_no_offset": {
+    "n_sites": 7,
+    "mean_site_rmse_difference": -0.10155860292902726,
+    "ci95": [
+     -0.21896105351734466,
+     0.014160570781797116
+    ],
+    "frac_sites_better": 0.8571428571428571
+   }
+  },
+  "noOGind_B0_minus_A0": {
+   "obspack_all": {
+    "n_sites": 35,
+    "mean_site_rmse_difference": -0.2675765115857767,
+    "ci95": [
+     -0.6880700163648911,
+     0.11625017966983228
+    ],
+    "frac_sites_better": 0.4857142857142857
+   },
+   "obspack_remote_surface": {
+    "n_sites": 5,
+    "mean_site_rmse_difference": -0.3019365323090978,
+    "ci95": [
+     -0.7869913742968276,
+     0.1734283433243407
+    ],
+    "frac_sites_better": 0.6
+   },
+   "obspack_free_trop_aircraft": {
+    "n_sites": 5,
+    "mean_site_rmse_difference": -0.04163581333174361,
+    "ci95": [
+     -0.10318360774734373,
+     0.020639531498520002
+    ],
+    "frac_sites_better": 0.6
+   },
+   "obspack_nonremote_surface": {
+    "n_sites": 19,
+    "mean_site_rmse_difference": 0.13125278132779483,
+    "ci95": [
+     -0.2812542205853721,
+     0.5421922322829124
+    ],
+    "frac_sites_better": 0.3684210526315789
+   },
+   "obspack_tower": {
+    "n_sites": 6,
+    "mean_site_rmse_difference": -1.7482728660272826,
+    "ci95": [
+     -3.112447388074804,
+     -0.4627717691184043
+    ],
+    "frac_sites_better": 0.6666666666666666
+   },
+   "obspack_other_flag1": {
+    "n_sites": 5,
+    "mean_site_rmse_difference": 0.03564030279993191,
+    "ci95": [
+     -0.12480457590239173,
+     0.2572773704996596
+    ],
+    "frac_sites_better": 0.6
+   },
+   "tccon_x2019_no_offset": {
+    "n_sites": 7,
+    "mean_site_rmse_difference": -0.10070657231062617,
+    "ci95": [
+     -0.22980224532951657,
+     0.020873631242357575
+    ],
+    "frac_sites_better": 0.7142857142857143
+   }
+  },
+  "oco_only_B0_minus_A0": {
+   "obspack_all": {
+    "n_sites": 35,
+    "mean_site_rmse_difference": 0.49023310411878435,
+    "ci95": [
+     0.11332457941996348,
+     0.8875559480248271
+    ],
+    "frac_sites_better": 0.22857142857142856
+   },
+   "obspack_remote_surface": {
+    "n_sites": 5,
+    "mean_site_rmse_difference": 0.8839142109096322,
+    "ci95": [
+     0.09046601720920186,
+     2.3345764616858493
+    ],
+    "frac_sites_better": 0.0
+   },
+   "obspack_free_trop_aircraft": {
+    "n_sites": 5,
+    "mean_site_rmse_difference": -0.03820186063666999,
+    "ci95": [
+     -0.10420113276396455,
+     0.0386560023260283
+    ],
+    "frac_sites_better": 0.8
+   },
+   "obspack_nonremote_surface": {
+    "n_sites": 19,
+    "mean_site_rmse_difference": 0.2484008866551263,
+    "ci95": [
+     -0.23595188765355768,
+     0.6892918753864189
+    ],
+    "frac_sites_better": 0.3157894736842105
+   },
+   "obspack_tower": {
+    "n_sites": 6,
+    "mean_site_rmse_difference": 0.7993097579780791,
+    "ci95": [
+     -0.1366401850365143,
+     2.096164602440713
+    ],
+    "frac_sites_better": 0.3333333333333333
+   },
+   "obspack_other_flag1": {
+    "n_sites": 5,
+    "mean_site_rmse_difference": 0.9195469697411307,
+    "ci95": [
+     0.29708880518662556,
+     1.8593766656805655
+    ],
+    "frac_sites_better": 0.0
+   },
+   "tccon_x2019_no_offset": {
+    "n_sites": 7,
+    "mean_site_rmse_difference": -0.09361022345802385,
+    "ci95": [
+     -0.1567200665072582,
+     -0.0004109067957882414
+    ],
+    "frac_sites_better": 0.8571428571428571
+   }
+  },
+  "obspack_only_B0_minus_A0": {
+   "obspack_all": {
+    "n_sites": 35,
+    "mean_site_rmse_difference": -0.1729602358087613,
+    "ci95": [
+     -0.6796775571891737,
+     0.3498669484340915
+    ],
+    "frac_sites_better": 0.5714285714285714
+   },
+   "obspack_remote_surface": {
+    "n_sites": 5,
+    "mean_site_rmse_difference": -0.4606010648667656,
+    "ci95": [
+     -0.9101701054464255,
+     -0.05055523124070751
+    ],
+    "frac_sites_better": 0.8
+   },
+   "obspack_free_trop_aircraft": {
+    "n_sites": 5,
+    "mean_site_rmse_difference": -0.07089462331829503,
+    "ci95": [
+     -0.1950794466712596,
+     0.04276359502865492
+    ],
+    "frac_sites_better": 0.6
+   },
+   "obspack_nonremote_surface": {
+    "n_sites": 19,
+    "mean_site_rmse_difference": 0.49797188490954813,
+    "ci95": [
+     -0.07043969656147306,
+     1.1599921181738362
+    ],
+    "frac_sites_better": 0.3684210526315789
+   },
+   "obspack_tower": {
+    "n_sites": 6,
+    "mean_site_rmse_difference": -1.743189987087798,
+    "ci95": [
+     -3.0885901710385095,
+     -0.4705900492391925
+    ],
+    "frac_sites_better": 0.6666666666666666
+   },
+   "obspack_other_flag1": {
+    "n_sites": 5,
+    "mean_site_rmse_difference": -0.7688385289583277,
+    "ci95": [
+     -1.5798484864899278,
+     -0.1619343326487972
+    ],
+    "frac_sites_better": 1.0
+   },
+   "tccon_x2019_no_offset": {
+    "n_sites": 7,
+    "mean_site_rmse_difference": -0.1951418417799722,
+    "ci95": [
+     -0.3858461187880005,
+     -0.004620494598182463
+    ],
+    "frac_sites_better": 0.7142857142857143
+   }
+  },
+  "B0_noOGind_minus_all": {
+   "obspack_all": {
+    "n_sites": 35,
+    "mean_site_rmse_difference": 0.04494540282308995,
+    "ci95": [
+     -0.013484361151984666,
+     0.1291146831558554
+    ],
+    "frac_sites_better": 0.5428571428571428
+   },
+   "obspack_remote_surface": {
+    "n_sites": 5,
+    "mean_site_rmse_difference": -0.021384278415853043,
+    "ci95": [
+     -0.04582637482465322,
+     0.003075594176233265
+    ],
+    "frac_sites_better": 0.8
+   },
+   "obspack_free_trop_aircraft": {
+    "n_sites": 5,
+    "mean_site_rmse_difference": 0.0015583466508810816,
+    "ci95": [
+     -0.011011112080247742,
+     0.014972777235931201
+    ],
+    "frac_sites_better": 0.6
+   },
+   "obspack_nonremote_surface": {
+    "n_sites": 19,
+    "mean_site_rmse_difference": 0.09638055742189286,
+    "ci95": [
+     -0.008457359318057186,
+     0.24172324102649212
+    ],
+    "frac_sites_better": 0.5263157894736842
+   },
+   "obspack_tower": {
+    "n_sites": 6,
+    "mean_site_rmse_difference": 0.01574881725761738,
+    "ci95": [
+     0.003626067941794986,
+     0.029282334443043883
+    ],
+    "frac_sites_better": 0.16666666666666666
+   },
+   "obspack_other_flag1": {
+    "n_sites": 5,
+    "mean_site_rmse_difference": -0.07145827133278551,
+    "ci95": [
+     -0.13237585292444085,
+     -0.02174927786915872
+    ],
+    "frac_sites_better": 0.8
+   },
+   "tccon_x2019_no_offset": {
+    "n_sites": 7,
+    "mean_site_rmse_difference": -0.010063815245660674,
+    "ci95": [
+     -0.020596126366485636,
+     0.0001280943055415992
+    ],
+    "frac_sites_better": 0.7142857142857143
+   }
+  }
+ },
+ "fire_missing_from_2026_prior_GFED5_rate_PgC_yr": {
+  "SA_tropical": 0.0017160396075718385,
+  "N_Africa": -0.1341878563465223,
+  "S_Africa": -0.02480447206491212,
+  "Trop_Asia": 0.14143365950591016,
+  "TA_EQAS_part": 0.0921882580692226,
+  "tropical_land": -0.015842629297952413
+ },
+ "context_post_hoc_truncation_T_minus_full_PgC_yr": {
+  "2015": {
+   "Jan_Aug": {
+    "SA_tropical": 0.15000535081870625,
+    "N_Africa": 0.25419874807444165,
+    "S_Africa": 0.16705877238053302,
+    "Trop_Asia": 0.21881736130115637,
+    "tropical_land": 0.7900802325748371
+   },
+   "Jul_Aug": {
+    "SA_tropical": 0.8977839766311839,
+    "N_Africa": 0.1863497086929875,
+    "S_Africa": 0.8966971483739283,
+    "Trop_Asia": 1.047954736660372,
+    "tropical_land": 3.0287855703584725
+   }
+  },
+  "2017": {
+   "Jan_Aug": {
+    "SA_tropical": -0.48703743923838744,
+    "N_Africa": -0.36187662985956104,
+    "S_Africa": -0.03034886942636672,
+    "Trop_Asia": -0.3086107271178417,
+    "tropical_land": -1.1878736656421571
+   },
+   "Jul_Aug": {
+    "SA_tropical": -1.6190135126347989,
+    "N_Africa": -1.721426480206734,
+    "S_Africa": 0.10059648126026932,
+    "Trop_Asia": -1.0707590044034663,
+    "tropical_land": -4.31060251598473
+   }
+  },
+  "2018": {
+   "Jan_Aug": {
+    "SA_tropical": 0.08723883154275625,
+    "N_Africa": -0.09158561487328831,
+    "S_Africa": 0.16934908866311216,
+    "Trop_Asia": -0.22673562150845772,
+    "tropical_land": -0.06173331617587685
+   },
+   "Jul_Aug": {
+    "SA_tropical": 0.6834634446385233,
+    "N_Africa": -0.8610359377592514,
+    "S_Africa": 1.1578180280259924,
+    "Trop_Asia": -0.34512738676099286,
+    "tropical_land": 0.6351181481442709
+   }
+  },
+  "2020": {
+   "Jan_Aug": {
+    "SA_tropical": 0.013621937886210134,
+    "N_Africa": 0.10909123705673363,
+    "S_Africa": 0.01937858000008119,
+    "Trop_Asia": 0.07295553237317454,
+    "tropical_land": 0.2150472873161995
+   },
+   "Jul_Aug": {
+    "SA_tropical": 0.1002287898195029,
+    "N_Africa": -0.1655546661552849,
+    "S_Africa": 0.5567215282161091,
+    "Trop_Asia": 0.7727360727597731,
+    "tropical_land": 1.2641317246400994
+   }
+  },
+  "2023": {
+   "Jan_Aug": {
+    "SA_tropical": 0.09439872079352629,
+    "N_Africa": 0.1977327316713906,
+    "S_Africa": -0.039448540979499236,
+    "Trop_Asia": -0.12872108012565886,
+    "tropical_land": 0.1239618313597581
+   },
+   "Jul_Aug": {
+    "SA_tropical": 0.7336780790027904,
+    "N_Africa": 0.7563596509259933,
+    "S_Africa": 0.12008100584398584,
+    "Trop_Asia": -0.2466442399774069,
+    "tropical_land": 1.3634744957953626
+   }
+  },
+  "2024": {
+   "Jan_Aug": {
+    "SA_tropical": 0.06624312103082985,
+    "N_Africa": 0.15239944927637517,
+    "S_Africa": 0.15131531467503279,
+    "Trop_Asia": -0.12261268504791445,
+    "tropical_land": 0.2473451999343228
+   },
+   "Jul_Aug": {
+    "SA_tropical": 0.3480267729093547,
+    "N_Africa": 0.5498491698765995,
+    "S_Africa": 0.9255185516817925,
+    "Trop_Asia": -0.24679512272859044,
+    "tropical_land": 1.5765993717391573
+   }
+  }
+ },
+ "inputs_sha256": {
+  "tconf_2015.json": "23ca3ec08dad4afd336d17f87dc3e1a9404e6891f7626b1bf85dda27ae5322f3",
+  "tconf_2017.json": "7a06aaf0f5e323ae99a53c3312481dbeff6d8e19594861646334b5c4fad7a284",
+  "tconf_2018.json": "72571cd3638aa6230fad5cf2fd72bd5935822cbd45ac23e440b4e75fedf8eb34",
+  "tconf_2020.json": "1da7b013340d48ed028d8eea9739c71cd5a5afb7f779472944f36a3ef7bb6585",
+  "tconf_2023.json": "235d3109372dff736ad910543ec6c7db6cdbd7c03926527077f2795623a51be9",
+  "tconf_2024.json": "76bfa53997843dc633bb4995336fae87f22d73b0c5fd4be973c3cd4e1d2b421c",
+  "tconf_2026.json": "d3101216558052d16794b5b87238e2655d7d18c0f94c05c8b71e8ed52cbe6aa4",
+  "fire_missing_2026.json": "ca5740e79a0d6ef7a8d6de20c61bb9912a0d0dd99a9c41902ab5716b66db9d87"
+ },
+ "script_sha256": "434a4ec5e815f38a830ced5ea24661285f096a80ee68cd3cff51e3a33d1cecaf"
+}

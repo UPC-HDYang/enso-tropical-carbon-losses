@@ -1,0 +1,27 @@
+{
+ "year": 2024,
+ "monthly_identical": true,
+ "glob_identical": true,
+ "checks_identical": true,
+ "checks": {
+  "segA_identity": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "pulse_rel_err_max": 2.512657997555401e-05,
+  "segB_global_rel_err_max": 4.856854528321424e-06,
+  "segB_pulses_max_abs": 0.0
+ },
+ "script_sha256": "5b0fe6e7a2bbcaa267e3ce2dee306ab33a28151018107390dbb5ced4a0fe498f",
+ "gate_pass": true
+}

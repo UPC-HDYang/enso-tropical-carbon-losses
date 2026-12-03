@@ -1,0 +1,57 @@
+{
+ "script_sha256": "eec5b187d1108b8939b2cc25e1ff79a1d0a8ce8b025b8e9a8a2cae262553fb62",
+ "label": "extra descriptive check, not pre-specified",
+ "r_monthly_anom_1991_2025": 0.9171745491304115,
+ "n_months": 420,
+ "overlap_2026_mm_per_day": {
+  "2026-01": {
+   "era5": -2.3627565168693696,
+   "gpcp": -0.5185642180297112
+  },
+  "2026-02": {
+   "era5": 0.19368617301070756,
+   "gpcp": 0.63800084696331
+  },
+  "2026-03": {
+   "era5": -1.6465056869845132,
+   "gpcp": -0.7838233538781942
+  },
+  "2026-04": {
+   "era5": -1.1241981622060049,
+   "gpcp": -0.9164496973976748
+  },
+  "2026-05": {
+   "era5": 0.586742415298839,
+   "gpcp": 0.8870182635626698
+  },
+  "2026-06": {
+   "era5": -2.1240148698203365,
+   "gpcp": -1.1721459343527965
+  }
+ },
+ "era5_2026_jul_sep_anom_mm_per_day": {
+  "2026-07": -2.8694221828784174,
+  "2026-08": -3.577402524618606,
+  "2026-09": -3.4644324013123557
+ },
+ "era5_2015_jul_oct_anom_mm_per_day": {
+  "2015-07": -2.126219524193483,
+  "2015-08": -2.418532374371198,
+  "2015-09": -2.5663678214562182,
+  "2015-10": -3.359502422736451
+ },
+ "era5_1997_jul_oct_anom_mm_per_day": {
+  "1997-07": -0.960463410138833,
+  "1997-08": -3.344215382520747,
+  "1997-09": -3.2130300224706834,
+  "1997-10": -3.0716264255441734
+ },
+ "inputs_sha256": {
+  "enso_carbon/data/raw/gfed5.1_ecosystem/GFED5.1_ecosystem_2015.nc": "ef0a82050c66c850e010288ba87f978e05f55d749d118f247e769782ea5e173e",
+  "enso_carbon/data/raw/era5_monthly/era5_monthly_2m_dewpoint_temperature+total_precipitation_1991-2025_0.5deg.nc": "8a17fbfaa5593488bcf88ff1d9c9586a95ee4669ad7879a5b91a0148d08b6ca7",
+  "enso_carbon/processed/era5_unzip/era5_monthly_2m_dewpoint_temperature+total_precipitation_1991-2025_0.5deg/data_stream-moda_stepType-avgad.nc": "e67c178a8f0c214c52f8a65c22c4243d6c5b030753475d43a140c829d0966d31",
+  "enso_carbon/data/raw/era5_monthly/era5_monthly_6vars_2026-01-09_0.5deg.nc": "25d11dfed5b072abdfa01ada4674bd6789af5477be617902334da1375726c162",
+  "enso_carbon/processed/era5_unzip/era5_monthly_6vars_2026-01-09_0.5deg/data_stream-moda_stepType-avgad.nc": "3945645849702a86270e3836e02cc3122ff35e3d54ecf118dea43244561296b2",
+  "enso_carbon/data/raw/gpcp_v23/precip.mon.mean.nc": "d31c53ab8180a883bd01442212948c3db4372d481b94a90e69d3d86bb65d7f68"
+ }
+}

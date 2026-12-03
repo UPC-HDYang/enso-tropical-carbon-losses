@@ -1,0 +1,803 @@
+{
+ "label": "post hoc, not pre-specified (addendum 15); descriptive",
+ "addendum15_sha256": "084b1882dfcd364acc259277cad5deb59fe3716d73cd045e7a8dc496ee31271f",
+ "design_sha256": "cc7c0c74e50c38cc75c63fb21a8c48f8bf7ce271f3e32e31a61149cc4df6409a",
+ "script_sha256": "13a24cf97b36d38a97ebd110b3ff1a937a35f7c71b55b9b8095e5e049a62b8cb",
+ "seed": 20261122,
+ "n_bootstrap": 10000,
+ "M1_growth_rate": {
+  "n_years": 42,
+  "coef": {
+   "intercept": 0.08616562337593732,
+   "E_ppm_per_yr": 0.44520237763937937,
+   "N_degC": 0.47595988385344173
+  },
+  "se_ols": {
+   "intercept": 0.3128031242104689,
+   "E_ppm_per_yr": 0.0691937799178401,
+   "N_degC": 0.07288461311674194
+  },
+  "ci95_t": {
+   "intercept": [
+    -0.5465384157237185,
+    0.7188696624755933
+   ],
+   "E_ppm_per_yr": [
+    0.30524474727654016,
+    0.5851600080022186
+   ],
+   "N_degC": [
+    0.32853683869181344,
+    0.6233829290150701
+   ]
+  },
+  "t_0975": 2.0226909200367906,
+  "ci90_block_bootstrap": {
+   "intercept": [
+    -0.5648813092097377,
+    0.7532523087629153
+   ],
+   "E_ppm_per_yr": [
+    0.2926072905879698,
+    0.5814432021899933
+   ],
+   "N_degC": [
+    0.3408925759690628,
+    0.5503089712136217
+   ]
+  },
+  "block_years": 4,
+  "r2": 0.7063337190270582,
+  "residual_lag1_autocorrelation": 0.052966928685186244,
+  "reproduces_stored_fit": true
+ },
+ "driver_regressions": {
+  "block_months": 24,
+  "predictors": [
+   "t2m_K",
+   "vpd_kPa",
+   "soilwater_root_m3m3",
+   "sw_down_Wm2"
+  ],
+  "products": {
+   "CT2026_grid": {
+    "SA_tropical": {
+     "n_months": 288,
+     "R2": 0.06429992553876163,
+     "coef": {
+      "t2m_K": 0.1614299542146312,
+      "vpd_kPa": 0.08560566682554677,
+      "soilwater_root_m3m3": -0.1419431189508816,
+      "sw_down_Wm2": -0.1843087817564235
+     },
+     "se_ols": {
+      "t2m_K": 0.09809643876535033,
+      "vpd_kPa": 0.14251354103913327,
+      "soilwater_root_m3m3": 0.11159779913050295,
+      "sw_down_Wm2": 0.09741188115126678
+     },
+     "ci90_block_bootstrap": {
+      "t2m_K": [
+       0.002446819551630868,
+       0.28091346848679694
+      ],
+      "vpd_kPa": [
+       -0.19584550615044263,
+       0.38337488361821215
+      ],
+      "soilwater_root_m3m3": [
+       -0.3202959204127992,
+       0.08087281683215587
+      ],
+      "sw_down_Wm2": [
+       -0.31539504676346963,
+       -0.08545821534566268
+      ]
+     },
+     "ci90_excludes_zero": {
+      "t2m_K": true,
+      "vpd_kPa": false,
+      "soilwater_root_m3m3": false,
+      "sw_down_Wm2": true
+     }
+    },
+    "N_Africa": {
+     "n_months": 288,
+     "R2": 0.05718711790750575,
+     "coef": {
+      "t2m_K": -0.12231244910517153,
+      "vpd_kPa": 0.3081872503075334,
+      "soilwater_root_m3m3": -0.10388670767254038,
+      "sw_down_Wm2": -0.26644619418954274
+     },
+     "se_ols": {
+      "t2m_K": 0.11737832855243445,
+      "vpd_kPa": 0.13183209397678664,
+      "soilwater_root_m3m3": 0.061211815978423186,
+      "sw_down_Wm2": 0.09178394357402252
+     },
+     "ci90_block_bootstrap": {
+      "t2m_K": [
+       -0.4111948509378098,
+       0.0566319785904099
+      ],
+      "vpd_kPa": [
+       0.06740794918444358,
+       0.6612718055684759
+      ],
+      "soilwater_root_m3m3": [
+       -0.2838687626955595,
+       0.03735486411919831
+      ],
+      "sw_down_Wm2": [
+       -0.470708571881427,
+       -0.13228418090157698
+      ]
+     },
+     "ci90_excludes_zero": {
+      "t2m_K": false,
+      "vpd_kPa": true,
+      "soilwater_root_m3m3": false,
+      "sw_down_Wm2": true
+     }
+    },
+    "S_Africa": {
+     "n_months": 288,
+     "R2": 0.15075235935289621,
+     "coef": {
+      "t2m_K": 0.07406248515437583,
+      "vpd_kPa": 0.21899184689266865,
+      "soilwater_root_m3m3": -0.2618987727714005,
+      "sw_down_Wm2": -0.18633694095207662
+     },
+     "se_ols": {
+      "t2m_K": 0.09027172831564138,
+      "vpd_kPa": 0.14886541559003402,
+      "soilwater_root_m3m3": 0.0811528920233853,
+      "sw_down_Wm2": 0.10466719814988894
+     },
+     "ci90_block_bootstrap": {
+      "t2m_K": [
+       -0.056857834676509296,
+       0.22033280215748155
+      ],
+      "vpd_kPa": [
+       0.0738273774780305,
+       0.4044314303099123
+      ],
+      "soilwater_root_m3m3": [
+       -0.37590795947001254,
+       -0.13370671760051642
+      ],
+      "sw_down_Wm2": [
+       -0.34674336953055734,
+       -0.04291888710021894
+      ]
+     },
+     "ci90_excludes_zero": {
+      "t2m_K": false,
+      "vpd_kPa": true,
+      "soilwater_root_m3m3": true,
+      "sw_down_Wm2": true
+     }
+    },
+    "Trop_Asia": {
+     "n_months": 288,
+     "R2": 0.06418568288614601,
+     "coef": {
+      "t2m_K": 0.0733689055776524,
+      "vpd_kPa": -0.0521660486737333,
+      "soilwater_root_m3m3": -0.12757713928732628,
+      "sw_down_Wm2": -0.30702254369701737
+     },
+     "se_ols": {
+      "t2m_K": 0.07078588680347253,
+      "vpd_kPa": 0.10824130743618088,
+      "soilwater_root_m3m3": 0.08941835327746324,
+      "sw_down_Wm2": 0.09122244736895559
+     },
+     "ci90_block_bootstrap": {
+      "t2m_K": [
+       -0.03296734724156955,
+       0.16823035116020368
+      ],
+      "vpd_kPa": [
+       -0.17825991018585308,
+       0.10445992103958077
+      ],
+      "soilwater_root_m3m3": [
+       -0.28792745206077,
+       0.06838843348810277
+      ],
+      "sw_down_Wm2": [
+       -0.43166905901235364,
+       -0.14060903271968458
+      ]
+     },
+     "ci90_excludes_zero": {
+      "t2m_K": false,
+      "vpd_kPa": false,
+      "soilwater_root_m3m3": false,
+      "sw_down_Wm2": true
+     }
+    },
+    "EQAS": {
+     "n_months": 288,
+     "R2": 0.09656944449867289,
+     "coef": {
+      "t2m_K": 0.10718661411478664,
+      "vpd_kPa": -0.1679579390936174,
+      "soilwater_root_m3m3": 0.20977439332615053,
+      "sw_down_Wm2": 0.043904299982126346
+     },
+     "se_ols": {
+      "t2m_K": 0.061754886712213276,
+      "vpd_kPa": 0.15442904080392683,
+      "soilwater_root_m3m3": 0.12363319481671124,
+      "sw_down_Wm2": 0.11400534400602853
+     },
+     "ci90_block_bootstrap": {
+      "t2m_K": [
+       0.008686298561568589,
+       0.2731482412555647
+      ],
+      "vpd_kPa": [
+       -0.3772315924445916,
+       0.1148322462238034
+      ],
+      "soilwater_root_m3m3": [
+       0.027459181827378925,
+       0.39998792645099573
+      ],
+      "sw_down_Wm2": [
+       -0.17540009945023124,
+       0.1740821765846229
+      ]
+     },
+     "ci90_excludes_zero": {
+      "t2m_K": true,
+      "vpd_kPa": false,
+      "soilwater_root_m3m3": true,
+      "sw_down_Wm2": false
+     }
+    }
+   },
+   "CAMS_surface": {
+    "SA_tropical": {
+     "n_months": 288,
+     "R2": 0.060580877191556026,
+     "coef": {
+      "t2m_K": 0.24590664124575687,
+      "vpd_kPa": -0.36365451722074005,
+      "soilwater_root_m3m3": -0.19773682071599186,
+      "sw_down_Wm2": 0.13754845298659357
+     },
+     "se_ols": {
+      "t2m_K": 0.0982911932688694,
+      "vpd_kPa": 0.14279647846560004,
+      "soilwater_root_m3m3": 0.11181935838624178,
+      "sw_down_Wm2": 0.09760527657712778
+     },
+     "ci90_block_bootstrap": {
+      "t2m_K": [
+       0.048997135904796554,
+       0.4295389029857013
+      ],
+      "vpd_kPa": [
+       -0.5399654873475953,
+       -0.04595426473175557
+      ],
+      "soilwater_root_m3m3": [
+       -0.4464943565650125,
+       0.07282043958989914
+      ],
+      "sw_down_Wm2": [
+       -0.07382035830821204,
+       0.3404098398163573
+      ]
+     },
+     "ci90_excludes_zero": {
+      "t2m_K": true,
+      "vpd_kPa": true,
+      "soilwater_root_m3m3": false,
+      "sw_down_Wm2": false
+     }
+    },
+    "N_Africa": {
+     "n_months": 288,
+     "R2": 0.10134954774949678,
+     "coef": {
+      "t2m_K": -0.07298264350878464,
+      "vpd_kPa": 0.42361361818971655,
+      "soilwater_root_m3m3": 0.003237147067641208,
+      "sw_down_Wm2": -0.22718259533418345
+     },
+     "se_ols": {
+      "t2m_K": 0.11459629206645895,
+      "vpd_kPa": 0.12870748230452098,
+      "soilwater_root_m3m3": 0.059761007234382164,
+      "sw_down_Wm2": 0.08960853110224261
+     },
+     "ci90_block_bootstrap": {
+      "t2m_K": [
+       -0.3691881834482852,
+       0.2148131000452382
+      ],
+      "vpd_kPa": [
+       0.08023197782416935,
+       0.7661576000403933
+      ],
+      "soilwater_root_m3m3": [
+       -0.10737934358623265,
+       0.14806648542461806
+      ],
+      "sw_down_Wm2": [
+       -0.43089889511968105,
+       0.03388331375456138
+      ]
+     },
+     "ci90_excludes_zero": {
+      "t2m_K": false,
+      "vpd_kPa": true,
+      "soilwater_root_m3m3": false,
+      "sw_down_Wm2": false
+     }
+    },
+    "S_Africa": {
+     "n_months": 288,
+     "R2": 0.08303016203297175,
+     "coef": {
+      "t2m_K": 0.0355880763666514,
+      "vpd_kPa": 0.2507881315000692,
+      "soilwater_root_m3m3": -0.13293569614380493,
+      "sw_down_Wm2": -0.14759363922252164
+     },
+     "se_ols": {
+      "t2m_K": 0.09380200214161637,
+      "vpd_kPa": 0.15468712400368942,
+      "soilwater_root_m3m3": 0.08432655376619133,
+      "sw_down_Wm2": 0.10876043838092443
+     },
+     "ci90_block_bootstrap": {
+      "t2m_K": [
+       -0.18905589536951362,
+       0.19794677743004388
+      ],
+      "vpd_kPa": [
+       -0.10963622570618653,
+       0.5203620657232919
+      ],
+      "soilwater_root_m3m3": [
+       -0.4246752392879253,
+       0.05371853142067491
+      ],
+      "sw_down_Wm2": [
+       -0.31089112720998435,
+       0.04807559860544305
+      ]
+     },
+     "ci90_excludes_zero": {
+      "t2m_K": false,
+      "vpd_kPa": false,
+      "soilwater_root_m3m3": false,
+      "sw_down_Wm2": false
+     }
+    },
+    "Trop_Asia": {
+     "n_months": 288,
+     "R2": 0.11403739834169191,
+     "coef": {
+      "t2m_K": 0.10721373219793473,
+      "vpd_kPa": 0.3038259897796315,
+      "soilwater_root_m3m3": -0.048574903484701185,
+      "sw_down_Wm2": -0.47599793221864023
+     },
+     "se_ols": {
+      "t2m_K": 0.06887466976562859,
+      "vpd_kPa": 0.10531879504970916,
+      "soilwater_root_m3m3": 0.08700406014648486,
+      "sw_down_Wm2": 0.08875944374608061
+     },
+     "ci90_block_bootstrap": {
+      "t2m_K": [
+       0.014590295430485664,
+       0.21120791117689383
+      ],
+      "vpd_kPa": [
+       0.13655615735363352,
+       0.5501888225945115
+      ],
+      "soilwater_root_m3m3": [
+       -0.23830291039771553,
+       0.18030206006138358
+      ],
+      "sw_down_Wm2": [
+       -0.6185589562322157,
+       -0.36677157736005744
+      ]
+     },
+     "ci90_excludes_zero": {
+      "t2m_K": true,
+      "vpd_kPa": true,
+      "soilwater_root_m3m3": false,
+      "sw_down_Wm2": true
+     }
+    },
+    "EQAS": {
+     "n_months": 288,
+     "R2": 0.06426397962925512,
+     "coef": {
+      "t2m_K": 0.1642567273640379,
+      "vpd_kPa": -0.025443813992490044,
+      "soilwater_root_m3m3": 0.12667309943635693,
+      "sw_down_Wm2": -0.11838766203864294
+     },
+     "se_ols": {
+      "t2m_K": 0.06284932469646295,
+      "vpd_kPa": 0.15716587698200432,
+      "soilwater_root_m3m3": 0.12582425809486297,
+      "sw_down_Wm2": 0.11602577972424309
+     },
+     "ci90_block_bootstrap": {
+      "t2m_K": [
+       0.10846596483220718,
+       0.3514764177726993
+      ],
+      "vpd_kPa": [
+       -0.24139017643246793,
+       0.26875818392884826
+      ],
+      "soilwater_root_m3m3": [
+       -0.0763538579165008,
+       0.3229947503364549
+      ],
+      "sw_down_Wm2": [
+       -0.4134062926032983,
+       0.01776526731833265
+      ]
+     },
+     "ci90_excludes_zero": {
+      "t2m_K": true,
+      "vpd_kPa": false,
+      "soilwater_root_m3m3": false,
+      "sw_down_Wm2": false
+     }
+    }
+   },
+   "Jena_r57_v2025": {
+    "SA_tropical": {
+     "n_months": 288,
+     "R2": 0.5046051917012937,
+     "coef": {
+      "t2m_K": 0.7965576947726387,
+      "vpd_kPa": -0.6360334383108331,
+      "soilwater_root_m3m3": -0.34783153092348573,
+      "sw_down_Wm2": 0.16686390303670326
+     },
+     "se_ols": {
+      "t2m_K": 0.07137738528613637,
+      "vpd_kPa": 0.10369636304100845,
+      "soilwater_root_m3m3": 0.08120130767108297,
+      "sw_down_Wm2": 0.07087928430320589
+     },
+     "ci90_block_bootstrap": {
+      "t2m_K": [
+       0.6013675749485484,
+       0.906646453802917
+      ],
+      "vpd_kPa": [
+       -0.8292269649284413,
+       -0.39601240818789135
+      ],
+      "soilwater_root_m3m3": [
+       -0.544099931797994,
+       -0.20844538963229695
+      ],
+      "sw_down_Wm2": [
+       0.07314692046674891,
+       0.2527904030471718
+      ]
+     },
+     "ci90_excludes_zero": {
+      "t2m_K": true,
+      "vpd_kPa": true,
+      "soilwater_root_m3m3": true,
+      "sw_down_Wm2": true
+     }
+    },
+    "N_Africa": {
+     "n_months": 288,
+     "R2": 0.1189286936104007,
+     "coef": {
+      "t2m_K": 0.3037715947832866,
+      "vpd_kPa": 0.015071180242996973,
+      "soilwater_root_m3m3": -0.08939244747733552,
+      "sw_down_Wm2": 0.10160064944005925
+     },
+     "se_ols": {
+      "t2m_K": 0.11346990623111002,
+      "vpd_kPa": 0.1274423952553941,
+      "soilwater_root_m3m3": 0.05917360644818609,
+      "sw_down_Wm2": 0.08872775408633833
+     },
+     "ci90_block_bootstrap": {
+      "t2m_K": [
+       0.10973194947084958,
+       0.5149723318512057
+      ],
+      "vpd_kPa": [
+       -0.2763364199012964,
+       0.24087053770788172
+      ],
+      "soilwater_root_m3m3": [
+       -0.26419526290029843,
+       -0.01817294860843922
+      ],
+      "sw_down_Wm2": [
+       -0.06168444252270828,
+       0.25500399014996433
+      ]
+     },
+     "ci90_excludes_zero": {
+      "t2m_K": true,
+      "vpd_kPa": false,
+      "soilwater_root_m3m3": true,
+      "sw_down_Wm2": false
+     }
+    },
+    "S_Africa": {
+     "n_months": 288,
+     "R2": 0.34070159954518653,
+     "coef": {
+      "t2m_K": 0.6207681508768236,
+      "vpd_kPa": -0.24573284419641095,
+      "soilwater_root_m3m3": -0.20406539184072775,
+      "sw_down_Wm2": 0.014760222435441055
+     },
+     "se_ols": {
+      "t2m_K": 0.07953816988304382,
+      "vpd_kPa": 0.13116490551182286,
+      "soilwater_root_m3m3": 0.07150358847331294,
+      "sw_down_Wm2": 0.09222197849717692
+     },
+     "ci90_block_bootstrap": {
+      "t2m_K": [
+       0.5305683027611121,
+       0.7712030862482339
+      ],
+      "vpd_kPa": [
+       -0.5336848341601607,
+       -0.07837144854344986
+      ],
+      "soilwater_root_m3m3": [
+       -0.31186669781239434,
+       -0.0741506974324349
+      ],
+      "sw_down_Wm2": [
+       -0.11553087654940965,
+       0.19124202965055861
+      ]
+     },
+     "ci90_excludes_zero": {
+      "t2m_K": true,
+      "vpd_kPa": true,
+      "soilwater_root_m3m3": true,
+      "sw_down_Wm2": false
+     }
+    },
+    "Trop_Asia": {
+     "n_months": 288,
+     "R2": 0.2721687957577368,
+     "coef": {
+      "t2m_K": 0.5537757435020765,
+      "vpd_kPa": -0.1568811277635874,
+      "soilwater_root_m3m3": 0.0014124599545937977,
+      "sw_down_Wm2": -0.26741812389437686
+     },
+     "se_ols": {
+      "t2m_K": 0.062426238924446965,
+      "vpd_kPa": 0.09545826187451344,
+      "soilwater_root_m3m3": 0.07885825463241478,
+      "sw_down_Wm2": 0.08044928942597986
+     },
+     "ci90_block_bootstrap": {
+      "t2m_K": [
+       0.4281821795784233,
+       0.6004476540739903
+      ],
+      "vpd_kPa": [
+       -0.31614827779101795,
+       -0.013773909822443895
+      ],
+      "soilwater_root_m3m3": [
+       -0.08902337668379624,
+       0.0775055570594539
+      ],
+      "sw_down_Wm2": [
+       -0.42169680359100276,
+       -0.14408262887721168
+      ]
+     },
+     "ci90_excludes_zero": {
+      "t2m_K": true,
+      "vpd_kPa": true,
+      "soilwater_root_m3m3": false,
+      "sw_down_Wm2": true
+     }
+    },
+    "EQAS": {
+     "n_months": 288,
+     "R2": 0.4760374511606196,
+     "coef": {
+      "t2m_K": 0.43433969095807934,
+      "vpd_kPa": -0.9660547715547437,
+      "soilwater_root_m3m3": -0.04959006262798596,
+      "sw_down_Wm2": 0.23136482867455593
+     },
+     "se_ols": {
+      "t2m_K": 0.047029901038998415,
+      "vpd_kPa": 0.11760660399883408,
+      "soilwater_root_m3m3": 0.09415379457274942,
+      "sw_down_Wm2": 0.08682163197070712
+     },
+     "ci90_block_bootstrap": {
+      "t2m_K": [
+       0.31288967512246363,
+       0.509952660848502
+      ],
+      "vpd_kPa": [
+       -1.4378255227488832,
+       -0.6404000226955483
+      ],
+      "soilwater_root_m3m3": [
+       -0.23849206184092317,
+       0.08894960309489006
+      ],
+      "sw_down_Wm2": [
+       0.11191591257428539,
+       0.39105856906805986
+      ]
+     },
+     "ci90_excludes_zero": {
+      "t2m_K": true,
+      "vpd_kPa": true,
+      "soilwater_root_m3m3": false,
+      "sw_down_Wm2": true
+     }
+    }
+   }
+  },
+  "reproduces_stored_fit": true
+ },
+ "inputs_sha256": {
+  "enso_carbon/analysis/r1r2_global.json": "a01ab85d2e6c5100854a7d2e20ef20a5111fbe5d487d3fc4832e57dbc16a92d1",
+  "enso_carbon/data/raw/noaa_co2/co2_gr_gl.txt": "7436b8f62038f4e9a19e8ef5e2e83e4151dd282f6ac46e19c9886892ab815960",
+  "enso_carbon/analysis/r1_drivers.json": "78ece74ef183d47fd1a69a3ea5d24b8438aefcf156a596b8cfa698ef51347f9a",
+  "enso_carbon/data/raw/era5_monthly/era5_monthly_2m_temperature_1979-2025_0.5deg.nc": "8480963d39e379a73f43f72c900be1a70d2181ea1161197ccaa81d6b2b18663d",
+  "enso_carbon/data/raw/era5_monthly/era5_monthly_2m_temperature_2026-01-09_0.5deg.nc": "c3f5d0c629b6b9168a10e94e5b6b207c2612abad577b68bf53d4af6a37a5ee98",
+  "gcb2d/data/aux/land_sea_mask_0.5deg.nc": "24c24bd5a398ff668fad264897d2abeb129a07ebaeab69c201a365913956413d",
+  "enso_carbon/data/raw/gfed5.1_ecosystem/GFED5.1_ecosystem_2015.nc": "ef0a82050c66c850e010288ba87f978e05f55d749d118f247e769782ea5e173e",
+  "enso_carbon/data/raw/era5_monthly/era5_monthly_2m_dewpoint_temperature+total_precipitation_1991-2025_0.5deg.nc": "8a17fbfaa5593488bcf88ff1d9c9586a95ee4669ad7879a5b91a0148d08b6ca7",
+  "enso_carbon/processed/era5_unzip/era5_monthly_2m_dewpoint_temperature+total_precipitation_1991-2025_0.5deg/data_stream-moda_stepType-avgua.nc": "29a43b246f5e6a364fe606000ae65295fedfffbee1afad0244c3176a6632c9e9",
+  "enso_carbon/data/raw/era5_monthly/era5_monthly_6vars_2026-01-09_0.5deg.nc": "25d11dfed5b072abdfa01ada4674bd6789af5477be617902334da1375726c162",
+  "enso_carbon/processed/era5_unzip/era5_monthly_6vars_2026-01-09_0.5deg/data_stream-moda_stepType-avgua.nc": "bb0be22a701b4261636929e7b8958a851e3fdec97d538ec4f4fef5f9ce5d0969",
+  "enso_carbon/processed/era5_unzip/era5_monthly_2m_dewpoint_temperature+total_precipitation_1991-2025_0.5deg/data_stream-moda_stepType-avgad.nc": "e67c178a8f0c214c52f8a65c22c4243d6c5b030753475d43a140c829d0966d31",
+  "enso_carbon/processed/era5_unzip/era5_monthly_6vars_2026-01-09_0.5deg/data_stream-moda_stepType-avgad.nc": "3945645849702a86270e3836e02cc3122ff35e3d54ecf118dea43244561296b2",
+  "enso_carbon/data/raw/era5_monthly/era5_monthly_volumetric_soil_water_layer_1+volumetric_soil_water_layer_2_1991-2025_0.5deg.nc": "6b4a32af1665cab56626756a6bff93005fce076fd754ce7e5ad40e9a41e5991e",
+  "enso_carbon/data/raw/era5_monthly/era5_monthly_volumetric_soil_water_layer_3+surface_solar_radiation_downwards_1991-2025_0.5deg.nc": "57ca65354862391ef89323cf5654dbcc2de1b2dedbf40b69047a07e98d8f9126",
+  "enso_carbon/processed/era5_unzip/era5_monthly_volumetric_soil_water_layer_3+surface_solar_radiation_downwards_1991-2025_0.5deg/data_stream-moda_stepType-avgua.nc": "12f22ae223ee3da7d249750193fa98439c7eea0458e700d01fca9596142904e1",
+  "enso_carbon/processed/era5_unzip/era5_monthly_volumetric_soil_water_layer_3+surface_solar_radiation_downwards_1991-2025_0.5deg/data_stream-moda_stepType-avgad.nc": "386f6e72319aa1365a008ecc99fc7ce30493878e8ae00ab1235eb17035f212c2",
+  "enso_carbon/data/raw/enso_indices/oni.ascii.txt": "118c563331335c8649cdc2677e6be7ae89d1259d901345fcddbc2857af280f7f",
+  "enso_carbon/data/raw/gfed5.1_monthly/GFED5.1_monthly_1997.nc": "310c4e82e238ca2c13fb330da188cab7198fcad389882a4775a16e2ec13bbb84",
+  "enso_carbon/data/raw/gfed5.1_monthly/GFED5.1_monthly_1998.nc": "1cd9bc2f660b30c794a7fb4e61905cc9f15ecf1f2e8f3ac2c162d45cebcf53b6",
+  "enso_carbon/data/raw/gfed5.1_monthly/GFED5.1_monthly_1999.nc": "eae3e6501b6feeeda466b4d51cdfe6965f785a773c534df8e8e4b6d1ca0a9b25",
+  "enso_carbon/data/raw/gfed5.1_monthly/GFED5.1_monthly_2000.nc": "d99b9d52fcc5cf0e3877201c4c36e29676f8739a9a9ab9ad24bee0d901b25055",
+  "enso_carbon/data/raw/gfed5.1_monthly/GFED5.1_monthly_2001.nc": "7158a621775352ffebde3bfb080bb6a826bb2b1e7a6e642e4d79dfbff268cb35",
+  "enso_carbon/data/raw/gfed5.1_monthly/GFED5.1_monthly_2002.nc": "9d856f43378de12395b7b0504baf544e3011aae5e3e9aeffb57a4a244ef0020b",
+  "enso_carbon/data/raw/gfed5.1_monthly/GFED5.1_monthly_2003.nc": "d93163a00ac435215370780b5ce5fd79d7ebcabf1b4314cd7359c0da56eee6c0",
+  "enso_carbon/data/raw/gfed5.1_monthly/GFED5.1_monthly_2004.nc": "6a667bc46599c8c764994ceff7dc22bc8834959182236aef5e151ea6578f3bef",
+  "enso_carbon/data/raw/gfed5.1_monthly/GFED5.1_monthly_2005.nc": "8e83b12e2b741999600d2be8a20d206ac7b3c3f7cee28538acee572b9603dd15",
+  "enso_carbon/data/raw/gfed5.1_monthly/GFED5.1_monthly_2006.nc": "94f89cf707087b6438282c63e381f5e9894993e3699c57643e615837de557b00",
+  "enso_carbon/data/raw/gfed5.1_monthly/GFED5.1_monthly_2007.nc": "0453bd62da45a17f6cd3637f5c195872ac76e8f9d9876035a46bbd0f3f5b43b9",
+  "enso_carbon/data/raw/gfed5.1_monthly/GFED5.1_monthly_2008.nc": "ac7813fd2dafe2a76ee41e66af84655cc4bcd20b3abc22c53cc00ee44297f32f",
+  "enso_carbon/data/raw/gfed5.1_monthly/GFED5.1_monthly_2009.nc": "2acdcec03905f5843d6d5e789509dd729457c0bbd8850d3ed9b10fabb704d9c5",
+  "enso_carbon/data/raw/gfed5.1_monthly/GFED5.1_monthly_2010.nc": "bfb596bcdacf6549c306183f3d3357a34df40937b64cc743f2ead0779a705ab9",
+  "enso_carbon/data/raw/gfed5.1_monthly/GFED5.1_monthly_2011.nc": "b652b2e3b0150ee5b0ceeadbff506b7a8ac6ed910381fdc411058dd8c2183f91",
+  "enso_carbon/data/raw/gfed5.1_monthly/GFED5.1_monthly_2012.nc": "4943cd9b7d1e666c4fd6119fedb06f705a283a1d1f6f3ae5307489657238b751",
+  "enso_carbon/data/raw/gfed5.1_monthly/GFED5.1_monthly_2013.nc": "5b2b56b1c993f7d861eb83b44fdf66c517664b4bbd0133cfc81fb76623603a7d",
+  "enso_carbon/data/raw/gfed5.1_monthly/GFED5.1_monthly_2014.nc": "c0714048a9dc82af894615463239fe28078beb53f21c3c3a145355ddca94d295",
+  "enso_carbon/data/raw/gfed5.1_monthly/GFED5.1_monthly_2015.nc": "5a030388440237ce2086844fc43791bc2ece944eb5d7c655cc91c6cb482186a1",
+  "enso_carbon/data/raw/gfed5.1_monthly/GFED5.1_monthly_2016.nc": "8ad338b8b5ee5a925d8d13b31075550b757ef05487362a2bbd27b6bcd008934a",
+  "enso_carbon/data/raw/gfed5.1_monthly/GFED5.1_monthly_2017.nc": "6187d1a0eebd0202cfb0eb402605e824c6febfd029190ce2349fb24897fab637",
+  "enso_carbon/data/raw/gfed5.1_monthly/GFED5.1_monthly_2018.nc": "3f1a83bf0898c0cca223861aebd3e6147ed2625fe7fd33c971c2a5776ae0342b",
+  "enso_carbon/data/raw/gfed5.1_monthly/GFED5.1_monthly_2019.nc": "c2e9dba1a15cfc17a6330bfe951cf10c4081155a03c01e1ddb637b6187ed304b",
+  "enso_carbon/data/raw/gfed5.1_monthly/GFED5.1_monthly_2020.nc": "7f50b63a0a8e46ea9b031c5276a08c826b2347798fd86ad79a39d56634c1ba7e",
+  "enso_carbon/data/raw/gfed5.1_monthly/GFED5.1_monthly_2021.nc": "368596024bda7efc531861bfb7ab17cfb27e7f210eb8c8a626a97fe1cdaf2455",
+  "enso_carbon/data/raw/gfed5.1_monthly/GFED5.1_monthly_2022.nc": "72b5cfd36d043c9311da6466ad0507dda437d5caa4a17ed30d3d875b5fb6edf9",
+  "enso_carbon/data/raw/gfed5.1nrt_monthly_eco_cmb/GFED5NRTeco_CMB_2023-01.nc": "4e7b1647ee10dfd9038e088c8ee2e6d43fcd930583e63fb126001d4f4b417e88",
+  "enso_carbon/data/raw/gfed5.1nrt_monthly_eco_cmb/GFED5NRTeco_CMB_2023-02.nc": "3a2152374b8db3c2c1a42613a9e9bd3d5df52b3e95a8a2a760dae52317fa68cf",
+  "enso_carbon/data/raw/gfed5.1nrt_monthly_eco_cmb/GFED5NRTeco_CMB_2023-03.nc": "2de82139901e1946e4e7c4011331533d37f3c30a3d02dd194e21e3b419ad7ac7",
+  "enso_carbon/data/raw/gfed5.1nrt_monthly_eco_cmb/GFED5NRTeco_CMB_2023-04.nc": "7daa5d19f6edc26e815d9ca501cd6bc2befa57d9e7e574cc77c292b4789715a4",
+  "enso_carbon/data/raw/gfed5.1nrt_monthly_eco_cmb/GFED5NRTeco_CMB_2023-05.nc": "bb27af392fc3b6b2af85366801e74155d4cdeddb56c759e12caae150bfc355dc",
+  "enso_carbon/data/raw/gfed5.1nrt_monthly_eco_cmb/GFED5NRTeco_CMB_2023-06.nc": "4bf025585224d63a0a51851f87d9d92aca9f9f65647c611a1a19ba140f0422d7",
+  "enso_carbon/data/raw/gfed5.1nrt_monthly_eco_cmb/GFED5NRTeco_CMB_2023-07.nc": "d62928365e03695263b5c736d75e7cf1c2d694edfa1c76f7ee1b5617ffd75c66",
+  "enso_carbon/data/raw/gfed5.1nrt_monthly_eco_cmb/GFED5NRTeco_CMB_2023-08.nc": "1ba0e526a3ade4a17b048c77e9c439d8333b5f66e9105411127b37a55233dbc3",
+  "enso_carbon/data/raw/gfed5.1nrt_monthly_eco_cmb/GFED5NRTeco_CMB_2023-09.nc": "ebb63121857737f67b593f750ad629d30aef9500791cdde35ea39f84e576e2a8",
+  "enso_carbon/data/raw/gfed5.1nrt_monthly_eco_cmb/GFED5NRTeco_CMB_2023-10.nc": "674c1a0164dbb33eba9889331a352c7627367f8ff6cde1e478d1bc36c8bb150b",
+  "enso_carbon/data/raw/gfed5.1nrt_monthly_eco_cmb/GFED5NRTeco_CMB_2023-11.nc": "53b9d9e6d1f5a13b0dc4cb547886efadca3eb3bed7f617437d1d956a46006648",
+  "enso_carbon/data/raw/gfed5.1nrt_monthly_eco_cmb/GFED5NRTeco_CMB_2023-12.nc": "d603a20737f0aba027e9bc9161e98e15deaeccd81bbf5a7d4888c4e6046a0d58",
+  "enso_carbon/data/raw/gfed5.1nrt_monthly_eco_cmb/GFED5NRTeco_CMB_2024-01.nc": "41a76010d481e22ce7918df2f377cd9c9b7dff9899d944ce55cb41a4a8e39ee3",
+  "enso_carbon/data/raw/gfed5.1nrt_monthly_eco_cmb/GFED5NRTeco_CMB_2024-02.nc": "98b0759d755d629c91321b74b0136eb00c8edb794d6b8008a9f699043e250a04",
+  "enso_carbon/data/raw/gfed5.1nrt_monthly_eco_cmb/GFED5NRTeco_CMB_2024-03.nc": "8986ba3ca15aa2ef929a186704b6d4f99843e7ebbcbde70dc4f86b51bc0da840",
+  "enso_carbon/data/raw/gfed5.1nrt_monthly_eco_cmb/GFED5NRTeco_CMB_2024-04.nc": "4127661500a372a181bfd44fba50afde31190ec2189894b30f6b269307b1f065",
+  "enso_carbon/data/raw/gfed5.1nrt_monthly_eco_cmb/GFED5NRTeco_CMB_2024-05.nc": "dda5a99e5960ad3a4f13ffcb79fad9c0f8c42ebdc8ce2e80bf888e0cfff307cf",
+  "enso_carbon/data/raw/gfed5.1nrt_monthly_eco_cmb/GFED5NRTeco_CMB_2024-06.nc": "2494a9ea6e95b419ce0ace4316a025c8daedea47ae726ce2d829fa28104b1764",
+  "enso_carbon/data/raw/gfed5.1nrt_monthly_eco_cmb/GFED5NRTeco_CMB_2024-07.nc": "355e4783e698e2007fe88ae71c26f8522f40ceac7d3c88fa490e28d5aeec0b03",
+  "enso_carbon/data/raw/gfed5.1nrt_monthly_eco_cmb/GFED5NRTeco_CMB_2024-08.nc": "f52423916aa946c3fab920058b19858774ea0ab0a2a5f341924d06fed4e347f2",
+  "enso_carbon/data/raw/gfed5.1nrt_monthly_eco_cmb/GFED5NRTeco_CMB_2024-09.nc": "eb24d414191077d6e97353cd720b70459bc16b9d3ddcd28fe3043567204a1788",
+  "enso_carbon/data/raw/gfed5.1nrt_monthly_eco_cmb/GFED5NRTeco_CMB_2024-10.nc": "665a5df463a151197d2808e67873871b2531f467e8dfd546f3116a4a0eed41a0",
+  "enso_carbon/data/raw/gfed5.1nrt_monthly_eco_cmb/GFED5NRTeco_CMB_2024-11.nc": "58bff0b357480a705da5320e14ce21c609382644419d3a21eb929a74df789b9b",
+  "enso_carbon/data/raw/gfed5.1nrt_monthly_eco_cmb/GFED5NRTeco_CMB_2024-12.nc": "af99a4ffea4e52fda5bf54c6a1ac476753951474bdb5c717a1ed1c13a8cb21e6",
+  "enso_carbon/data/raw/gfed5.1nrt_monthly_eco_cmb/GFED5NRTeco_CMB_2025-01.nc": "dba2e772914427c6db7aad0c4845157a64550fe467d260fa9a0a689f8b8ab308",
+  "enso_carbon/data/raw/gfed5.1nrt_monthly_eco_cmb/GFED5NRTeco_CMB_2025-02.nc": "7fdda2098f4678246874989c852ba23c89a80f11dc514402b9f8fc85ab38d380",
+  "enso_carbon/data/raw/gfed5.1nrt_monthly_eco_cmb/GFED5NRTeco_CMB_2025-03.nc": "ccb9507267174c24b36cd9a773cf12dc07de0198748dcca4748e453072026c90",
+  "enso_carbon/data/raw/gfed5.1nrt_monthly_eco_cmb/GFED5NRTeco_CMB_2025-04.nc": "89d1b04cf59526f239f6b4783f1a30a02256359f529fc4e6949728274acd5da4",
+  "enso_carbon/data/raw/gfed5.1nrt_monthly_eco_cmb/GFED5NRTeco_CMB_2025-05.nc": "24aed97f3eb646a8f5c06daec947f1d955322816bbec5d6c1b8e096884fd3b0b",
+  "enso_carbon/data/raw/gfed5.1nrt_monthly_eco_cmb/GFED5NRTeco_CMB_2025-06.nc": "ecad2b234deed179d594d5af3a7a153e09c08c8158313ac27d07afc176015851",
+  "enso_carbon/data/raw/gfed5.1nrt_monthly_eco_cmb/GFED5NRTeco_CMB_2025-07.nc": "226bf75a62f4bd8768ade32444bd9d150278d617a7f50e28d756d7b23821011c",
+  "enso_carbon/data/raw/gfed5.1nrt_monthly_eco_cmb/GFED5NRTeco_CMB_2025-08.nc": "9160bfe0375d52d4e2d8fce3fb4335078169cdc8085faa92e29d79fa0247bafd",
+  "enso_carbon/data/raw/gfed5.1nrt_monthly_eco_cmb/GFED5NRTeco_CMB_2025-09.nc": "891b83d901150f480d3c34ea6518911aca398330593ca58354293fba284089e5",
+  "enso_carbon/data/raw/gfed5.1nrt_monthly_eco_cmb/GFED5NRTeco_CMB_2025-10.nc": "8d94f266ea644b2a5e5609a6e2c1188efdd0971698c19eb706eb35bc54b52e3a",
+  "enso_carbon/data/raw/gfed5.1nrt_monthly_eco_cmb/GFED5NRTeco_CMB_2025-11.nc": "ca61594ebf424d0af427715f413a012b80e9bbd4837891ba1aa12f8ae1a80c54",
+  "enso_carbon/data/raw/gfed5.1nrt_monthly_eco_cmb/GFED5NRTeco_CMB_2025-12.nc": "622e274bfbf8794dbc688a43bfe1371be4be20cb74a5e48eaf0ba86db533f202",
+  "enso_carbon/data/raw/carbontracker/CT2026.flux1x1-monthly.nc": "74a245fc9946c9dcb9dd8005ccbeeb898922ef1eb90416738a9cd881a3f59c76",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1979.zip": "d38b3ce19b7c02698b3ec20e70e36f203c1f0881fc3646a9cc88c123dcf3b220",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1980.zip": "53e9e3904e9f6f5301973537f40bc9ef4da18dcf4852263b9df60dfe5397a294",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1981.zip": "b4158944756d0a1db35f66cba709e32906b8aaf20d7d900767a25c758666e86e",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1982.zip": "d844fc1d4a123715bb4ac6ff21be8fbe2a11c509543d3e4152220681d10fd3aa",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1983.zip": "7923179a12464cfa4402e16c39e7b832dd4d956ff832bf3b10b8e5b431d17b8f",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1984.zip": "50dbdf5a6a4da454f26a110ff6a320164408c76e3d4353ba0c015dead8783b14",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1985.zip": "6665932328445fa00c67010f9fa70a44799b82c8aae9d00000b438de6a1cea60",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1986.zip": "196b7ae99b216bfe83ac62a4df38d37f9769fdec093b1734b227f576e13ca944",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1987.zip": "460e398bbf76093a4a1bc95238d8dfe7ad9c54263ec7bfa19d504b7c6d101f64",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1988.zip": "5ee0411c2f595acf895810aedfb21d1bb9b9129b229651ca1f14a03b70a3f372",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1989.zip": "690a87fc6ba2b86f2b9814004dbd751bd36d3dbe115502d04d6acec074b39951",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1990.zip": "2ebda18654ba98cd588ceb3098504b620e8883a30009fbea0dd05267f9c9345e",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1991.zip": "99c3f60823c5371b32d086f85ba7ff05ffa4cbfefea35a0c5e09bf11a6e1cea9",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1992.zip": "f86b7240a87c666f56c135411438507b3a7245df434f60fe899c44dc8aaa62c5",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1993.zip": "66106cc80e279ff66b35d2c9f2003a9f52a99d8a8f27717ea545e42d0c17eed4",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1994.zip": "1e134de4f182641c1e3e15ff449701485ae50f78d67c3ea24b82392476d4ecba",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1995.zip": "2407890b3f3db248f0da2860c3fb8d9ae37b1ecfe8770941586d0dbdda06fd17",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1996.zip": "e0cdd75d156ab844943582af5e7d3d7d3586b4d553303983810eabfb50e3c1fa",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1997.zip": "867232d373c3f310228b5ef131aeda682f0fdd6d93e74e7a8b23c068cda560ea",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1998.zip": "a4dbbfa3d5628f053de7a4d41a02ecce07f70e5fe7c9be98d21d5ebd3cbbddc5",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1999.zip": "4e97361fc66e14648080c0384a165b49e055bcdb8f51e2385930f785d7ef55a9",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2000.zip": "2073e168514fb2235025d2fd5afc72d840c9c0b7fe00f66fd513056e6ad2a5ab",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2001.zip": "ac44ffbdc8e2e8fb84a7859f31290081352b90535ce4f7e891cc7bbf51b1c7e7",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2002.zip": "744517df9503531a1a7ad3390cebc9d8595c416083bee870fb2eec3af140a7be",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2003.zip": "c394b02334232302ddf8f70129298d530c23616d2d1821257f41fe86a6b5e4ef",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2004.zip": "476927d7181dc4ae99f187467bd143961d77a023b35b7e60a40998495ecf752e",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2005.zip": "9817d49e3c0556eb93da0337bd318d3795af941c2802912628af1a75212777e0",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2006.zip": "a9b8948d72f7453d0df3a190fcd8455ed004f0fa55372a416aa31efb4bef00cb",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2007.zip": "049001fdc76572567c3340ef0b30883b8f12913d46ba7cdb8543c30f28ee3462",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2008.zip": "5940929ef9d381e1b472f535ba2f0b4d573f5b5466b1675988242ab688a61fe9",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2009.zip": "a81becfe5aff2b847eac2e4be66ad00beb3d7e25ee3a157de40b539a6e03515e",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2010.zip": "4b14a82ad31a26c9221f406415089cd48b7dd59da041aa3c79c1f9a396d28cc4",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2011.zip": "4f1ba0cbc1820323b572979f8ee2814c074ce21cea7c0604fee2028effb8eeda",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2012.zip": "6daa58c2dd055f196a80b0c890592eca4f30be0dbd99a9a159b993663ecf1fdd",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2013.zip": "d4aa18eaaf06b4780ef7591d7d5b6699f34a63511acb72342262e2fbb3599fc8",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2014.zip": "b9e391ec843fdd5df659b573c6deeb9e91870bf1dd346697d64e3a2695f9a803",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2015.zip": "012594f61bee3bd044346ac3fa7b3e9ceffd80bb52537a69822f83f7c91372e9",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2016.zip": "b283dc4e20d5f962da5df394a861898727f29f7dbc7ce8b6b68fb150c58a43c2",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2017.zip": "b7439cb493f3a3e16f46bfd92d1c17b7a8d45cba66e3a488a620961c8402a31a",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2018.zip": "b18702d85aea66d14144246722a24bc44d5cd9ae65caf9fba38b9686e8e2dfee",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2019.zip": "6ef23a8380ef4e8736f8aeb9b1e1917782dbdf381d0cc3903bfcb99e3c32b57e",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2020.zip": "f10f95a53fa7330592586cf3d33672178b5391cc293b5c118e01e43b0c0eb23c",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2021.zip": "4ff42df219b7d6dc8a8c718bdab77d2baa158119bfc3d25e42960c2f84c92cad",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2022.zip": "edc1798ee4e63dcf9b8bc9912f55c3eeb23b6d59fc310435e5b61e6ea302d284",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2023.zip": "0db08ca38a35d628376d2465e52ea9dbed08bf81fe7699f2217dbdbaf0fc6ea0",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2024.zip": "a999ed4eb51a83715aae0d78c9003478bc1ab067cebca4953ed8a53b34d1aef5",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2025.zip": "ae4ea6d9253af08b10f409650e979633757504545c1f9a4e1240b9bbc324d47a",
+  "gcb2d/data/validation/jena_carboscope/r57NnbetEXToc_v2025.flux.nc": "4e80658c213e0ba34331e4a1556a8939314bcf2965c6ad4842e5b8ee698a590e"
+ }
+}

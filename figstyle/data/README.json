@@ -1,0 +1,19 @@
+{
+  "ne_gray_50m_sr_w_75N_60S.png": {
+    "content": "Natural Earth 1:50m grey shaded relief with water (GRAY_50M_SR_W), cropped to 75N-60S; 8-bit grey, water pixels have the flat value 106",
+    "source": "https://naciscdn.org/naturalearth/50m/raster/GRAY_50M_SR_W.zip",
+    "extent_lonlat": [
+      -180,
+      180,
+      -60,
+      75
+    ],
+    "shape": [
+      4050,
+      10800
+    ],
+    "sha256": "14ae407419f27eff5903298ec47f5c570ae1530da0a8b38be7393bf91882a656",
+    "licence": "public domain (Natural Earth)",
+    "note": "Cropped public-domain relief, used only for the map background."
+  }
+}

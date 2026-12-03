@@ -1,0 +1,173 @@
+{
+ "H2B_pre_specified": "not judged: 2023 check 3 failed (1.006e-5 vs 1e-5); PLANB_DESIGN_20261106.md section 4",
+ "H2B_post_hoc_addendum1": "robust",
+ "label": "NOT pre-specified: 2023 continued under PLANB_ADDENDUM_1 (confirmatory test passed)",
+ "addendum1_2023": {
+  "label": "NOT pre-specified (PLANB_ADDENDUM_1)",
+  "doc": "enso_carbon/docs/PLANB_ADDENDUM_1_CHECK3_20261107.md",
+  "doc_sha256": "8d5180bc29befe29e2157eb0e049699cd4ddfd3edf472332460919a1f1f1141d",
+  "check3_value": 1.005847525159775e-05,
+  "check3_threshold": 1e-05,
+  "check3_passed": false,
+  "pre_specified_outcome": "2023 H2-B not judged (PLANB_DESIGN_20261106.md section 4)",
+  "confirmatory_P2": {
+   "max_cell_rel": 0.0,
+   "max_global_rel": 0.0,
+   "ref_zero_new_nonzero": 0,
+   "all_bitwise_identical": true,
+   "verdict": "hypothesis holds"
+  },
+  "check3_result_sha256": "71569f4b4d54711cbbdd7705991208ec3f4ad5601b87a962ea052149c69d2470",
+  "gates_sha256": {
+   "2018": "62761d1a445b65a11ac044743d4c821848b90a92c97861d027cb91359e55ce8b",
+   "2024": "77b5a44d34565064c90dac24b49e405bc3ff7deaa54942b76698100961cb8e5e"
+  },
+  "script_sha256": "5b0fe6e7a2bbcaa267e3ce2dee306ab33a28151018107390dbb5ced4a0fe498f"
+ },
+ "pb_h2b_sha256": "7fa45c9892bcd92617acb6f1c705b120c8bfe74b06bb71ac7453e4a9073ebd46",
+ "script_sha256": "d374f1d8d9afe239bfc796fa3296caef09658c930d2b0c9c73d42c5ec7813236",
+ "design": "enso_carbon/docs/PLANB_DESIGN_20261106.md",
+ "event_years": [
+  2023,
+  2024
+ ],
+ "baseline_years": [
+  2017,
+  2018,
+  2020
+ ],
+ "regions": [
+  "NA_boreal",
+  "NA_temperate",
+  "SA_tropical",
+  "SA_temperate",
+  "N_Africa",
+  "S_Africa",
+  "Eurasia_boreal",
+  "Eurasia_temperate",
+  "Trop_Asia",
+  "Australia",
+  "Europe"
+ ],
+ "trop_asia_event_anomaly_PgC_yr": {
+  "all": 0.4694135794697265,
+  "noOGind": 0.47481000577829147
+ },
+ "difference_all_minus_noOGind": -0.005396426308564961,
+ "criterion": "|diff| < 0.5 |anomaly(all)|",
+ "anomaly_by_region_PgC_yr": {
+  "all": {
+   "NA_boreal": 0.05409207936589244,
+   "NA_temperate": 0.09899577559600142,
+   "SA_tropical": 0.36383823380026625,
+   "SA_temperate": 0.40517817591575234,
+   "N_Africa": -0.21317027781206188,
+   "S_Africa": 0.8200381718923324,
+   "Eurasia_boreal": 0.18883857442673713,
+   "Eurasia_temperate": 0.34633356283140565,
+   "Trop_Asia": 0.4694135794697265,
+   "Australia": -0.30094913255369604,
+   "Europe": -0.29545265954475497
+  },
+  "noOGind": {
+   "NA_boreal": 0.05368275202839423,
+   "NA_temperate": 0.09454803191464473,
+   "SA_tropical": 0.3700709978930283,
+   "SA_temperate": 0.4188229539642486,
+   "N_Africa": -0.20797117540580956,
+   "S_Africa": 0.8155251951006288,
+   "Eurasia_boreal": 0.18084901762987915,
+   "Eurasia_temperate": 0.3259741245287375,
+   "Trop_Asia": 0.47481000577829147,
+   "Australia": -0.33898293731496376,
+   "Europe": -0.2896473534715054
+  }
+ },
+ "annual_trop_asia_PgC_yr": {
+  "all": {
+   "2015": -1.043010840179858,
+   "2016": -1.0068587535200832,
+   "2017": -0.9684910381808995,
+   "2018": -1.5180753662617539,
+   "2020": -1.7297452049350752,
+   "2023": -1.0752764373095027,
+   "2024": -0.7967708100028636
+  },
+  "noOGind": {
+   "2015": -0.6803878176708966,
+   "2016": -0.7295771287418786,
+   "2017": -0.6507074980909999,
+   "2018": -1.1749643816700535,
+   "2020": -1.2832408346637738,
+   "2023": -0.7857865241853828,
+   "2024": -0.3372019405412523
+  }
+ },
+ "descriptive_2015_16_same_baseline": {
+  "all": 0.38050240627593923,
+  "noOGind": 0.33132176493522136
+ },
+ "products_2023_event_window_PgC": {
+  "CT2026": {
+   "NA_boreal": 0.3500218280820194,
+   "NA_temperate": 0.06990361797533204,
+   "SA_tropical": 0.33887865793312083,
+   "SA_temperate": 0.7119765128576223,
+   "N_Africa": 0.5230536210465535,
+   "S_Africa": 0.28368811684145706,
+   "Eurasia_boreal": -0.4978405303142635,
+   "Eurasia_temperate": 0.7498861844759183,
+   "Trop_Asia": 0.021825174857152067,
+   "Australia": 0.11018974793416438,
+   "Europe": -0.1461644221580304
+  },
+  "CAMS_surface": {
+   "NA_boreal": 0.2903407378551831,
+   "NA_temperate": -0.21595950672013514,
+   "SA_tropical": 0.036628892168313096,
+   "SA_temperate": 0.434440339850663,
+   "N_Africa": 0.4307446467562197,
+   "S_Africa": 1.324890401958316,
+   "Eurasia_boreal": -0.0063020969276005225,
+   "Eurasia_temperate": 0.2721557930612404,
+   "Trop_Asia": 0.2094630108418169,
+   "Australia": 0.11290347278255264,
+   "Europe": 0.0960872258516844
+  },
+  "CAMS_satellite": {
+   "NA_boreal": -0.018122604210910956,
+   "NA_temperate": -0.14412458610803164,
+   "SA_tropical": 0.6027161457638285,
+   "SA_temperate": 0.615375683779569,
+   "N_Africa": 0.4102483030786849,
+   "S_Africa": 0.07084433890129191,
+   "Eurasia_boreal": -0.055771168521635224,
+   "Eurasia_temperate": 0.09101304105065375,
+   "Trop_Asia": 0.4924701583437388,
+   "Australia": 0.13911919253739297,
+   "Europe": -0.2148091721856235
+  },
+  "Jena_r57_v2025": {
+   "NA_boreal": 0.13912948043252532,
+   "NA_temperate": 0.16246651724030112,
+   "SA_tropical": 0.8112923966447375,
+   "SA_temperate": 0.3389830658774744,
+   "N_Africa": 0.35845631168153386,
+   "S_Africa": 0.288175180811983,
+   "Eurasia_boreal": 0.06526358963983563,
+   "Eurasia_temperate": 0.16452787879117592,
+   "Trop_Asia": 0.22351430863609514,
+   "Australia": 0.17675217434237472,
+   "Europe": -0.08793387447118395
+  }
+ },
+ "inputs_sha256": {
+  "enso_carbon/planb/y2023/analysis_planb/results.json": "f3c7229d6b6c28ab53a2e54402f4d7b43eb212c29e2aff64d8ee8c7dc1dde155",
+  "enso_carbon/planb/y2024/analysis_planb/results.json": "58251a1ae8b909dfc28a8f9c07c559551549eb152ce4f7cc84343e0afe1a843f",
+  "inversion_system/multiyear_2015_2020/oco_noind/y2017_orig.json": "18f707c5916b19634a01503656d06759dd08e0a9349cc0501c4cdc70139c31ad",
+  "inversion_system/multiyear_2015_2020/oco_noind/y2018_orig.json": "1085fc22c4f8232c77a010e878c39f1c3c8a2cc7b00e0e79762abaa6d817a7b4",
+  "inversion_system/multiyear_2015_2020/oco_noind/y2020_orig.json": "a46da3b4ace1a697a0f673be445d72fb360a221f0c8b2c6d1071e215d369079d",
+  "inversion_system/multiyear_2015_2020/oco_noind/y2015_orig.json": "5148aa96f787d51d8ff4521adcef9169fecf46d6112fd49b4ebb65a4843644ec",
+  "inversion_system/multiyear_2015_2020/oco_noind/y2016_orig.json": "b7eb6f05871bcc3e882e7eb06fb47220d6e45d1bbc25007f09303e29f362c8e8"
+ }
+}

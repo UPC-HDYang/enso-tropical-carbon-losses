@@ -1,0 +1,24 @@
+{
+  "products": {
+    "CAMS_surface": {
+      "events": {
+        "1987": {
+          "global_land": {
+            "L": 0.21153549061589005,
+            "clear_loss": false
+          }
+        }
+      }
+    },
+    "Jena_r57_v2025": {
+      "events": {
+        "1987": {
+          "global_land": {
+            "L": 0.5080272002443744,
+            "clear_loss": false
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,226 @@
+{
+ "design_sha256": "cc7c0c74e50c38cc75c63fb21a8c48f8bf7ce271f3e32e31a61149cc4df6409a",
+ "addendum5_sha256": "1b189e53b8652156cde29988be8c23ef46bcdbde013806001eb7a13a376704ce",
+ "script_sha256": "453eb2c531835b289959fd63e96021b7ac440eedf1fbe4300ba1905fc4214e78",
+ "A_inversions_tropical_regions_with_source": {
+  "2015": {
+   "CT2026": {
+    "n_source_of_4": 4,
+    "values": {
+     "SA_tropical": 0.3007684860226643,
+     "N_Africa": 1.0867387075561312,
+     "S_Africa": 0.5368640218467198,
+     "Trop_Asia": 0.47704584485787543
+    }
+   },
+   "CAMS_surface": {
+    "n_source_of_4": 4,
+    "values": {
+     "SA_tropical": 0.2023323985998852,
+     "N_Africa": 0.3633998109941346,
+     "S_Africa": 0.5670485810341648,
+     "Trop_Asia": 0.6876496646811721
+    }
+   },
+   "CAMS_satellite": {
+    "n_source_of_4": 4,
+    "values": {
+     "SA_tropical": 0.6112607904462387,
+     "N_Africa": 0.18867533171522205,
+     "S_Africa": 0.9262674656708477,
+     "Trop_Asia": 0.3084097412271853
+    }
+   },
+   "Jena_r57_v2025": {
+    "n_source_of_4": 4,
+    "values": {
+     "SA_tropical": 0.8833757253982917,
+     "N_Africa": 0.3381360883769568,
+     "S_Africa": 0.5732108906933252,
+     "Trop_Asia": 0.23911570626522838
+    }
+   },
+   "MIP_LNLGOGIS_EnsMean": {
+    "n_source_of_4": 4,
+    "values": {
+     "SA_tropical": 0.7018535365783959,
+     "N_Africa": 0.24218942113593156,
+     "S_Africa": 0.2699386147342201,
+     "Trop_Asia": 0.9235603951259156
+    }
+   }
+  },
+  "2023": {
+   "CT2026": {
+    "n_source_of_4": 4,
+    "values": {
+     "SA_tropical": 0.33887865793312083,
+     "N_Africa": 0.5230536210465535,
+     "S_Africa": 0.28368811684145706,
+     "Trop_Asia": 0.021825174857152067
+    }
+   },
+   "CAMS_surface": {
+    "n_source_of_4": 4,
+    "values": {
+     "SA_tropical": 0.036628892168313096,
+     "N_Africa": 0.4307446467562197,
+     "S_Africa": 1.324890401958316,
+     "Trop_Asia": 0.2094630108418169
+    }
+   },
+   "CAMS_satellite": {
+    "n_source_of_4": 4,
+    "values": {
+     "SA_tropical": 0.6027161457638285,
+     "N_Africa": 0.4102483030786849,
+     "S_Africa": 0.07084433890129191,
+     "Trop_Asia": 0.4924701583437388
+    }
+   },
+   "Jena_r57_v2025": {
+    "n_source_of_4": 4,
+    "values": {
+     "SA_tropical": 0.8112923966447375,
+     "N_Africa": 0.35845631168153386,
+     "S_Africa": 0.288175180811983,
+     "Trop_Asia": 0.22351430863609514
+    }
+   }
+  }
+ },
+ "A_gfed_tropical_regions_above_1.5x": {
+  "neutral_years": [
+   2001,
+   2003,
+   2004,
+   2005,
+   2006,
+   2009,
+   2010,
+   2012,
+   2013,
+   2014,
+   2016,
+   2017,
+   2018,
+   2020,
+   2024,
+   2025
+  ],
+  "neutral_mean_TgC": {
+   "CEAM": 88.4375,
+   "NHSA": 37.875,
+   "SHSA": 418.25,
+   "NHAF": 723.9375,
+   "SHAF": 988.25,
+   "SEAS": 352.4375,
+   "EQAS": 85.875
+  },
+  "years": {
+   "1997": {
+    "ratio_to_neutral_mean": {
+     "CEAM": 0.734982332155477,
+     "NHSA": 1.108910891089109,
+     "SHSA": 1.3006575014943216,
+     "NHAF": 1.0940170940170941,
+     "SHAF": 0.8257019984821654,
+     "SEAS": 0.7150203936868239,
+     "EQAS": 10.375545851528384
+    },
+    "n_regions_above_1.5x": 1,
+    "partial_year": false
+   },
+   "2015": {
+    "ratio_to_neutral_mean": {
+     "CEAM": 0.893286219081272,
+     "NHSA": 0.9504950495049505,
+     "SHSA": 1.0257023311416618,
+     "NHAF": 1.0208063541396875,
+     "SHAF": 1.0543890715911965,
+     "SEAS": 0.961872672459656,
+     "EQAS": 4.110625909752548
+    },
+    "n_regions_above_1.5x": 1,
+    "partial_year": false
+   },
+   "2023": {
+    "ratio_to_neutral_mean": {
+     "CEAM": 1.2325088339222614,
+     "NHSA": 1.0297029702970297,
+     "SHSA": 1.0209205020920502,
+     "NHAF": 0.9627902961236294,
+     "SHAF": 1.0412345054389072,
+     "SEAS": 1.1094165632204291,
+     "EQAS": 0.826783114992722
+    },
+    "n_regions_above_1.5x": 0,
+    "partial_year": false
+   },
+   "2026": {
+    "ratio_to_neutral_mean": {
+     "CEAM": 0.6445229681978799,
+     "NHSA": 0.6600660066006601,
+     "SHSA": 0.33950986252241483,
+     "NHAF": 0.5981179314512648,
+     "SHAF": 0.7852264103212749,
+     "SEAS": 0.8029792516403618,
+     "EQAS": 1.7467248908296944
+    },
+    "n_regions_above_1.5x": 1,
+    "partial_year": true
+   }
+  }
+ },
+ "B": {
+  "mean_residual_land_sink_2015_2024_PgC_yr": 2.3796089507820124,
+  "events": {
+   "1997": {
+    "two_year_residual_land_anomaly_PgC": -2.586075219739062,
+    "sink_years": 1.086764789184878
+   },
+   "2015": {
+    "two_year_residual_land_anomaly_PgC": -1.8598691265849219,
+    "sink_years": 0.7815860357953822
+   },
+   "2023": {
+    "two_year_residual_land_anomaly_PgC": -2.8412624009726275,
+    "sink_years": 1.194003913978766
+   }
+  },
+  "forecast_2027_enso_sink_years": {
+   "median": 1.0099697071087845,
+   "p10_p90": [
+    0.6946542106208339,
+    1.349806855587236
+   ]
+  }
+ },
+ "C": {
+  "n_strong_events_1980_2026": 7,
+  "k_per_30yr_empirical": 4.468085106382978,
+  "loss_sink_years_mean": 1.020784912986342,
+  "loss_sink_years_range": [
+   0.7815860357953822,
+   1.194003913978766
+  ],
+  "buffer_reference": 0.02,
+  "loss_fraction_of_30yr_sink": {
+   "k_emp": 0.1520317955511573,
+   "1": 0.0340261637662114,
+   "2": 0.0680523275324228,
+   "3": 0.1020784912986342,
+   "4": 0.1361046550648456,
+   "5": 0.170130818831057
+  },
+  "note": "global land-sink analogy, upper bound (no recovery subtracted); not a project-level estimate"
+ },
+ "inputs_sha256": {
+  "enso_carbon/analysis/r1_regional_products.json": "196c32001282f52389866a1054017f26a51dc8d0b225163456d4f726367663b0",
+  "enso_carbon/analysis/r1r2_global.json": "a01ab85d2e6c5100854a7d2e20ef20a5111fbe5d487d3fc4832e57dbc16a92d1",
+  "enso_carbon/analysis/r2_forecast_2027.json": "62349bc503128d4491d5ff20fad87fae3bb2f4368a90a721a08f7e09b1d5243f",
+  "enso_carbon/data/raw/gfed5_tables/GFED5.1_C.txt": "d7c8f07817b95c8eb8e623df6886244f7647a90f92399e99e2a86d1e65594b3f",
+  "enso_carbon/data/raw/gcb2025/Global_Carbon_Budget_2025_v1.0.xlsx": "a928cf06c57576b66761d1fec8224c9a41a781eb63442afc03ba902858dd64a9",
+  "enso_carbon/data/raw/enso_indices/oni.ascii.txt": "118c563331335c8649cdc2677e6be7ae89d1259d901345fcddbc2857af280f7f"
+ }
+}

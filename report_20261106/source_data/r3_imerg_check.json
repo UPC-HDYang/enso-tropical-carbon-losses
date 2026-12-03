@@ -1,0 +1,251 @@
+{
+ "design_sha256": "cc7c0c74e50c38cc75c63fb21a8c48f8bf7ce271f3e32e31a61149cc4df6409a",
+ "addendum9_sha256": "cae06f7733b92a67e2e0998ea0f9e657a36f0f5fdd507faf4ae6cba656fb248c",
+ "script_sha256": "dd5c12da5a5e03fd172074c06bfedddb467a103ec87d2d714640792cc5a30036",
+ "label": "check / supplement (ADDENDUM_9); addendum-4 GPCP Jul-Oct stays primary",
+ "imerg_weight_sum": 28258.189854217442,
+ "n_days": 9416,
+ "missing_days": [
+  "2001-12-14",
+  "2002-01-01",
+  "2002-01-02",
+  "2002-01-03",
+  "2002-01-04",
+  "2002-01-05",
+  "2002-01-06",
+  "2002-01-07",
+  "2002-01-08",
+  "2002-01-09",
+  "2002-01-10",
+  "2002-01-11",
+  "2002-01-12",
+  "2002-01-13",
+  "2002-01-14",
+  "2002-01-15",
+  "2002-01-16",
+  "2003-05-09",
+  "2003-12-21"
+ ],
+ "n_months_valid": 309,
+ "imerg_clim_mm_per_day_2001_2020": {
+  "1": 9.45733454742954,
+  "2": 8.76392167508619,
+  "3": 9.39137888704644,
+  "4": 9.226174227655118,
+  "5": 7.572721302169178,
+  "6": 6.7920818433053,
+  "7": 5.704855547469661,
+  "8": 5.026337465353695,
+  "9": 6.173268164497075,
+  "10": 7.038248682367336,
+  "11": 9.363022172255139,
+  "12": 10.249665607446298
+ },
+ "check1_jan_jun_2026": {
+  "months": {
+   "2026-01": {
+    "imerg": -0.549401349869564,
+    "era5": -2.468246970043717,
+    "gpcp": -0.6185439656870013
+   },
+   "2026-02": {
+    "imerg": 2.9027864760068702,
+    "era5": 0.11663414147243145,
+    "gpcp": 0.6118039730128775
+   },
+   "2026-03": {
+    "imerg": -1.7426072248026072,
+    "era5": -1.8930579271057297,
+    "gpcp": -0.9888727332596918
+   },
+   "2026-04": {
+    "imerg": -1.8807689426868714,
+    "era5": -1.289455495564594,
+    "gpcp": -1.009791392486334
+   },
+   "2026-05": {
+    "imerg": 0.500121303918803,
+    "era5": 0.43207727491429004,
+    "gpcp": 0.7425473791290482
+   },
+   "2026-06": {
+    "imerg": -1.3675082326428383,
+    "era5": -2.3677993250203766,
+    "gpcp": -1.3695768448235714
+   }
+  },
+  "n_months": 6,
+  "mean_abs_era5_minus_imerg": 1.085849537586007,
+  "mean_abs_gpcp_minus_imerg": 0.7048886413243102,
+  "sum_anom": {
+   "imerg": -2.1373779700762077,
+   "era5": -7.469848301347696,
+   "gpcp": -2.632433584114673
+  },
+  "r_monthly_anom_2001_2025": {
+   "imerg_vs_era5": 0.9016323823847505,
+   "imerg_vs_gpcp": 0.9216245359414764
+  }
+ },
+ "check2_drought_2026": {
+  "imerg_jas_deficit_mm": {
+   "2001": 30.241528645338626,
+   "2002": 191.67756867245936,
+   "2003": -8.350537248163882,
+   "2004": 70.62584897360712,
+   "2005": -5.300896937819162,
+   "2006": 161.6221002295556,
+   "2007": -4.552539987068738,
+   "2008": -163.58712863993654,
+   "2009": 28.570771256690577,
+   "2010": -329.2381066063653,
+   "2011": 20.294746209478237,
+   "2012": -30.440968136269927,
+   "2013": -73.68204430431194,
+   "2014": 8.954444185122686,
+   "2015": 268.4450196220346,
+   "2016": -103.95342162755578,
+   "2017": -129.8831122120363,
+   "2018": 34.65161910569645,
+   "2019": 199.83428867538018,
+   "2020": -165.92917987583584,
+   "2021": -244.43545408146494,
+   "2022": -184.75301765483636,
+   "2023": 17.633997884076194,
+   "2024": -109.39234185980104,
+   "2025": -255.8177153772856,
+   "2026": 220.6280897804662
+  },
+  "imerg_jaso_deficit_mm": {
+   "2001": -6.3305675259967495,
+   "2002": 268.0931684085272,
+   "2003": -29.571069202869488,
+   "2004": 135.94076234840642,
+   "2005": -90.24217218106382,
+   "2006": 286.80966979908544,
+   "2007": -13.687572935120544,
+   "2008": -230.60718834515387,
+   "2009": 23.858936111351245,
+   "2010": -404.0458899193557,
+   "2011": -14.59639220647755,
+   "2012": -38.22683362243563,
+   "2013": -77.97538862680565,
+   "2014": 72.67815544797044,
+   "2015": 385.85851564762964,
+   "2016": -172.8311631291114,
+   "2017": -135.97629226906986,
+   "2018": 35.996976472024954,
+   "2019": 215.5771626468759,
+   "2020": -210.72281691841164,
+   "2021": -251.0395319060738,
+   "2022": -270.24704865191177,
+   "2023": 63.803208783651336,
+   "2024": -133.26804853849004,
+   "2025": -317.6615812710801,
+   "2026": 321.7924215931609
+  },
+  "era5_jas_deficit_mm_base2001_2020": {
+   "2001": 54.99227861577612,
+   "2002": 207.38381468021717,
+   "2003": 10.787540419536475,
+   "2004": 97.55124269046114,
+   "2005": 31.928228377294293,
+   "2006": 98.58257299501823,
+   "2007": -48.214249474666325,
+   "2008": -114.55296325712588,
+   "2009": 88.35650878697805,
+   "2010": -226.01175655889247,
+   "2011": -7.981841242156216,
+   "2012": -40.74265358963956,
+   "2013": -114.9810030913175,
+   "2014": -28.833126098042626,
+   "2015": 231.80162365211302,
+   "2016": -133.68859731188047,
+   "2017": -146.25079426354867,
+   "2018": 30.77007319831094,
+   "2019": 151.90185462230656,
+   "2020": -142.79875315074278,
+   "2021": -194.15281772442734,
+   "2022": -139.6022272660673,
+   "2023": 29.957769306632912,
+   "2024": -9.584718375545751,
+   "2025": -92.11231115173769,
+   "2026": 317.67250357495976
+  },
+  "rank_2026_of": {
+   "imerg_jas": [
+    2,
+    26
+   ],
+   "imerg_jaso": [
+    2,
+    26
+   ],
+   "era5_jas": [
+    1,
+    26
+   ]
+  }
+ },
+ "supplement_normalisation": {
+  "jas": {
+   "normalised_TgC_per_mm": {
+    "2006": 1.8066836131028223,
+    "2015": 1.3149806261893673,
+    "2019": 0.8607131495806736,
+    "2023": 4.026313287930823,
+    "2026": 1.1425807248292559
+   },
+   "pre_mean": 1.5608321196460948,
+   "post_mean": 2.0098690541135844,
+   "upper_bound_effect": -0.2876907316395467
+  },
+  "jaso": {
+   "normalised_TgC_per_mm": {
+    "2006": 1.0180967754837222,
+    "2015": 0.9148430984023262,
+    "2019": 0.7978581677584418,
+    "2023": 1.1127966971183547,
+    "2026": 0.7833789294695337
+   },
+   "pre_mean": 0.9664699369430243,
+   "post_mean": 0.89801126478211,
+   "upper_bound_effect": 0.0708337316496892
+  }
+ },
+ "inputs_sha256": {
+  "enso_carbon/data/raw/gfed5.1_ecosystem/GFED5.1_ecosystem_2015.nc": "ef0a82050c66c850e010288ba87f978e05f55d749d118f247e769782ea5e173e",
+  "enso_carbon/data/raw/imerg_late_v07_eqas/imerg_late_v07_eqas_2001.tar": "cfef8920fdca2241e169ddbc0e800fcc8b2e179c4c99c71b2ea319acdb5726d5",
+  "enso_carbon/data/raw/imerg_late_v07_eqas/imerg_late_v07_eqas_2002.tar": "562104e33e08adda6d28ea3e429a1424d29d0ef9b74a07b2219ffaa1a1ecd40f",
+  "enso_carbon/data/raw/imerg_late_v07_eqas/imerg_late_v07_eqas_2003.tar": "6334e21011cf23855b96ec29d0aff44306667f18f6c48f95e9e0f143ec68bc90",
+  "enso_carbon/data/raw/imerg_late_v07_eqas/imerg_late_v07_eqas_2004.tar": "b1303ebdc52f5928ea24256f8f013040cdc29fd8821d73842ba832c7abf90b97",
+  "enso_carbon/data/raw/imerg_late_v07_eqas/imerg_late_v07_eqas_2005.tar": "d2e2c0c411997dafaad61f09c0a2c250cce5a84696556760f8ed879722d79300",
+  "enso_carbon/data/raw/imerg_late_v07_eqas/imerg_late_v07_eqas_2006.tar": "f67d2c3d421cc97128d77b02d25186ad4b2562a3d001fa9f0afdab1a86d14d9a",
+  "enso_carbon/data/raw/imerg_late_v07_eqas/imerg_late_v07_eqas_2007.tar": "3febf6bc3e6ef8b663dec82f16a4b3b120670d86cfe966f642c23f0683e1834c",
+  "enso_carbon/data/raw/imerg_late_v07_eqas/imerg_late_v07_eqas_2008.tar": "ba3568b5ce6fa23add29402ab6af1236512c9bafc060dd9e66c76f9b59f314e9",
+  "enso_carbon/data/raw/imerg_late_v07_eqas/imerg_late_v07_eqas_2009.tar": "2e2b22c879ad59da6658552981f47404e32a069da7f61f2143bd42616817df6a",
+  "enso_carbon/data/raw/imerg_late_v07_eqas/imerg_late_v07_eqas_2010.tar": "1f2aa8230e50079cfc35e018c0f59b567f5b0106704e0c3a262a085fff6ee953",
+  "enso_carbon/data/raw/imerg_late_v07_eqas/imerg_late_v07_eqas_2011.tar": "af4c8fb2a9f159863318219975c75483efaae9a4cf85e72795b088715088beb3",
+  "enso_carbon/data/raw/imerg_late_v07_eqas/imerg_late_v07_eqas_2012.tar": "d855273f1b13fc2527db077d81bc01e58edd7ef4973b88e99c6e876a805aa410",
+  "enso_carbon/data/raw/imerg_late_v07_eqas/imerg_late_v07_eqas_2013.tar": "a09ca6c36a531ca2a757526076497da2cfc91f7116380df7c896984c95b9b5eb",
+  "enso_carbon/data/raw/imerg_late_v07_eqas/imerg_late_v07_eqas_2014.tar": "4ac4d6f6c2b37cab56f4b6b267903d110e9cd9496bde47b54791c6198447ca09",
+  "enso_carbon/data/raw/imerg_late_v07_eqas/imerg_late_v07_eqas_2015.tar": "93321da4e22d5e97db49fadefb4a0969757a8e94c1f9c178afc4bb53b6fe6817",
+  "enso_carbon/data/raw/imerg_late_v07_eqas/imerg_late_v07_eqas_2016.tar": "9489fc2e238975577d093f4c2d9c8f39d566b2d4f01894e0408d279b15d5928e",
+  "enso_carbon/data/raw/imerg_late_v07_eqas/imerg_late_v07_eqas_2017.tar": "9c7f876d4afa12e736c9291b31f522a230f88e828c888a7e768c12909f076b0b",
+  "enso_carbon/data/raw/imerg_late_v07_eqas/imerg_late_v07_eqas_2018.tar": "9431ea088f0f687663d2f78aded38444d23104362fd0937b75a35aa44367dcf4",
+  "enso_carbon/data/raw/imerg_late_v07_eqas/imerg_late_v07_eqas_2019.tar": "6c41510205e247ad090e4bc0acf6ddbc51824ebcdc781d69339c5ce0a3323792",
+  "enso_carbon/data/raw/imerg_late_v07_eqas/imerg_late_v07_eqas_2020.tar": "ca7c810b2bb7d8720c5e9abe384899b275d7beacf363e435c0872d2c953b8ee6",
+  "enso_carbon/data/raw/imerg_late_v07_eqas/imerg_late_v07_eqas_2021.tar": "193083ba3d0d68b76e8bc132981c0201966c4c25b436623153522bf6ca83fcc7",
+  "enso_carbon/data/raw/imerg_late_v07_eqas/imerg_late_v07_eqas_2022.tar": "f43ecc926c4e5936bc32471a7f2fdf5c78d735ea2ad1f9fffb303648b0efb085",
+  "enso_carbon/data/raw/imerg_late_v07_eqas/imerg_late_v07_eqas_2023.tar": "2a9b40d39d5dfa63f3895b5b0be4dcac8dd55bbc871af762de9cdb23f67480d7",
+  "enso_carbon/data/raw/imerg_late_v07_eqas/imerg_late_v07_eqas_2024.tar": "3b3f085a03c8a031c580b4908c8111950892810f7b9094b2c5ec9af564ba2a25",
+  "enso_carbon/data/raw/imerg_late_v07_eqas/imerg_late_v07_eqas_2025.tar": "498c1e51764bd1ba47a5b29bb82afa0019e9cd54c3eddfeec2deb2ad4027acfe",
+  "enso_carbon/data/raw/imerg_late_v07_eqas/imerg_late_v07_eqas_2026.tar": "10d0d8d735787a7a9129cdaa8a75e44153c8ce8623b774a9b02dd3b2b8f9198b",
+  "enso_carbon/data/raw/era5_monthly/era5_monthly_2m_dewpoint_temperature+total_precipitation_1991-2025_0.5deg.nc": "8a17fbfaa5593488bcf88ff1d9c9586a95ee4669ad7879a5b91a0148d08b6ca7",
+  "enso_carbon/processed/era5_unzip/era5_monthly_2m_dewpoint_temperature+total_precipitation_1991-2025_0.5deg/data_stream-moda_stepType-avgad.nc": "e67c178a8f0c214c52f8a65c22c4243d6c5b030753475d43a140c829d0966d31",
+  "enso_carbon/data/raw/era5_monthly/era5_monthly_6vars_2026-01-09_0.5deg.nc": "25d11dfed5b072abdfa01ada4674bd6789af5477be617902334da1375726c162",
+  "enso_carbon/processed/era5_unzip/era5_monthly_6vars_2026-01-09_0.5deg/data_stream-moda_stepType-avgad.nc": "3945645849702a86270e3836e02cc3122ff35e3d54ecf118dea43244561296b2",
+  "enso_carbon/data/raw/gpcp_v23/precip.mon.mean.nc": "d31c53ab8180a883bd01442212948c3db4372d481b94a90e69d3d86bb65d7f68",
+  "enso_carbon/analysis/r3_fire_peat.json": "2c88ec35d83f67e9431bc1b09dadb6e60076b61b56d83b661aa93bd875c82fce"
+ }
+}

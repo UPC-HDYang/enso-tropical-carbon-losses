@@ -1,0 +1,210 @@
+{
+ "label": "post hoc, not pre-specified (addendum 13); does not change H1-H3, R3 or the frozen 2027 forecast",
+ "addendum_sha256": "ef0c970a7c18003fb1077eb47385fec53090ac9420f577216ba60fc603c2f314",
+ "script_sha256": "3fc28d0ef46abeb56ff81f36468535b2a151b928e2c7d7fa20b0343758e0c3eb",
+ "13_1_net_buffer": {
+  "events": {
+   "1997": {
+    "gross_sink_years": 1.086764789184878,
+    "R": {
+     "Bm": 0.5661606325169505,
+     "B2": 0.6237439332452958,
+     "B3": 0.6038050269809183
+    },
+    "net_sink_years": {
+     "Bm": 0.4714813487428171,
+     "B2": 0.4089018450662075,
+     "B3": 0.43057074632919073
+    },
+    "net_share_of_30yr_sink": {
+     "Bm": 0.015716044958093905,
+     "B2": 0.013630061502206917,
+     "B3": 0.014352358210973025
+    },
+    "net_share_over_2pct_buffer": {
+     "Bm": 0.7858022479046952,
+     "B2": 0.6815030751103458,
+     "B3": 0.7176179105486512
+    },
+    "R_horizon": "R(3) annual"
+   },
+   "2015": {
+    "gross_sink_years": 0.7815860357953822,
+    "R": {
+     "Bm": -0.004855221227275131,
+     "B2": -0.15624871222515993
+    },
+    "net_sink_years": {
+     "Bm": 0.7853808089073179,
+     "B2": 0.9037078473815784
+    },
+    "net_share_of_30yr_sink": {
+     "Bm": 0.026179360296910596,
+     "B2": 0.03012359491271928
+    },
+    "net_share_over_2pct_buffer": {
+     "Bm": 1.3089680148455298,
+     "B2": 1.5061797456359638
+    },
+    "R_horizon": "R(3) annual"
+   },
+   "2023": {
+    "gross_sink_years": 1.194003913978766,
+    "R": {
+     "Bm": 0.39367406890858186,
+     "B2": 0.274053760313064
+    },
+    "net_sink_years": {
+     "Bm": 0.7239555348699729,
+     "B2": 0.866782651524369
+    },
+    "net_share_of_30yr_sink": {
+     "Bm": 0.024131851162332428,
+     "B2": 0.028892755050812298
+    },
+    "net_share_over_2pct_buffer": {
+     "Bm": 1.2065925581166215,
+     "B2": 1.4446377525406149
+    },
+    "R_horizon": "R over Jan 2025-Jun 2026 (monthly budget, cut short)"
+   }
+  },
+  "mean_net_sink_years_three_events_Bm": 0.6602725641733693,
+  "share_one_event_mean_net": 0.022009085472445643,
+  "share_k_emp_mean_net": 0.09833846700454436,
+  "gross_share_k_emp": 0.1520317955511573,
+  "gross_share_one_event": 0.0340261637662114,
+  "generic_event_pooled_R2": {
+   "R": 0.3074401344482644,
+   "B5_R_p5_p95": [
+    0.1656453254270728,
+    0.4829416159259554
+   ],
+   "net_sink_years": {
+    "pooled_mean": 0.7069546620950611,
+    "B5_p95_R": 0.5278053975958822,
+    "B5_p5_R": 0.8516966638836732
+   },
+   "share_one_event": {
+    "pooled_mean": 0.023565155403168704,
+    "B5_p95_R": 0.017593513253196073,
+    "B5_p5_R": 0.028389888796122437
+   },
+   "share_k_emp": {
+    "pooled_mean": 0.10529111988649846,
+    "B5_p95_R": 0.0786093145355569,
+    "B5_p5_R": 0.12684843930182363
+   }
+  },
+  "buffer_reference": 0.02,
+  "k_per_30yr": 4.468085106382978,
+  "note": "net of the repayment seen within 2-3 years (direction B baseline, which differs from the R3 baseline); later repayment unknown"
+ },
+ "13_2_peat_policy_mde": {
+  "gpcp_jaso_main": {
+   "n_pre": 3,
+   "n_post": 2,
+   "df": 3,
+   "sd_log_pooled": 0.49128802670094956,
+   "mde_log": 1.4942702168159303,
+   "mde_relative_reduction": 0.7755876826785992,
+   "observed_relative_change_post_vs_pre_geometric": 0.00425108981428024
+  },
+  "imerg_jas": {
+   "n_pre": 2,
+   "n_post": 3,
+   "df": 3,
+   "sd_log_pooled": 0.6830071118105681,
+   "mde_log": 2.0773907149852944,
+   "mde_relative_reduction": 0.8747433836152579,
+   "observed_relative_change_post_vs_pre_geometric": 0.026400611197564094
+  },
+  "imerg_jaso": {
+   "n_pre": 2,
+   "n_post": 3,
+   "df": 3,
+   "sd_log_pooled": 0.16712948738856212,
+   "mde_log": 0.5083303516135932,
+   "mde_relative_reduction": 0.3985009672390054,
+   "observed_relative_change_post_vs_pre_geometric": -0.08194232828672432
+  },
+  "stored_upper_bound_effect": {
+   "gpcp": 0.009326571277442297,
+   "imerg_jas": -0.2876907316395467,
+   "imerg_jaso": 0.0708337316496892
+  },
+  "test": "one-sided two-sample t on log values, pooled variance, alpha 0.05, power 0.8"
+ },
+ "13_3_loeo_residuals": {
+  "loeo_residual_obs_minus_pred": {
+   "1987": 0.7111253450502764,
+   "1988": 0.47364777640319056,
+   "1997": 0.06915375854216532,
+   "1998": 0.38669145821601125,
+   "2009": -0.5221847784700926,
+   "2010": -0.2979155788542225,
+   "2015": 0.1735523797361478,
+   "2016": -0.34458546631655373,
+   "2023": 0.41013171441182905,
+   "2024": 0.8104134085171175
+  },
+  "mean": 0.18700300172358691,
+  "max": 0.8104134085171175,
+  "max_year": "2024",
+  "n_positive": 7,
+  "n": 10,
+  "forecast_2027_median": 3.664786475050626,
+  "forecast_2027_plus_max_residual": 4.475199883567743,
+  "forecast_2027_p10_p90": [
+   2.948595097306199,
+   4.412593148244785
+  ]
+ },
+ "13_4_fire_windows": {
+  "2015": {
+   "B_jul_y0_to_dec_y1_PgC": 0.5836322722843591,
+   "B_slow_fast": {
+    "slow": 0.2524949610894649,
+    "fast": 0.33370142977228007,
+    "other": -0.002564118577385904
+   },
+   "R1_jul_jun_median_PgC": 0.5843302671434798,
+   "R1_jul_jun_by_product": [
+    0.5843302671434798,
+    0.5843302671434798,
+    0.8470919801781318,
+    0.5843302671434798,
+    0.6990469138818549
+   ],
+   "difference_approx_jul_dec_y1_PgC": -0.0006979948591206986
+  },
+  "2023": {
+   "B_jul_y0_to_dec_y1_PgC": 0.37754152869524754,
+   "B_slow_fast": {
+    "slow": 0.28710462704838097,
+    "fast": 0.09327982619977575,
+    "other": -0.002842924552909189
+   },
+   "R1_jul_jun_median_PgC": 0.12120377159201498,
+   "R1_jul_jun_by_product": [
+    0.12120377159201501,
+    0.12120377159201498,
+    -0.1064962805463902,
+    0.12120377159201498
+   ],
+   "difference_approx_jul_dec_y1_PgC": 0.2563377571032326
+  }
+ },
+ "inputs_sha256": {
+  "ADDENDUM_13_R3_REVISION_POSTHOC_20261121.md": "ef0c970a7c18003fb1077eb47385fec53090ac9420f577216ba60fc603c2f314",
+  "report_20261106/source_data/r1r2_global.json": "a01ab85d2e6c5100854a7d2e20ef20a5111fbe5d487d3fc4832e57dbc16a92d1",
+  "report_20261106/source_data/r2_forecast_2027.json": "62349bc503128d4491d5ff20fad87fae3bb2f4368a90a721a08f7e09b1d5243f",
+  "report_20261106/source_data/r3_buffer.json": "9fdcf3c2b2f3dbfd5ffc5eff1c394cb22494da848849bcb2c125bb28aa1d7a83",
+  "report_20261106/source_data/r3_fire_peat.json": "2c88ec35d83f67e9431bc1b09dadb6e60076b61b56d83b661aa93bd875c82fce",
+  "report_20261106/source_data/r3_imerg_check.json": "621dd7184e8f894ed2cff87d71b43740fd027d28fb929191f889c155be0f77bf",
+  "report_20261106/source_data/r1_process_split.json": "e2f82166a476561ec8cc1634e43306635bcf3f5579acc54d5ba858fa4d412003",
+  "manuscript_repay/source_data/repay_fire.json": "c62207d9c9a44588449cab3a1e77ae1ac6060fded62cf152d84ef5bb645fc65b",
+  "manuscript_repay/source_data/repay_global.json": "2942e41588d6fadf79303a7c96f699530a17db15407137c8f6e0230286f8101e",
+  "manuscript_merged/source_data/repay_posthoc_b5.json": "373443d1177c20d888d83848bd29c23d46707ec90302482109e1d58285ef6546"
+ }
+}

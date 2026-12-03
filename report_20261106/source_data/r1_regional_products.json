@@ -1,0 +1,1175 @@
+{
+ "design_sha256": "cc7c0c74e50c38cc75c63fb21a8c48f8bf7ce271f3e32e31a61149cc4df6409a",
+ "addendum1_sha256": "6914e4fa13b438965da75299195d15cf0a2478379be05e1033bec06635404a71",
+ "addendum2_sha256": "a77857c9e7661017c0010cf9c3023c9b2eeb3049e71327df6d2142779315b1bc",
+ "script_sha256": "68ae2034519b1041eb3822ce16fc2e88704549fde785c5f595026f962b8d70cc",
+ "products": {
+  "CT2026": {
+   "2009": {
+    "event_Jul_y0_Jun_y1": {
+     "tropical_land": 0.29293999783507463,
+     "global_land": -0.2684415340829873,
+     "regions": {
+      "NA_boreal": -0.2603628121101979,
+      "NA_temperate": -0.16371251212032584,
+      "SA_tropical": -0.34950548262532216,
+      "SA_temperate": -0.010058133491308543,
+      "N_Africa": 0.19510448706871586,
+      "S_Africa": 0.06902156268225002,
+      "Eurasia_boreal": -0.3033455425333222,
+      "Eurasia_temperate": 0.18050620053256317,
+      "Trop_Asia": 0.378319430709431,
+      "Australia": -0.07725264471539567,
+      "Europe": 0.07284391251992509
+     }
+    },
+    "lag_Jan_Dec_y1": {
+     "tropical_land": -0.060877751379035755,
+     "global_land": -0.39888823466571416,
+     "regions": {
+      "NA_boreal": -0.1295819416423689,
+      "NA_temperate": 0.10348389997606874,
+      "SA_tropical": 0.23537192289790906,
+      "SA_temperate": -0.11925859376028877,
+      "N_Africa": -0.6313180853656054,
+      "S_Africa": 0.008459950235426686,
+      "Eurasia_boreal": -0.09163690764105725,
+      "Eurasia_temperate": -0.006378445589304661,
+      "Trop_Asia": 0.3266084608532339,
+      "Australia": -0.30194445040148793,
+      "Europe": 0.2073059557717602
+     }
+    }
+   },
+   "2015": {
+    "event_Jul_y0_Jun_y1": {
+     "tropical_land": 2.401417060283391,
+     "global_land": 2.200425702254154,
+     "regions": {
+      "NA_boreal": 0.04409603129656477,
+      "NA_temperate": -0.06494772919196905,
+      "SA_tropical": 0.3007684860226643,
+      "SA_temperate": 0.18530535199421816,
+      "N_Africa": 1.0867387075561312,
+      "S_Africa": 0.5368640218467198,
+      "Eurasia_boreal": 0.1195998614038784,
+      "Eurasia_temperate": -0.5883568592345104,
+      "Trop_Asia": 0.47704584485787543,
+      "Australia": 0.10452341843598328,
+      "Europe": -0.0012114327334019036
+     }
+    },
+    "lag_Jan_Dec_y1": {
+     "tropical_land": 1.058105863672826,
+     "global_land": 0.887899092926016,
+     "regions": {
+      "NA_boreal": 0.03708807728578139,
+      "NA_temperate": -0.039536517855873615,
+      "SA_tropical": -0.04973921961040005,
+      "SA_temperate": 0.041124230043624796,
+      "N_Africa": 0.6784507047781143,
+      "S_Africa": 0.4976949667490676,
+      "Eurasia_boreal": 0.3056657216153578,
+      "Eurasia_temperate": -0.3478222511844369,
+      "Trop_Asia": -0.06830058824395584,
+      "Australia": -0.12238625886386811,
+      "Europe": -0.04433977178739565
+     }
+    }
+   },
+   "2023": {
+    "event_Jul_y0_Jun_y1": {
+     "tropical_land": 1.1674455706782836,
+     "global_land": 2.515418509531046,
+     "regions": {
+      "NA_boreal": 0.3500218280820194,
+      "NA_temperate": 0.06990361797533204,
+      "SA_tropical": 0.33887865793312083,
+      "SA_temperate": 0.7119765128576223,
+      "N_Africa": 0.5230536210465535,
+      "S_Africa": 0.28368811684145706,
+      "Eurasia_boreal": -0.4978405303142635,
+      "Eurasia_temperate": 0.7498861844759183,
+      "Trop_Asia": 0.021825174857152067,
+      "Australia": 0.11018974793416438,
+      "Europe": -0.1461644221580304
+     }
+    },
+    "lag_Jan_Dec_y1": {
+     "tropical_land": 1.6717539696890857,
+     "global_land": 2.5004241630629567,
+     "regions": {
+      "NA_boreal": 0.20631531089582827,
+      "NA_temperate": 0.11034982992853226,
+      "SA_tropical": 0.66029329402572,
+      "SA_temperate": 0.2766825411959932,
+      "N_Africa": 0.6282916414879126,
+      "S_Africa": 0.44674598344044963,
+      "Eurasia_boreal": -0.5486468547807739,
+      "Eurasia_temperate": 0.8747732224428899,
+      "Trop_Asia": -0.0635769492649966,
+      "Australia": -0.02133112092724417,
+      "Europe": -0.06947273538135518
+     }
+    }
+   }
+  },
+  "CAMS_surface": {
+   "2009": {
+    "event_Jul_y0_Jun_y1": {
+     "regions": {
+      "NA_boreal": -0.2579549663718817,
+      "NA_temperate": -0.0752908610031384,
+      "SA_tropical": -0.37842111861505995,
+      "SA_temperate": -0.4548413755047558,
+      "N_Africa": -0.0733666699562143,
+      "S_Africa": 0.39177262761428555,
+      "Eurasia_boreal": -0.2616452630090814,
+      "Eurasia_temperate": 0.4559515423258771,
+      "Trop_Asia": 0.6590421202813271,
+      "Australia": 0.04869099762283643,
+      "Europe": -0.06244082867214403
+     },
+     "tropical_land": 0.5990269593243384,
+     "global_land": -0.00850379528794959,
+     "n_months": 12
+    },
+    "lag_Jan_Dec_y1": {
+     "regions": {
+      "NA_boreal": -0.07237520397420942,
+      "NA_temperate": 0.13681992408267682,
+      "SA_tropical": -0.31273015714750163,
+      "SA_temperate": -0.22724423303553365,
+      "N_Africa": -0.3033453163099817,
+      "S_Africa": 0.08887466571072075,
+      "Eurasia_boreal": -0.05165333230305444,
+      "Eurasia_temperate": 0.4055945232745737,
+      "Trop_Asia": 0.3362877392763757,
+      "Australia": -0.035354023175981256,
+      "Europe": 0.17358536830606652
+     },
+     "tropical_land": -0.19091306847038686,
+     "global_land": 0.13845995470415146,
+     "n_months": 12
+    }
+   },
+   "2015": {
+    "event_Jul_y0_Jun_y1": {
+     "regions": {
+      "NA_boreal": 0.022925175469292604,
+      "NA_temperate": -0.13488264362999597,
+      "SA_tropical": 0.2023323985998852,
+      "SA_temperate": 0.8454811193077321,
+      "N_Africa": 0.3633998109941346,
+      "S_Africa": 0.5670485810341648,
+      "Eurasia_boreal": 0.007116056446660066,
+      "Eurasia_temperate": 0.321972934925967,
+      "Trop_Asia": 0.6876496646811721,
+      "Australia": -0.023288413402576768,
+      "Europe": -0.26439274751931224
+     },
+     "tropical_land": 1.8204304553093567,
+     "global_land": 2.5953619369071235,
+     "n_months": 12
+    },
+    "lag_Jan_Dec_y1": {
+     "regions": {
+      "NA_boreal": 0.05378835933847535,
+      "NA_temperate": 0.11748974017612399,
+      "SA_tropical": 0.1943019084356764,
+      "SA_temperate": -0.015963965046681093,
+      "N_Africa": 0.40785848808518416,
+      "S_Africa": 0.5529492739963663,
+      "Eurasia_boreal": -0.0439758700569333,
+      "Eurasia_temperate": -0.014431318247981509,
+      "Trop_Asia": 0.04286337535305414,
+      "Australia": -0.18651200198606727,
+      "Europe": -0.01256746215965028
+     },
+     "tropical_land": 1.1979730458702809,
+     "global_land": 1.0958005278875669,
+     "n_months": 12
+    }
+   },
+   "2023": {
+    "event_Jul_y0_Jun_y1": {
+     "regions": {
+      "NA_boreal": 0.2903407378551831,
+      "NA_temperate": -0.21595950672013514,
+      "SA_tropical": 0.036628892168313096,
+      "SA_temperate": 0.434440339850663,
+      "N_Africa": 0.4307446467562197,
+      "S_Africa": 1.324890401958316,
+      "Eurasia_boreal": -0.0063020969276005225,
+      "Eurasia_temperate": 0.2721557930612404,
+      "Trop_Asia": 0.2094630108418169,
+      "Australia": 0.11290347278255264,
+      "Europe": 0.0960872258516844
+     },
+     "tropical_land": 2.001726951724666,
+     "global_land": 2.9853929174782534,
+     "n_months": 12
+    },
+    "lag_Jan_Dec_y1": {
+     "regions": {
+      "NA_boreal": 0.09271121475996752,
+      "NA_temperate": -0.09816681316014099,
+      "SA_tropical": 0.1935853648153857,
+      "SA_temperate": 0.6872205841591081,
+      "N_Africa": 0.010136331366761314,
+      "S_Africa": 1.1575180087904668,
+      "Eurasia_boreal": 0.020464822280412694,
+      "Eurasia_temperate": 0.6175760154094266,
+      "Trop_Asia": 0.018385498786386262,
+      "Australia": 0.038742101945937475,
+      "Europe": 0.06742832826502995
+     },
+     "tropical_land": 1.379625203759,
+     "global_land": 2.8056014574187413,
+     "n_months": 12
+    }
+   }
+  },
+  "CAMS_satellite": {
+   "2015": {
+    "event_Jul_y0_Jun_y1": {
+     "regions": {
+      "NA_boreal": -0.16657044358474737,
+      "NA_temperate": -0.19029565452602498,
+      "SA_tropical": 0.6112607904462387,
+      "SA_temperate": 0.5961779942365032,
+      "N_Africa": 0.18867533171522205,
+      "S_Africa": 0.9262674656708477,
+      "Eurasia_boreal": 0.15268204788550893,
+      "Eurasia_temperate": 0.19175430082115644,
+      "Trop_Asia": 0.3084097412271853,
+      "Australia": 0.17191371474284836,
+      "Europe": -0.11781156122658275
+     },
+     "tropical_land": 2.0346133290594937,
+     "global_land": 2.6724637274081555,
+     "n_months": 12
+    },
+    "lag_Jan_Dec_y1": {
+     "regions": {
+      "NA_boreal": 0.04367681267303219,
+      "NA_temperate": 0.08807898872868111,
+      "SA_tropical": 0.5561593454349714,
+      "SA_temperate": 0.3310660889142426,
+      "N_Africa": 0.1037143276628419,
+      "S_Africa": 0.7292821460652055,
+      "Eurasia_boreal": -0.0075784593025823785,
+      "Eurasia_temperate": 0.17975091352347525,
+      "Trop_Asia": 0.04386287425096337,
+      "Australia": -0.2868961040715567,
+      "Europe": -0.1111352187024481
+     },
+     "tropical_land": 1.433018693413982,
+     "global_land": 1.669981715176826,
+     "n_months": 12
+    }
+   },
+   "2023": {
+    "event_Jul_y0_Jun_y1": {
+     "regions": {
+      "NA_boreal": -0.018122604210910956,
+      "NA_temperate": -0.14412458610803164,
+      "SA_tropical": 0.6027161457638285,
+      "SA_temperate": 0.615375683779569,
+      "N_Africa": 0.4102483030786849,
+      "S_Africa": 0.07084433890129191,
+      "Eurasia_boreal": -0.055771168521635224,
+      "Eurasia_temperate": 0.09101304105065375,
+      "Trop_Asia": 0.4924701583437388,
+      "Australia": 0.13911919253739297,
+      "Europe": -0.2148091721856235
+     },
+     "tropical_land": 1.5762789460875442,
+     "global_land": 1.9889593324289585,
+     "n_months": 12
+    },
+    "lag_Jan_Dec_y1": {
+     "regions": {
+      "NA_boreal": 0.03291193247471169,
+      "NA_temperate": -0.16283361645125408,
+      "SA_tropical": 0.43831201332373376,
+      "SA_temperate": 0.21593986210165805,
+      "N_Africa": 0.07567476245045195,
+      "S_Africa": 0.16328492638842296,
+      "Eurasia_boreal": 0.085208452783428,
+      "Eurasia_temperate": 0.04324297455008232,
+      "Trop_Asia": -0.13701547310119358,
+      "Australia": -0.13449488086458963,
+      "Europe": -0.025513258640857253
+     },
+     "tropical_land": 0.5402562290614151,
+     "global_land": 0.5947176950145943,
+     "n_months": 12
+    }
+   }
+  },
+  "Jena_r57_v2025": {
+   "2009": {
+    "event_Jul_y0_Jun_y1": {
+     "regions": {
+      "NA_boreal": -0.040290564268955886,
+      "NA_temperate": -0.16725781992331146,
+      "SA_tropical": 0.32744442763833226,
+      "SA_temperate": -0.2734324133086754,
+      "N_Africa": 0.33484612714966727,
+      "S_Africa": 0.1807540719943601,
+      "Eurasia_boreal": -0.275045545234637,
+      "Eurasia_temperate": 0.1471430088067816,
+      "Trop_Asia": 0.24232717847685453,
+      "Australia": -0.024632051399280777,
+      "Europe": -0.0037452337898240193
+     },
+     "tropical_land": 1.0853718052592143,
+     "global_land": 0.4481111861413113,
+     "n_months": 12
+    },
+    "lag_Jan_Dec_y1": {
+     "regions": {
+      "NA_boreal": -0.002891038047019002,
+      "NA_temperate": -0.08915891170440705,
+      "SA_tropical": 0.09839039063254168,
+      "SA_temperate": -0.4094007168985806,
+      "N_Africa": 0.09070983794868825,
+      "S_Africa": 0.20029339609952604,
+      "Eurasia_boreal": -0.19928555448495847,
+      "Eurasia_temperate": 0.14428454606058422,
+      "Trop_Asia": 0.14626309678114058,
+      "Australia": 0.04350092520872088,
+      "Europe": 0.1197864058637288
+     },
+     "tropical_land": 0.5356567214618965,
+     "global_land": 0.14249237745996512,
+     "n_months": 12
+    }
+   },
+   "2015": {
+    "event_Jul_y0_Jun_y1": {
+     "regions": {
+      "NA_boreal": -0.09231027066186953,
+      "NA_temperate": -0.02547739418333831,
+      "SA_tropical": 0.8833757253982917,
+      "SA_temperate": 0.4715019466695202,
+      "N_Africa": 0.3381360883769568,
+      "S_Africa": 0.5732108906933252,
+      "Eurasia_boreal": 0.06536284581733269,
+      "Eurasia_temperate": 0.016481132455121603,
+      "Trop_Asia": 0.23911570626522838,
+      "Australia": -0.0606541314273349,
+      "Europe": -0.08124653676837802
+     },
+     "tropical_land": 2.033838410733802,
+     "global_land": 2.327496002634856,
+     "n_months": 12
+    },
+    "lag_Jan_Dec_y1": {
+     "regions": {
+      "NA_boreal": -0.029875124370779653,
+      "NA_temperate": 0.10594719136167936,
+      "SA_tropical": 0.05276774789232229,
+      "SA_temperate": -0.4536694082837709,
+      "N_Africa": 0.16693096617568096,
+      "S_Africa": 0.16288108251113842,
+      "Eurasia_boreal": 0.08655289292660537,
+      "Eurasia_temperate": 0.06257012689789027,
+      "Trop_Asia": 0.1608553491607593,
+      "Australia": 0.12572971678010775,
+      "Europe": 0.006654800633496719
+     },
+     "tropical_land": 0.5434351457399009,
+     "global_land": 0.4473453416851299,
+     "n_months": 12
+    }
+   },
+   "2023": {
+    "event_Jul_y0_Jun_y1": {
+     "regions": {
+      "NA_boreal": 0.13912948043252532,
+      "NA_temperate": 0.16246651724030112,
+      "SA_tropical": 0.8112923966447375,
+      "SA_temperate": 0.3389830658774744,
+      "N_Africa": 0.35845631168153386,
+      "S_Africa": 0.288175180811983,
+      "Eurasia_boreal": 0.06526358963983563,
+      "Eurasia_temperate": 0.16452787879117592,
+      "Trop_Asia": 0.22351430863609514,
+      "Australia": 0.17675217434237472,
+      "Europe": -0.08793387447118395
+     },
+     "tropical_land": 1.6814381977743493,
+     "global_land": 2.6406270296268524,
+     "n_months": 12
+    },
+    "lag_Jan_Dec_y1": {
+     "regions": {
+      "NA_boreal": 0.09773106502242807,
+      "NA_temperate": 0.16429358387854037,
+      "SA_tropical": 0.6234485376764776,
+      "SA_temperate": 0.2191072924119216,
+      "N_Africa": 0.31348714930570787,
+      "S_Africa": 0.40176714411871894,
+      "Eurasia_boreal": -0.1310452938193919,
+      "Eurasia_temperate": 0.07456107199988771,
+      "Trop_Asia": 0.19950596119760597,
+      "Australia": 0.10586071992317322,
+      "Europe": -0.08095773441218782
+     },
+     "tropical_land": 1.5382087922985104,
+     "global_land": 1.9877594973028816,
+     "n_months": 12
+    }
+   }
+  },
+  "MIP_LNLGOGIS_EnsMean": {
+   "2015": {
+    "event_Jul_y0_Jun_y1": {
+     "regions": {
+      "NA_boreal": 0.029737633257759376,
+      "NA_temperate": -0.08039240675793245,
+      "SA_tropical": 0.7018535365783959,
+      "SA_temperate": 0.5071582245067977,
+      "N_Africa": 0.24218942113593156,
+      "S_Africa": 0.2699386147342201,
+      "Eurasia_boreal": -0.13840807522012555,
+      "Eurasia_temperate": 0.39023829703928187,
+      "Trop_Asia": 0.9235603951259156,
+      "Australia": 0.37383304279476265,
+      "Europe": -0.30147081406551846
+     },
+     "tropical_land": 2.137541967574463,
+     "global_land": 2.918237869129488,
+     "n_months": 12
+    },
+    "lag_Jan_Dec_y1": {
+     "regions": {
+      "NA_boreal": -0.017168716996838272,
+      "NA_temperate": -0.062262107671608606,
+      "SA_tropical": 0.41853363990473,
+      "SA_temperate": 0.29112270437542387,
+      "N_Africa": 0.3394662189603571,
+      "S_Africa": 0.1808038443546749,
+      "Eurasia_boreal": -0.10267734324395866,
+      "Eurasia_temperate": 0.1572086044081066,
+      "Trop_Asia": 0.39950178939404174,
+      "Australia": 0.0384746072009229,
+      "Europe": -0.11735362305938388
+     },
+     "tropical_land": 1.3383054926138038,
+     "global_land": 1.5256496176264678,
+     "n_months": 12
+    }
+   }
+  },
+  "this_project_2015_2020": {
+   "2015": {
+    "annual_mean_2015_2016_minus_2017_2018_2020": {
+     "regions": {
+      "NA_boreal": -0.22620317697834424,
+      "NA_temperate": -0.18092159894283805,
+      "SA_tropical": 0.07997286802138476,
+      "SA_temperate": 0.3538212077854087,
+      "N_Africa": 0.13885926333132326,
+      "S_Africa": 0.5943881444565922,
+      "Eurasia_boreal": -0.20230520019304843,
+      "Eurasia_temperate": -0.4080872057398585,
+      "Trop_Asia": 0.38050240627593923,
+      "Australia": -0.15471024164888214,
+      "Europe": -0.0648683371038915
+     },
+     "tropical_land": 1.1937226820852394,
+     "global_land": 0.3104481292637853
+    }
+   }
+  }
+ },
+ "diagnostics": {
+  "CAMS_surface": {
+   "unassigned_PgC_per_month_mean": -8.220277658505445e-05,
+   "global_land_PgC_per_month_mean": -0.15925555915176437,
+   "first_month": "1979-01",
+   "last_month": "2025-12",
+   "n_neutral_months": 139,
+   "base_years": [
+    2001,
+    2024
+   ]
+  },
+  "CAMS_satellite": {
+   "unassigned_PgC_per_month_mean": -0.00021966192147970768,
+   "global_land_PgC_per_month_mean": -0.22355800275527876,
+   "first_month": "2015-01",
+   "last_month": "2025-09",
+   "n_neutral_months": 45,
+   "base_years": [
+    2015,
+    2024
+   ]
+  },
+  "Jena_r57_v2025": {
+   "unassigned_PgC_per_month_mean": -0.0016968806213518148,
+   "global_land_PgC_per_month_mean": -0.12067393513061013,
+   "first_month": "1957-01",
+   "last_month": "2024-12",
+   "n_neutral_months": 139,
+   "base_years": [
+    2001,
+    2024
+   ]
+  },
+  "MIP_LNLGOGIS_EnsMean": {
+   "unassigned_PgC_per_month_mean": -0.0007658993912408141,
+   "global_land_PgC_per_month_mean": -0.17325276246460186,
+   "first_month": "2015-01",
+   "last_month": "2020-12",
+   "n_neutral_months": 29,
+   "base_years": [
+    2015,
+    2020
+   ]
+  }
+ },
+ "mip_members_descriptive": {
+  "Ames": {
+   "event_Jul_y0_Jun_y1": {
+    "regions": {
+     "NA_boreal": 0.024556496576560942,
+     "NA_temperate": 0.23224472160332596,
+     "SA_tropical": 0.6209048082127034,
+     "SA_temperate": 0.26962153487071683,
+     "N_Africa": 0.2298169405722948,
+     "S_Africa": 0.359726153094428,
+     "Eurasia_boreal": -0.12378168437976333,
+     "Eurasia_temperate": 0.5339966046813458,
+     "Trop_Asia": 0.9271243148869908,
+     "Australia": 0.3383544839241829,
+     "Europe": -0.12037443311919818
+    },
+    "tropical_land": 2.137572216766417,
+    "global_land": 3.292189940923588,
+    "n_months": 12
+   },
+   "lag_Jan_Dec_y1": {
+    "regions": {
+     "NA_boreal": 0.0034946345950659236,
+     "NA_temperate": 0.030615128654896927,
+     "SA_tropical": 0.29102980640524806,
+     "SA_temperate": 0.15211017411938654,
+     "N_Africa": 0.3835686623474606,
+     "S_Africa": 0.1970034854343027,
+     "Eurasia_boreal": 0.0012507612736559863,
+     "Eurasia_temperate": -0.0743135360405675,
+     "Trop_Asia": 0.4600474806102545,
+     "Australia": 0.046449867299986854,
+     "Europe": 0.015194823692070498
+    },
+    "tropical_land": 1.3316494347972658,
+    "global_land": 1.5064512883917611,
+    "n_months": 12
+   }
+  },
+  "Baker": {
+   "event_Jul_y0_Jun_y1": {
+    "regions": {
+     "NA_boreal": 0.4203428438849443,
+     "NA_temperate": -0.2020014295165643,
+     "SA_tropical": 0.42683783962017785,
+     "SA_temperate": 0.6521429414535976,
+     "N_Africa": -0.08602593859790578,
+     "S_Africa": 0.3105092512175165,
+     "Eurasia_boreal": -0.5998882173342185,
+     "Eurasia_temperate": 1.0432170201640592,
+     "Trop_Asia": 1.3157139118514918,
+     "Australia": 0.5064365520240734,
+     "Europe": -0.8471285422478281
+    },
+    "tropical_land": 1.9670350640912801,
+    "global_land": 2.9401562325193433,
+    "n_months": 12
+   },
+   "lag_Jan_Dec_y1": {
+    "regions": {
+     "NA_boreal": 0.0450762789923026,
+     "NA_temperate": -0.020939734680969494,
+     "SA_tropical": 0.24729234028807556,
+     "SA_temperate": 0.32618116701275157,
+     "N_Africa": 0.3753424537368551,
+     "S_Africa": 0.17944031484551706,
+     "Eurasia_boreal": -0.2892158150325804,
+     "Eurasia_temperate": 0.32936392031040945,
+     "Trop_Asia": 0.7552273088557749,
+     "Australia": -0.03231405595419805,
+     "Europe": -0.3227092199656394
+    },
+    "tropical_land": 1.5573024177262225,
+    "global_land": 1.592744958408299,
+    "n_months": 12
+   }
+  },
+  "CAMS": {
+   "event_Jul_y0_Jun_y1": {
+    "regions": {
+     "NA_boreal": 0.18170709065912174,
+     "NA_temperate": -0.17918614197051091,
+     "SA_tropical": 0.2929876601143357,
+     "SA_temperate": 0.5360410680454998,
+     "N_Africa": 0.178053785698531,
+     "S_Africa": 0.3601252957854533,
+     "Eurasia_boreal": -0.04859769745113511,
+     "Eurasia_temperate": 0.9016894012506953,
+     "Trop_Asia": 0.7933965020705401,
+     "Australia": 0.41679273567643366,
+     "Europe": -0.45585851798204374
+    },
+    "tropical_land": 1.6245632436688602,
+    "global_land": 2.9771511818969207,
+    "n_months": 12
+   },
+   "lag_Jan_Dec_y1": {
+    "regions": {
+     "NA_boreal": 0.14586145135179257,
+     "NA_temperate": -0.10779755810933123,
+     "SA_tropical": 0.17882437201879392,
+     "SA_temperate": 0.4409671201085575,
+     "N_Africa": 0.36587727272564485,
+     "S_Africa": 0.09048844538855723,
+     "Eurasia_boreal": -0.29475148028319426,
+     "Eurasia_temperate": 0.6224578588123542,
+     "Trop_Asia": 0.20459444228468385,
+     "Australia": 0.048642888191296973,
+     "Europe": -0.1940045780347103
+    },
+    "tropical_land": 0.8397845324176799,
+    "global_land": 1.5011602344544455,
+    "n_months": 12
+   }
+  },
+  "CMS-Flux": {
+   "event_Jul_y0_Jun_y1": {
+    "regions": {
+     "NA_boreal": 0.05083594130278847,
+     "NA_temperate": 0.22494945658354082,
+     "SA_tropical": 0.48674057766200646,
+     "SA_temperate": 0.4298836876529685,
+     "N_Africa": 0.5892667331837068,
+     "S_Africa": 0.5486776706534535,
+     "Eurasia_boreal": -0.16566472193602697,
+     "Eurasia_temperate": 0.23552087744462094,
+     "Trop_Asia": 0.7120444065239473,
+     "Australia": 0.18831877888643833,
+     "Europe": -0.23776745513507808
+    },
+    "tropical_land": 2.336729388023114,
+    "global_land": 3.062805952822366,
+    "n_months": 12
+   },
+   "lag_Jan_Dec_y1": {
+    "regions": {
+     "NA_boreal": 0.014501006353897946,
+     "NA_temperate": 0.18953181222924315,
+     "SA_tropical": 0.34775189024718084,
+     "SA_temperate": 0.2804801917666234,
+     "N_Africa": 0.4760591813720225,
+     "S_Africa": 0.2709735241346521,
+     "Eurasia_boreal": -0.19291460814657393,
+     "Eurasia_temperate": 0.21730347258940125,
+     "Trop_Asia": 0.1990047716964258,
+     "Australia": 0.08872653897530516,
+     "Europe": -0.005958257139196423
+    },
+    "tropical_land": 1.2937893674502812,
+    "global_land": 1.8854595240789818,
+    "n_months": 12
+   }
+  },
+  "COLA": {
+   "event_Jul_y0_Jun_y1": {
+    "regions": {
+     "NA_boreal": -0.32899466294380086,
+     "NA_temperate": 0.014089613418090813,
+     "SA_tropical": 1.098815536916596,
+     "SA_temperate": 0.5121558694787387,
+     "N_Africa": 0.5908557550966647,
+     "S_Africa": 0.3583794255598045,
+     "Eurasia_boreal": -0.22736951822482668,
+     "Eurasia_temperate": 0.3470362469837491,
+     "Trop_Asia": 0.7056846814565604,
+     "Australia": 0.6655840483732617,
+     "Europe": 0.01288258899762166
+    },
+    "tropical_land": 2.753735399029625,
+    "global_land": 3.74911958511246,
+    "n_months": 12
+   },
+   "lag_Jan_Dec_y1": {
+    "regions": {
+     "NA_boreal": -0.20312973285374508,
+     "NA_temperate": -0.09287274160933603,
+     "SA_tropical": 0.4349145770282338,
+     "SA_temperate": 0.24652416116893125,
+     "N_Africa": 0.49633960367246827,
+     "S_Africa": 0.3617765077701425,
+     "Eurasia_boreal": -0.08975845866642493,
+     "Eurasia_temperate": 0.2446783326280607,
+     "Trop_Asia": 0.23198708372559815,
+     "Australia": 0.10829588412529369,
+     "Europe": 0.005810457988132274
+    },
+    "tropical_land": 1.5250177721964426,
+    "global_land": 1.7445656749773546,
+    "n_months": 12
+   }
+  },
+  "CSU": {
+   "event_Jul_y0_Jun_y1": {
+    "regions": {
+     "NA_boreal": 0.07226208717837154,
+     "NA_temperate": -0.11396800473152806,
+     "SA_tropical": 0.6460116355751562,
+     "SA_temperate": 0.16130730073051597,
+     "N_Africa": 0.2631558313670751,
+     "S_Africa": 0.46927289669847455,
+     "Eurasia_boreal": -0.07047223371529929,
+     "Eurasia_temperate": -0.0020838160267968933,
+     "Trop_Asia": 0.9503469011666092,
+     "Australia": 0.3355133261731301,
+     "Europe": 0.02625573890888249
+    },
+    "tropical_land": 2.3287872648073153,
+    "global_land": 2.737601663324591,
+    "n_months": 12
+   },
+   "lag_Jan_Dec_y1": {
+    "regions": {
+     "NA_boreal": -0.021256356517790974,
+     "NA_temperate": -0.12179803594688171,
+     "SA_tropical": 0.46904302641603546,
+     "SA_temperate": 0.11904286400417136,
+     "N_Africa": 0.3077255977070953,
+     "S_Africa": 0.34483408380043534,
+     "Eurasia_boreal": -0.0261160103685669,
+     "Eurasia_temperate": 0.013517284598722888,
+     "Trop_Asia": 0.46413783679631027,
+     "Australia": -0.04842713557101008,
+     "Europe": -0.06075063697315765
+    },
+    "tropical_land": 1.5857405447198762,
+    "global_land": 1.4399525179453632,
+    "n_months": 12
+   }
+  },
+  "CT": {
+   "event_Jul_y0_Jun_y1": {
+    "regions": {
+     "NA_boreal": 0.2992254719406699,
+     "NA_temperate": -0.5669656077022579,
+     "SA_tropical": 0.30587439829883767,
+     "SA_temperate": 0.7668293078006806,
+     "N_Africa": 0.24780046204209963,
+     "S_Africa": 0.275467270418886,
+     "Eurasia_boreal": -0.29741910639505725,
+     "Eurasia_temperate": 0.542354017951276,
+     "Trop_Asia": 0.4902992831195689,
+     "Australia": 0.20827438221819128,
+     "Europe": -0.09985218298154676
+    },
+    "tropical_land": 1.3194414138793922,
+    "global_land": 2.171887696711348,
+    "n_months": 12
+   },
+   "lag_Jan_Dec_y1": {
+    "regions": {
+     "NA_boreal": 0.21215192695543564,
+     "NA_temperate": -0.2913680107919714,
+     "SA_tropical": 0.27699724975240086,
+     "SA_temperate": 0.357796816868248,
+     "N_Africa": 0.3001125222629953,
+     "S_Africa": 0.20541186439020018,
+     "Eurasia_boreal": -0.4042626896923209,
+     "Eurasia_temperate": 0.13196871529799362,
+     "Trop_Asia": 0.20691416397740425,
+     "Australia": -0.1225615029652644,
+     "Europe": 0.042896257513635766
+    },
+    "tropical_land": 0.9894358003830006,
+    "global_land": 0.916057313568757,
+    "n_months": 12
+   }
+  },
+  "JHU": {
+   "event_Jul_y0_Jun_y1": {
+    "regions": {
+     "NA_boreal": -0.10700863516090937,
+     "NA_temperate": -0.15975288828347106,
+     "SA_tropical": 0.5825937048636635,
+     "SA_temperate": 0.5013599835475254,
+     "N_Africa": 0.19711742284145697,
+     "S_Africa": 0.4884262466583247,
+     "Eurasia_boreal": -0.1663908505927801,
+     "Eurasia_temperate": 0.42949728754825306,
+     "Trop_Asia": 1.166802433228737,
+     "Australia": 0.4639046650071406,
+     "Europe": -0.43688118467039916
+    },
+    "tropical_land": 2.434939807592182,
+    "global_land": 2.959668184987541,
+    "n_months": 12
+   },
+   "lag_Jan_Dec_y1": {
+    "regions": {
+     "NA_boreal": -0.1740051862296194,
+     "NA_temperate": -0.021564913399657853,
+     "SA_tropical": 0.2401112252889697,
+     "SA_temperate": 0.38659295340320854,
+     "N_Africa": 0.4278817087244219,
+     "S_Africa": 0.3586455132193954,
+     "Eurasia_boreal": -0.13443618945934643,
+     "Eurasia_temperate": 0.018452661693637854,
+     "Trop_Asia": 0.5149208587291376,
+     "Australia": -0.002582460838687562,
+     "Europe": -0.18490412176456117
+    },
+    "tropical_land": 1.5415593059619246,
+    "global_land": 1.4291120493668983,
+    "n_months": 12
+   }
+  },
+  "LoFI": {
+   "event_Jul_y0_Jun_y1": {
+    "regions": {
+     "NA_boreal": 0.4015326150990834,
+     "NA_temperate": 0.28502124283099795,
+     "SA_tropical": 0.16545462041470788,
+     "SA_temperate": 0.37005959994546095,
+     "N_Africa": 0.12468885682324062,
+     "S_Africa": -0.0034757949326902314,
+     "Eurasia_boreal": 0.35898039977291507,
+     "Eurasia_temperate": 0.23009174481879047,
+     "Trop_Asia": 0.10608775978011295,
+     "Australia": 0.012272699601684131,
+     "Europe": 0.25987617213252573
+    },
+    "tropical_land": 0.39275544208537116,
+    "global_land": 2.3105899162868284,
+    "n_months": 12
+   },
+   "lag_Jan_Dec_y1": {
+    "regions": {
+     "NA_boreal": 0.20103802777531818,
+     "NA_temperate": 0.2289273613866411,
+     "SA_tropical": 0.36875843243376394,
+     "SA_temperate": 0.049166184838089697,
+     "N_Africa": 0.05329376802804454,
+     "S_Africa": -0.18051562355835069,
+     "Eurasia_boreal": 0.33736807206436764,
+     "Eurasia_temperate": 0.2469818643021982,
+     "Trop_Asia": 0.13404290572359565,
+     "Australia": -0.03698074510112777,
+     "Europe": 0.1664500785834028
+    },
+    "tropical_land": 0.37557948262705343,
+    "global_land": 1.5685303264759434,
+    "n_months": 12
+   }
+  },
+  "NIES": {
+   "event_Jul_y0_Jun_y1": {
+    "regions": {
+     "NA_boreal": -0.1339885514774457,
+     "NA_temperate": -0.03507295340546255,
+     "SA_tropical": 1.120460447950784,
+     "SA_temperate": 0.7308411446003358,
+     "N_Africa": -0.12423792369285373,
+     "S_Africa": -0.11402939579425575,
+     "Eurasia_boreal": -0.10942845031809609,
+     "Eurasia_temperate": 0.3512267886952921,
+     "Trop_Asia": 1.0903241171793325,
+     "Australia": 0.4231279010211974,
+     "Europe": -0.37002463948667913
+    },
+    "tropical_land": 1.9725172456430073,
+    "global_land": 2.829198485272149,
+    "n_months": 12
+   },
+   "lag_Jan_Dec_y1": {
+    "regions": {
+     "NA_boreal": -0.1743129820032285,
+     "NA_temperate": -0.2965182437262621,
+     "SA_tropical": 0.7868323019518147,
+     "SA_temperate": 0.5318694876621146,
+     "N_Africa": 0.0611953203395389,
+     "S_Africa": -0.10218803707818438,
+     "Eurasia_boreal": 0.028296245107936595,
+     "Eurasia_temperate": 0.2951937655242813,
+     "Trop_Asia": 0.4493260812458811,
+     "Australia": 0.09342078154968561,
+     "Europe": -0.2960626290743023
+    },
+    "tropical_land": 1.1951656664590506,
+    "global_land": 1.3770520914992759,
+    "n_months": 12
+   }
+  },
+  "OU": {
+   "event_Jul_y0_Jun_y1": {
+    "regions": {
+     "NA_boreal": 0.006996029261078311,
+     "NA_temperate": 0.06804605055212982,
+     "SA_tropical": 0.8845203569476627,
+     "SA_temperate": 0.7569533714089929,
+     "N_Africa": 0.11881283880501373,
+     "S_Africa": -0.14834502636262947,
+     "Eurasia_boreal": -0.10712084293896396,
+     "Eurasia_temperate": 0.266854614937191,
+     "Trop_Asia": 0.8282059899697138,
+     "Australia": 0.3855161907363159,
+     "Europe": -0.42954471856027865
+    },
+    "tropical_land": 1.6831941593597604,
+    "global_land": 2.6308948547562263,
+    "n_months": 12
+   },
+   "lag_Jan_Dec_y1": {
+    "regions": {
+     "NA_boreal": 0.011813935061772762,
+     "NA_temperate": 0.05859879219787996,
+     "SA_tropical": 0.6608757691540854,
+     "SA_temperate": 0.27101166377506747,
+     "N_Africa": 0.29090170127995785,
+     "S_Africa": -0.07054899917230129,
+     "Eurasia_boreal": 0.06305499682693318,
+     "Eurasia_temperate": 0.029053152811308672,
+     "Trop_Asia": 0.3186418507059372,
+     "Australia": 0.026852668871830687,
+     "Europe": -0.22212844209629423
+    },
+    "tropical_land": 1.1998703219676794,
+    "global_land": 1.438127089416178,
+    "n_months": 12
+   }
+  },
+  "TM5-4DVAR": {
+   "event_Jul_y0_Jun_y1": {
+    "regions": {
+     "NA_boreal": 0.09079494365308624,
+     "NA_temperate": -0.06218261640843464,
+     "SA_tropical": 0.8733805216508781,
+     "SA_temperate": 0.43334374695650013,
+     "N_Africa": 0.07090544862193204,
+     "S_Africa": 0.2346153534878571,
+     "Eurasia_boreal": -0.1304848601613334,
+     "Eurasia_temperate": 0.27696950219328575,
+     "Trop_Asia": 1.3813944901043964,
+     "Australia": 0.5505044830572929,
+     "Europe": -0.5088468667479891
+    },
+    "tropical_land": 2.5602958138650633,
+    "global_land": 3.2103941464074714,
+    "n_months": 12
+   },
+   "lag_Jan_Dec_y1": {
+    "regions": {
+     "NA_boreal": 0.06358669738378257,
+     "NA_temperate": -0.02056731990773529,
+     "SA_tropical": 0.6354388204292762,
+     "SA_temperate": 0.20802636724136678,
+     "N_Africa": 0.24465886802875855,
+     "S_Africa": 0.09304543271633897,
+     "Eurasia_boreal": -0.15119472332746653,
+     "Eurasia_temperate": -0.02023727443419442,
+     "Trop_Asia": 0.6794933448045102,
+     "Australia": 0.11467949885689208,
+     "Europe": -0.19730111145386683
+    },
+    "tropical_land": 1.6526364659788841,
+    "global_land": 1.6496286003376623,
+    "n_months": 12
+   }
+  },
+  "UT": {
+   "event_Jul_y0_Jun_y1": {
+    "regions": {
+     "NA_boreal": -0.20333830339241438,
+     "NA_temperate": -0.07979859605920475,
+     "SA_tropical": 0.7676953439384011,
+     "SA_temperate": 0.44290996694462015,
+     "N_Africa": 0.3703830778532937,
+     "S_Africa": 0.18151964181762625,
+     "Eurasia_boreal": 0.43966966672969887,
+     "Eurasia_temperate": 0.1829210356847371,
+     "Trop_Asia": 0.758892252617899,
+     "Australia": 0.16878205132635313,
+     "Europe": -0.4078361310634577
+    },
+    "tropical_land": 2.07849031622722,
+    "global_land": 2.6218000063975526,
+    "n_months": 12
+   },
+   "lag_Jan_Dec_y1": {
+    "regions": {
+     "NA_boreal": -0.14197858570050212,
+     "NA_temperate": 0.029637746763111948,
+     "SA_tropical": 0.3614790165197452,
+     "SA_temperate": 0.2500050854605932,
+     "N_Africa": 0.22216916188017533,
+     "S_Africa": 0.22567558973935337,
+     "Eurasia_boreal": 0.20958118459996583,
+     "Eurasia_temperate": 0.2301020223011288,
+     "Trop_Asia": 0.3731422693596107,
+     "Australia": 0.13727224663028065,
+     "Europe": -0.0574989181460211
+    },
+    "tropical_land": 1.1824660374988842,
+    "global_land": 1.8395868194074414,
+    "n_months": 12
+   }
+  },
+  "WOMBAT": {
+   "event_Jul_y0_Jun_y1": {
+    "regions": {
+     "NA_boreal": 0.01319847384800342,
+     "NA_temperate": -0.18550288902971662,
+     "SA_tropical": 1.017273147553441,
+     "SA_temperate": 0.39966699502348185,
+     "N_Africa": 0.5025580431770574,
+     "S_Africa": 0.18485720954599721,
+     "Eurasia_boreal": -0.19235645765515288,
+     "Eurasia_temperate": -0.03610173344042769,
+     "Trop_Asia": 0.8860558370209324,
+     "Australia": 0.2087199486909349,
+     "Europe": -0.04414422713272258
+    },
+    "tropical_land": 2.590744237297428,
+    "global_land": 2.754224347601829,
+    "n_months": 12
+   },
+   "lag_Jan_Dec_y1": {
+    "regions": {
+     "NA_boreal": -0.004996410152199921,
+     "NA_temperate": -0.14436433019433992,
+     "SA_tropical": 0.510346923745572,
+     "SA_temperate": 0.21398710558201514,
+     "N_Africa": 0.461228799860734,
+     "S_Africa": 0.195892256790786,
+     "Eurasia_boreal": -0.05433868349473897,
+     "Eurasia_temperate": 0.006171477389468438,
+     "Trop_Asia": 0.33608576153269676,
+     "Australia": 0.041714666216435145,
+     "Europe": -0.04818071448785668
+    },
+    "tropical_land": 1.5035537419297886,
+    "global_land": 1.5135468527885716,
+    "n_months": 12
+   }
+  }
+ },
+ "H1": {
+  "2009": {
+   "tropical_land_by_product": {
+    "CT2026": 0.29293999783507463,
+    "CAMS_surface": 0.5990269593243384,
+    "Jena_r57_v2025": 1.0853718052592143
+   },
+   "n_products": 3,
+   "n_positive": 3,
+   "H1": "consistent"
+  },
+  "2015": {
+   "tropical_land_by_product": {
+    "CT2026": 2.401417060283391,
+    "CAMS_surface": 1.8204304553093567,
+    "CAMS_satellite": 2.0346133290594937,
+    "Jena_r57_v2025": 2.033838410733802,
+    "MIP_LNLGOGIS_EnsMean": 2.137541967574463,
+    "this_project_2015_2020": 1.1937226820852394
+   },
+   "n_products": 6,
+   "n_positive": 6,
+   "H1": "consistent"
+  },
+  "2023": {
+   "tropical_land_by_product": {
+    "CT2026": 1.1674455706782836,
+    "CAMS_surface": 2.001726951724666,
+    "CAMS_satellite": 1.5762789460875442,
+    "Jena_r57_v2025": 1.6814381977743493
+   },
+   "n_products": 4,
+   "n_positive": 4,
+   "H1": "consistent"
+  }
+ },
+ "inputs_sha256": {
+  "enso_carbon/analysis/r1_regional_ct2026.json": "1477b87832c2c3550165971226482d59699f5e13b60e16fd6d0b3416fa538eee",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1979.zip": "d38b3ce19b7c02698b3ec20e70e36f203c1f0881fc3646a9cc88c123dcf3b220",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1980.zip": "53e9e3904e9f6f5301973537f40bc9ef4da18dcf4852263b9df60dfe5397a294",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1981.zip": "b4158944756d0a1db35f66cba709e32906b8aaf20d7d900767a25c758666e86e",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1982.zip": "d844fc1d4a123715bb4ac6ff21be8fbe2a11c509543d3e4152220681d10fd3aa",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1983.zip": "7923179a12464cfa4402e16c39e7b832dd4d956ff832bf3b10b8e5b431d17b8f",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1984.zip": "50dbdf5a6a4da454f26a110ff6a320164408c76e3d4353ba0c015dead8783b14",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1985.zip": "6665932328445fa00c67010f9fa70a44799b82c8aae9d00000b438de6a1cea60",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1986.zip": "196b7ae99b216bfe83ac62a4df38d37f9769fdec093b1734b227f576e13ca944",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1987.zip": "460e398bbf76093a4a1bc95238d8dfe7ad9c54263ec7bfa19d504b7c6d101f64",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1988.zip": "5ee0411c2f595acf895810aedfb21d1bb9b9129b229651ca1f14a03b70a3f372",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1989.zip": "690a87fc6ba2b86f2b9814004dbd751bd36d3dbe115502d04d6acec074b39951",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1990.zip": "2ebda18654ba98cd588ceb3098504b620e8883a30009fbea0dd05267f9c9345e",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1991.zip": "99c3f60823c5371b32d086f85ba7ff05ffa4cbfefea35a0c5e09bf11a6e1cea9",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1992.zip": "f86b7240a87c666f56c135411438507b3a7245df434f60fe899c44dc8aaa62c5",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1993.zip": "66106cc80e279ff66b35d2c9f2003a9f52a99d8a8f27717ea545e42d0c17eed4",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1994.zip": "1e134de4f182641c1e3e15ff449701485ae50f78d67c3ea24b82392476d4ecba",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1995.zip": "2407890b3f3db248f0da2860c3fb8d9ae37b1ecfe8770941586d0dbdda06fd17",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1996.zip": "e0cdd75d156ab844943582af5e7d3d7d3586b4d553303983810eabfb50e3c1fa",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1997.zip": "867232d373c3f310228b5ef131aeda682f0fdd6d93e74e7a8b23c068cda560ea",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1998.zip": "a4dbbfa3d5628f053de7a4d41a02ecce07f70e5fe7c9be98d21d5ebd3cbbddc5",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1999.zip": "4e97361fc66e14648080c0384a165b49e055bcdb8f51e2385930f785d7ef55a9",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2000.zip": "2073e168514fb2235025d2fd5afc72d840c9c0b7fe00f66fd513056e6ad2a5ab",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2001.zip": "ac44ffbdc8e2e8fb84a7859f31290081352b90535ce4f7e891cc7bbf51b1c7e7",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2002.zip": "744517df9503531a1a7ad3390cebc9d8595c416083bee870fb2eec3af140a7be",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2003.zip": "c394b02334232302ddf8f70129298d530c23616d2d1821257f41fe86a6b5e4ef",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2004.zip": "476927d7181dc4ae99f187467bd143961d77a023b35b7e60a40998495ecf752e",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2005.zip": "9817d49e3c0556eb93da0337bd318d3795af941c2802912628af1a75212777e0",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2006.zip": "a9b8948d72f7453d0df3a190fcd8455ed004f0fa55372a416aa31efb4bef00cb",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2007.zip": "049001fdc76572567c3340ef0b30883b8f12913d46ba7cdb8543c30f28ee3462",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2008.zip": "5940929ef9d381e1b472f535ba2f0b4d573f5b5466b1675988242ab688a61fe9",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2009.zip": "a81becfe5aff2b847eac2e4be66ad00beb3d7e25ee3a157de40b539a6e03515e",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2010.zip": "4b14a82ad31a26c9221f406415089cd48b7dd59da041aa3c79c1f9a396d28cc4",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2011.zip": "4f1ba0cbc1820323b572979f8ee2814c074ce21cea7c0604fee2028effb8eeda",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2012.zip": "6daa58c2dd055f196a80b0c890592eca4f30be0dbd99a9a159b993663ecf1fdd",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2013.zip": "d4aa18eaaf06b4780ef7591d7d5b6699f34a63511acb72342262e2fbb3599fc8",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2014.zip": "b9e391ec843fdd5df659b573c6deeb9e91870bf1dd346697d64e3a2695f9a803",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2015.zip": "012594f61bee3bd044346ac3fa7b3e9ceffd80bb52537a69822f83f7c91372e9",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2016.zip": "b283dc4e20d5f962da5df394a861898727f29f7dbc7ce8b6b68fb150c58a43c2",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2017.zip": "b7439cb493f3a3e16f46bfd92d1c17b7a8d45cba66e3a488a620961c8402a31a",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2018.zip": "b18702d85aea66d14144246722a24bc44d5cd9ae65caf9fba38b9686e8e2dfee",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2019.zip": "6ef23a8380ef4e8736f8aeb9b1e1917782dbdf381d0cc3903bfcb99e3c32b57e",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2020.zip": "f10f95a53fa7330592586cf3d33672178b5391cc293b5c118e01e43b0c0eb23c",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2021.zip": "4ff42df219b7d6dc8a8c718bdab77d2baa158119bfc3d25e42960c2f84c92cad",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2022.zip": "edc1798ee4e63dcf9b8bc9912f55c3eeb23b6d59fc310435e5b61e6ea302d284",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2023.zip": "0db08ca38a35d628376d2465e52ea9dbed08bf81fe7699f2217dbdbaf0fc6ea0",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2024.zip": "a999ed4eb51a83715aae0d78c9003478bc1ab067cebca4953ed8a53b34d1aef5",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2025.zip": "ae4ea6d9253af08b10f409650e979633757504545c1f9a4e1240b9bbc324d47a",
+  "enso_carbon/data/raw/enso_indices/oni.ascii.txt": "118c563331335c8649cdc2677e6be7ae89d1259d901345fcddbc2857af280f7f",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_satellite_latest_2015.zip": "1c9dcdd51ab3b2247708cf9402b82f651a784dde053311059f79344e990e1080",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_satellite_latest_2016.zip": "6c003070091c7429861d5c1fde85540510cbcc5c2d7aa24232e946ee25de63d4",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_satellite_latest_2017.zip": "5d938da6fc32b206db19df6548e0357487e08597365958549c6cbff555f78ebc",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_satellite_latest_2018.zip": "bbbbb52836d1254a311345ee7daf756311ff5de69443e746118418af168d4d52",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_satellite_latest_2019.zip": "c0129c012c149c5b1e558b13a2d4f5a987045a370dd2708eb13cadaef48b03c1",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_satellite_latest_2020.zip": "322e6c72134667522a7e186ab1c7446b32d1a36d6e1f016b963aee1f4acde51f",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_satellite_latest_2021.zip": "869fa3789dab963dcabb9908ba0fbce810e74142bd204261153245a1307e4aaf",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_satellite_latest_2022.zip": "c59a546cb881fc25b2e5c21fdfd259be42607823292d19c4d6e4ebecc2656e60",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_satellite_latest_2023.zip": "dea9e85ade857c923c8f9f7cfa2037910713e6b7334e879a34a5018f0c2e480b",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_satellite_latest_2024.zip": "3aaad37f691de2784b1b16ce66a5d97929c813c6484c731d8f1cb48da27382ee",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_satellite_latest_2025.zip": "d8d6f4d46a0334000a0fca1c685086873d3388bde7201de3a96eaf1e484223cd",
+  "gcb2d/data/validation/jena_carboscope/r57NnbetEXToc_v2025.flux.nc": "4e80658c213e0ba34331e4a1556a8939314bcf2965c6ad4842e5b8ee698a590e",
+  "enso_carbon/data/raw/oco2_v10mip/OCO-2-v10MIP.gridded_fluxes.LNLGOGIS.tar.gz": "b5ef17300542bdfb5ef5de26da8c5459faf96b7dfa44700c8db3591260c2a393",
+  "inversion_system/multiyear_2015_2020/oco_noind/y2015_orig.json": "5148aa96f787d51d8ff4521adcef9169fecf46d6112fd49b4ebb65a4843644ec",
+  "inversion_system/multiyear_2015_2020/oco_noind/y2016_orig.json": "b7eb6f05871bcc3e882e7eb06fb47220d6e45d1bbc25007f09303e29f362c8e8",
+  "inversion_system/multiyear_2015_2020/oco_noind/y2017_orig.json": "18f707c5916b19634a01503656d06759dd08e0a9349cc0501c4cdc70139c31ad",
+  "inversion_system/multiyear_2015_2020/oco_noind/y2018_orig.json": "1085fc22c4f8232c77a010e878c39f1c3c8a2cc7b00e0e79762abaa6d817a7b4",
+  "inversion_system/multiyear_2015_2020/oco_noind/y2019_orig.json": "d49ee3e2e1a5e3df6d6c2f83be8a951179a6a0cc806f00e348663ab0d2b32326",
+  "inversion_system/multiyear_2015_2020/oco_noind/y2020_orig.json": "a46da3b4ace1a697a0f673be445d72fb360a221f0c8b2c6d1071e215d369079d"
+ }
+}

@@ -1,0 +1,329 @@
+{
+ "design_sha256": "cc7c0c74e50c38cc75c63fb21a8c48f8bf7ce271f3e32e31a61149cc4df6409a",
+ "addendum8_sha256": "f0a97088c2f325bf35b4be8722cb9c7718eada41fe4b8108c7a019bb2750246f",
+ "script_sha256": "da2064a01ba84d4d9f8dfb908c8d208325bf7360e2e0ac3cd77579f9492d31b6",
+ "years": [
+  1980,
+  2024
+ ],
+ "events": [
+  1982,
+  1987,
+  1991,
+  1997,
+  2009,
+  2015,
+  2023
+ ],
+ "seaflux_meta": {
+  "products": [
+   "JENA_MLS",
+   "MPI_SOMFFN",
+   "CMEMS_FFNN",
+   "CSIR_ML6",
+   "JMA_MLR",
+   "NIES_FNN"
+  ],
+  "winds": [
+   "CCMP2",
+   "ERA5",
+   "JRA55",
+   "NCEP1",
+   "NCEP2"
+  ],
+  "first_month": "1990-01",
+  "last_month": "2019-12"
+ },
+ "sources": {
+  "GCB2025_GCB": {
+   "two_year_anomaly_PgC": {
+    "1982": 0.32703882329950806,
+    "1987": -0.06279115132659152,
+    "1991": 0.3433020885040512,
+    "1997": -0.08195177784985708,
+    "2009": -0.03236430107183885,
+    "2015": 0.35960337320860347,
+    "2023": 0.03889109783783473
+   },
+   "n_neutral_years": 25,
+   "years": [
+    1980,
+    2024
+   ]
+  },
+  "GCB2025_model_mean": {
+   "two_year_anomaly_PgC": {
+    "1982": 0.24099950532229308,
+    "1987": -0.08284581454652562,
+    "1991": 0.3072162181205087,
+    "1997": -0.07437542940595598,
+    "2009": -0.14244051980785777,
+    "2015": 0.354126635770978,
+    "2023": 0.0017419119044719267
+   },
+   "n_neutral_years": 25,
+   "years": [
+    1980,
+    2024
+   ]
+  },
+  "GCB2025_fco2_product_mean": {
+   "two_year_anomaly_PgC": {
+    "1991": 0.5938049907613907,
+    "1997": 0.08475698513563668,
+    "2009": 0.10222136773964419,
+    "2015": 0.26164175996675976,
+    "2023": -0.09654770811762825
+   },
+   "n_neutral_years": 21,
+   "years": [
+    1990,
+    2024
+   ]
+  },
+  "SeaFlux_v2021.04_mean": {
+   "two_year_anomaly_PgC": {
+    "1991": 0.7115081007179658,
+    "1997": -0.027523133178850356,
+    "2009": -0.07275800023125578,
+    "2015": 0.2246196811712906
+   },
+   "n_neutral_years": 19,
+   "years": [
+    1990,
+    2019
+   ],
+   "negated": true,
+   "mean_sink_PgC_yr": 2.0328039943432796
+  },
+  "CAMS_surface": {
+   "two_year_anomaly_PgC": {
+    "1982": -0.052963712336683955,
+    "1987": -0.07622949525383527,
+    "1991": 0.19298265035635453,
+    "1997": 0.04475758464856505,
+    "2009": 0.027310506505629384,
+    "2015": 0.4395596501259442,
+    "2023": 0.1638814655108103
+   },
+   "n_neutral_years": 25,
+   "years": [
+    1980,
+    2024
+   ],
+   "negated": true,
+   "mean_sink_PgC_yr": 1.5475197265106564
+  },
+  "CAMS_satellite": {
+   "two_year_anomaly_PgC": {
+    "2015": 0.17010866428395754,
+    "2023": 0.13386518442071793
+   },
+   "n_neutral_years": 5,
+   "years": [
+    2015,
+    2024
+   ],
+   "negated": true,
+   "mean_sink_PgC_yr": 2.1118240111816116
+  },
+  "CT2026": {
+   "two_year_anomaly_PgC": {
+    "2009": 0.40073188384906233,
+    "2015": 0.35830895061568224,
+    "2023": -0.5437494328876995
+   },
+   "n_neutral_years": 15,
+   "years": [
+    2000,
+    2024
+   ],
+   "negated": true,
+   "mean_sink_PgC_yr": 1.7182393291621936
+  },
+  "Jena_r57_v2025": {
+   "two_year_anomaly_PgC": {
+    "1982": 0.5464412783567121,
+    "1987": -0.09814870486189853,
+    "1991": 0.6046336337634579,
+    "1997": 0.5689452518884703,
+    "2009": 0.23889514291525105,
+    "2015": -0.05795168039681631,
+    "2023": -0.4038647556768993
+   },
+   "n_neutral_years": 25,
+   "years": [
+    1980,
+    2024
+   ],
+   "negated": true,
+   "mean_sink_PgC_yr": 1.7932003124859688
+  },
+  "MIP_LNLGOGIS_EnsMean": {
+   "two_year_anomaly_PgC": {
+    "2015": 0.17234504832715558
+   },
+   "definition": "(2015+2016) - 2 x mean(2017, 2018, 2020)",
+   "negated": true
+  }
+ },
+ "counts_positive_anomaly": {
+  "gcb_models": {
+   "1982": {
+    "n": 10,
+    "n_uptake_up": 10
+   },
+   "1987": {
+    "n": 10,
+    "n_uptake_up": 1
+   },
+   "1991": {
+    "n": 10,
+    "n_uptake_up": 10
+   },
+   "1997": {
+    "n": 10,
+    "n_uptake_up": 5
+   },
+   "2009": {
+    "n": 10,
+    "n_uptake_up": 0
+   },
+   "2015": {
+    "n": 10,
+    "n_uptake_up": 10
+   },
+   "2023": {
+    "n": 10,
+    "n_uptake_up": 6
+   }
+  },
+  "gcb_fco2_products": {
+   "1982": {
+    "n": 2,
+    "n_uptake_up": 2
+   },
+   "1987": {
+    "n": 2,
+    "n_uptake_up": 1
+   },
+   "1991": {
+    "n": 9,
+    "n_uptake_up": 9
+   },
+   "1997": {
+    "n": 9,
+    "n_uptake_up": 5
+   },
+   "2009": {
+    "n": 9,
+    "n_uptake_up": 7
+   },
+   "2015": {
+    "n": 9,
+    "n_uptake_up": 8
+   },
+   "2023": {
+    "n": 9,
+    "n_uptake_up": 5
+   }
+  },
+  "seaflux_products": {
+   "1982": {
+    "n": 0,
+    "n_uptake_up": 0
+   },
+   "1987": {
+    "n": 0,
+    "n_uptake_up": 0
+   },
+   "1991": {
+    "n": 6,
+    "n_uptake_up": 6
+   },
+   "1997": {
+    "n": 6,
+    "n_uptake_up": 3
+   },
+   "2009": {
+    "n": 6,
+    "n_uptake_up": 3
+   },
+   "2015": {
+    "n": 6,
+    "n_uptake_up": 5
+   },
+   "2023": {
+    "n": 0,
+    "n_uptake_up": 0
+   }
+  }
+ },
+ "check_GCB_vs_r1r2_global_max_abs": 0.0,
+ "inputs_sha256": {
+  "enso_carbon/data/raw/gcb2025/Global_Carbon_Budget_2025_v1.0.xlsx": "a928cf06c57576b66761d1fec8224c9a41a781eb63442afc03ba902858dd64a9",
+  "gcb2d/data/priors/ocean_seaflux/SeaFlux_v2021.04_fgco2_all_winds_products.nc": "1b3e255176dea31df6629ec9fdd6e582208fb5b324a17524fa7233cc7269a08d",
+  "gcb2d/data/priors/ocean_seaflux/SeaFlux_v2021.04_area_ocean.nc": "c4255a932dc689b61c869849f0eae1e56e885e1fe9c165402e05d9b8c54628eb",
+  "enso_carbon/data/raw/carbontracker/CT2026.flux1x1-monthly.nc": "74a245fc9946c9dcb9dd8005ccbeeb898922ef1eb90416738a9cd881a3f59c76",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1979.zip": "d38b3ce19b7c02698b3ec20e70e36f203c1f0881fc3646a9cc88c123dcf3b220",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1980.zip": "53e9e3904e9f6f5301973537f40bc9ef4da18dcf4852263b9df60dfe5397a294",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1981.zip": "b4158944756d0a1db35f66cba709e32906b8aaf20d7d900767a25c758666e86e",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1982.zip": "d844fc1d4a123715bb4ac6ff21be8fbe2a11c509543d3e4152220681d10fd3aa",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1983.zip": "7923179a12464cfa4402e16c39e7b832dd4d956ff832bf3b10b8e5b431d17b8f",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1984.zip": "50dbdf5a6a4da454f26a110ff6a320164408c76e3d4353ba0c015dead8783b14",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1985.zip": "6665932328445fa00c67010f9fa70a44799b82c8aae9d00000b438de6a1cea60",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1986.zip": "196b7ae99b216bfe83ac62a4df38d37f9769fdec093b1734b227f576e13ca944",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1987.zip": "460e398bbf76093a4a1bc95238d8dfe7ad9c54263ec7bfa19d504b7c6d101f64",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1988.zip": "5ee0411c2f595acf895810aedfb21d1bb9b9129b229651ca1f14a03b70a3f372",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1989.zip": "690a87fc6ba2b86f2b9814004dbd751bd36d3dbe115502d04d6acec074b39951",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1990.zip": "2ebda18654ba98cd588ceb3098504b620e8883a30009fbea0dd05267f9c9345e",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1991.zip": "99c3f60823c5371b32d086f85ba7ff05ffa4cbfefea35a0c5e09bf11a6e1cea9",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1992.zip": "f86b7240a87c666f56c135411438507b3a7245df434f60fe899c44dc8aaa62c5",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1993.zip": "66106cc80e279ff66b35d2c9f2003a9f52a99d8a8f27717ea545e42d0c17eed4",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1994.zip": "1e134de4f182641c1e3e15ff449701485ae50f78d67c3ea24b82392476d4ecba",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1995.zip": "2407890b3f3db248f0da2860c3fb8d9ae37b1ecfe8770941586d0dbdda06fd17",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1996.zip": "e0cdd75d156ab844943582af5e7d3d7d3586b4d553303983810eabfb50e3c1fa",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1997.zip": "867232d373c3f310228b5ef131aeda682f0fdd6d93e74e7a8b23c068cda560ea",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1998.zip": "a4dbbfa3d5628f053de7a4d41a02ecce07f70e5fe7c9be98d21d5ebd3cbbddc5",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_1999.zip": "4e97361fc66e14648080c0384a165b49e055bcdb8f51e2385930f785d7ef55a9",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2000.zip": "2073e168514fb2235025d2fd5afc72d840c9c0b7fe00f66fd513056e6ad2a5ab",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2001.zip": "ac44ffbdc8e2e8fb84a7859f31290081352b90535ce4f7e891cc7bbf51b1c7e7",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2002.zip": "744517df9503531a1a7ad3390cebc9d8595c416083bee870fb2eec3af140a7be",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2003.zip": "c394b02334232302ddf8f70129298d530c23616d2d1821257f41fe86a6b5e4ef",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2004.zip": "476927d7181dc4ae99f187467bd143961d77a023b35b7e60a40998495ecf752e",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2005.zip": "9817d49e3c0556eb93da0337bd318d3795af941c2802912628af1a75212777e0",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2006.zip": "a9b8948d72f7453d0df3a190fcd8455ed004f0fa55372a416aa31efb4bef00cb",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2007.zip": "049001fdc76572567c3340ef0b30883b8f12913d46ba7cdb8543c30f28ee3462",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2008.zip": "5940929ef9d381e1b472f535ba2f0b4d573f5b5466b1675988242ab688a61fe9",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2009.zip": "a81becfe5aff2b847eac2e4be66ad00beb3d7e25ee3a157de40b539a6e03515e",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2010.zip": "4b14a82ad31a26c9221f406415089cd48b7dd59da041aa3c79c1f9a396d28cc4",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2011.zip": "4f1ba0cbc1820323b572979f8ee2814c074ce21cea7c0604fee2028effb8eeda",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2012.zip": "6daa58c2dd055f196a80b0c890592eca4f30be0dbd99a9a159b993663ecf1fdd",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2013.zip": "d4aa18eaaf06b4780ef7591d7d5b6699f34a63511acb72342262e2fbb3599fc8",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2014.zip": "b9e391ec843fdd5df659b573c6deeb9e91870bf1dd346697d64e3a2695f9a803",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2015.zip": "012594f61bee3bd044346ac3fa7b3e9ceffd80bb52537a69822f83f7c91372e9",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2016.zip": "b283dc4e20d5f962da5df394a861898727f29f7dbc7ce8b6b68fb150c58a43c2",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2017.zip": "b7439cb493f3a3e16f46bfd92d1c17b7a8d45cba66e3a488a620961c8402a31a",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2018.zip": "b18702d85aea66d14144246722a24bc44d5cd9ae65caf9fba38b9686e8e2dfee",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2019.zip": "6ef23a8380ef4e8736f8aeb9b1e1917782dbdf381d0cc3903bfcb99e3c32b57e",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2020.zip": "f10f95a53fa7330592586cf3d33672178b5391cc293b5c118e01e43b0c0eb23c",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2021.zip": "4ff42df219b7d6dc8a8c718bdab77d2baa158119bfc3d25e42960c2f84c92cad",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2022.zip": "edc1798ee4e63dcf9b8bc9912f55c3eeb23b6d59fc310435e5b61e6ea302d284",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2023.zip": "0db08ca38a35d628376d2465e52ea9dbed08bf81fe7699f2217dbdbaf0fc6ea0",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2024.zip": "a999ed4eb51a83715aae0d78c9003478bc1ab067cebca4953ed8a53b34d1aef5",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_surface_latest_2025.zip": "ae4ea6d9253af08b10f409650e979633757504545c1f9a4e1240b9bbc324d47a",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_satellite_latest_2015.zip": "1c9dcdd51ab3b2247708cf9402b82f651a784dde053311059f79344e990e1080",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_satellite_latest_2016.zip": "6c003070091c7429861d5c1fde85540510cbcc5c2d7aa24232e946ee25de63d4",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_satellite_latest_2017.zip": "5d938da6fc32b206db19df6548e0357487e08597365958549c6cbff555f78ebc",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_satellite_latest_2018.zip": "bbbbb52836d1254a311345ee7daf756311ff5de69443e746118418af168d4d52",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_satellite_latest_2019.zip": "c0129c012c149c5b1e558b13a2d4f5a987045a370dd2708eb13cadaef48b03c1",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_satellite_latest_2020.zip": "322e6c72134667522a7e186ab1c7446b32d1a36d6e1f016b963aee1f4acde51f",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_satellite_latest_2021.zip": "869fa3789dab963dcabb9908ba0fbce810e74142bd204261153245a1307e4aaf",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_satellite_latest_2022.zip": "c59a546cb881fc25b2e5c21fdfd259be42607823292d19c4d6e4ebecc2656e60",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_satellite_latest_2023.zip": "dea9e85ade857c923c8f9f7cfa2037910713e6b7334e879a34a5018f0c2e480b",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_satellite_latest_2024.zip": "3aaad37f691de2784b1b16ce66a5d97929c813c6484c731d8f1cb48da27382ee",
+  "enso_carbon/data/raw/cams_inversion/cams_co2_surface_flux_monthly_satellite_latest_2025.zip": "d8d6f4d46a0334000a0fca1c685086873d3388bde7201de3a96eaf1e484223cd",
+  "gcb2d/data/validation/jena_carboscope/r57NnbetEXToc_v2025.flux.nc": "4e80658c213e0ba34331e4a1556a8939314bcf2965c6ad4842e5b8ee698a590e",
+  "enso_carbon/data/raw/oco2_v10mip/OCO-2-v10MIP.gridded_fluxes.LNLGOGIS.tar.gz": "b5ef17300542bdfb5ef5de26da8c5459faf96b7dfa44700c8db3591260c2a393"
+ }
+}

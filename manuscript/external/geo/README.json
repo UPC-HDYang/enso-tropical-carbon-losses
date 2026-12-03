@@ -1,0 +1,13 @@
+{
+  "note": "Map geometry for Figure 2.",
+  "transcom_land_weights_4x5.nc": {
+    "source": "Derived from NOAA CarbonTracker regions.nc (variable transcom_regions).",
+    "sha256": "33307f79e923ee6fcf193178a81f77ddbafd6e9e141a8438162067139f23f004",
+    "content": "fraction of each GEOS-Chem 4x5 box's land in the 11 TransCom land regions (from CarbonTracker regions.nc)"
+  },
+  "land_sea_mask_0.5deg.nc": {
+    "source": "External plotting input. Global-land-mask based 0.5 degree fractional mask, obtainable from the authors. Original redistribution terms were not established.",
+    "sha256": "24c24bd5a398ff668fad264897d2abeb129a07ebaeab69c201a365913956413d",
+    "content": "land fraction at 0.5 degree (global-land-mask), used for coastlines"
+  }
+}

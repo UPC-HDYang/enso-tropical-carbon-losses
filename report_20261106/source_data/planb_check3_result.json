@@ -1,0 +1,187 @@
+{
+ "addendum": "PLANB_ADDENDUM_1_CHECK3_20261107.md",
+ "files_found": [
+  "HEMCO_diagnostics.202309010000.nc",
+  "HEMCO_diagnostics.202310010000.nc"
+ ],
+ "time_units_found": [
+  "hours since 2023-09-01 00:00:00 GMT",
+  "hours since 2023-10-01 00:00:00 GMT"
+ ],
+ "months": {
+  "9": {
+   "new": "gcb2d/rundirs/pbdiag_check3_fy2023_m08segB_20261107/OutputDir/HEMCO_diagnostics.202309010000.nc",
+   "ref": "gcb2d/rundirs/fy2023_K11_prod_20261106_m09/OutputDir/HEMCO_diagnostics.202309010000.nc",
+   "EmisCO2_BalBiosph": {
+    "bitwise_identical_fraction": 1.0,
+    "max_cell_rel": 0.0,
+    "ref_zero_new_nonzero": 0,
+    "global_rel": 0.0
+   },
+   "EmisCO2_NetTerrExch": {
+    "bitwise_identical_fraction": 1.0,
+    "max_cell_rel": 0.0,
+    "ref_zero_new_nonzero": 0,
+    "global_rel": 0.0
+   },
+   "EmisCO2_BiomassBurn": {
+    "bitwise_identical_fraction": 1.0,
+    "max_cell_rel": 0.0,
+    "ref_zero_new_nonzero": 0,
+    "global_rel": 0.0
+   },
+   "EmisCO2_FossilFuel": {
+    "bitwise_identical_fraction": 1.0,
+    "max_cell_rel": 0.0,
+    "ref_zero_new_nonzero": 0,
+    "global_rel": 0.0
+   },
+   "EmisCO2_Ocean": {
+    "bitwise_identical_fraction": 1.0,
+    "max_cell_rel": 0.0,
+    "ref_zero_new_nonzero": 0,
+    "global_rel": 0.0
+   },
+   "EmisCO2_Ship": {
+    "bitwise_identical_fraction": 1.0,
+    "max_cell_rel": 0.0,
+    "ref_zero_new_nonzero": 0,
+    "global_rel": 0.0
+   },
+   "EmisCO2_Aviation": {
+    "bitwise_identical_fraction": 1.0,
+    "max_cell_rel": 0.0,
+    "ref_zero_new_nonzero": 0,
+    "global_rel": 0.0
+   },
+   "EmisCO2_CO2SurfCorr": {
+    "bitwise_identical_fraction": 1.0,
+    "max_cell_rel": 0.0,
+    "ref_zero_new_nonzero": 0,
+    "global_rel": 0.0
+   },
+   "EmisCO2_Total": {
+    "bitwise_identical_fraction": 1.0,
+    "max_cell_rel": 0.0,
+    "ref_zero_new_nonzero": 0,
+    "global_rel": 0.0
+   }
+  },
+  "10": {
+   "new": "gcb2d/rundirs/pbdiag_check3_fy2023_m08segB_20261107/OutputDir/HEMCO_diagnostics.202310010000.nc",
+   "ref": "gcb2d/rundirs/fy2023_K11_prod_20261106_m10/OutputDir/HEMCO_diagnostics.202310010000.nc",
+   "EmisCO2_BalBiosph": {
+    "bitwise_identical_fraction": 1.0,
+    "max_cell_rel": 0.0,
+    "ref_zero_new_nonzero": 0,
+    "global_rel": 0.0
+   },
+   "EmisCO2_NetTerrExch": {
+    "bitwise_identical_fraction": 1.0,
+    "max_cell_rel": 0.0,
+    "ref_zero_new_nonzero": 0,
+    "global_rel": 0.0
+   },
+   "EmisCO2_BiomassBurn": {
+    "bitwise_identical_fraction": 1.0,
+    "max_cell_rel": 0.0,
+    "ref_zero_new_nonzero": 0,
+    "global_rel": 0.0
+   },
+   "EmisCO2_FossilFuel": {
+    "bitwise_identical_fraction": 1.0,
+    "max_cell_rel": 0.0,
+    "ref_zero_new_nonzero": 0,
+    "global_rel": 0.0
+   },
+   "EmisCO2_Ocean": {
+    "bitwise_identical_fraction": 1.0,
+    "max_cell_rel": 0.0,
+    "ref_zero_new_nonzero": 0,
+    "global_rel": 0.0
+   },
+   "EmisCO2_Ship": {
+    "bitwise_identical_fraction": 1.0,
+    "max_cell_rel": 0.0,
+    "ref_zero_new_nonzero": 0,
+    "global_rel": 0.0
+   },
+   "EmisCO2_Aviation": {
+    "bitwise_identical_fraction": 1.0,
+    "max_cell_rel": 0.0,
+    "ref_zero_new_nonzero": 0,
+    "global_rel": 0.0
+   },
+   "EmisCO2_CO2SurfCorr": {
+    "bitwise_identical_fraction": 1.0,
+    "max_cell_rel": 0.0,
+    "ref_zero_new_nonzero": 0,
+    "global_rel": 0.0
+   },
+   "EmisCO2_Total": {
+    "bitwise_identical_fraction": 1.0,
+    "max_cell_rel": 0.0,
+    "ref_zero_new_nonzero": 0,
+    "global_rel": 0.0
+   }
+  }
+ },
+ "two_monthly_files": true,
+ "P2": {
+  "max_cell_rel": 0.0,
+  "max_global_rel": 0.0,
+  "ref_zero_new_nonzero": 0,
+  "all_bitwise_identical": true,
+  "verdict": "hypothesis holds"
+ },
+ "P1_restart": {
+  "SpeciesRst_CO2": {
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  "SpeciesRst_CO2R01": {
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  "SpeciesRst_CO2R02": {
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  "SpeciesRst_CO2R03": {
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  "SpeciesRst_CO2R04": {
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  "SpeciesRst_CO2R05": {
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  "SpeciesRst_CO2R06": {
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  "SpeciesRst_CO2R07": {
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  "SpeciesRst_CO2R08": {
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  "SpeciesRst_CO2R09": {
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  "SpeciesRst_CO2R10": {
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  },
+  "SpeciesRst_CO2R11": {
+   "bitwise_identical": true,
+   "max_abs_diff": 0.0
+  }
+ }
+}

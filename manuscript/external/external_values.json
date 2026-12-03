@@ -1,0 +1,29 @@
+{
+  "note": "Values quoted from external sources (not computed in this study); each entry gives its source. Entered 2026-11-08.",
+  "met_office_2027_mlo": {
+    "rise_ppm": 3.51,
+    "uncertainty_ppm": 0.52,
+    "level_ppm": 432.2,
+    "level_uncertainty_ppm": 0.5,
+    "rise_without_el_nino_ppm": 2.57,
+    "published_utc": "2026-11-06T09:46Z",
+    "source": "Met Office news release 'Strong El Nino drives 2027 CO2 rise towards record levels'",
+    "url": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/strong-el-nino-drives-2027-co-rise-towards-record-levels",
+    "uncertainty_meaning": "as stated by the Met Office (+/-), not reinterpreted here"
+  },
+  "this_study_frozen_forecast_file": {
+    "path": "enso_carbon/docs/R2_FORECAST_2027_FROZEN_20261106.md",
+    "mtime_utc": "2026-11-06T03:17:36Z",
+    "source": "Recorded modification time of the frozen forecast. Forecast values are in r2_forecast_2027.json."
+  },
+  "california_forest_protocol_natural_risk_buffer": {
+    "wildfire": [
+      0.02,
+      0.04
+    ],
+    "disease_and_insects": 0.03,
+    "other_catastrophic_events": 0.03,
+    "source": "Badgley, G. et al. (2022) California's forest carbon offsets buffer pool is severely undercapitalized. Front. For. Glob. Change 5, 930426, doi:10.3389/ffgc.2022.930426 (2015 U.S. Forest Projects protocol of the California Air Resources Board): \"projects must contribute between 2 and 4 percent of their credits to account for wildfire risks\", \"Disease and insect risk ... is fixed at 3 percent\", \"Other catastrophic risks ... like wind, ice, and flood events are also fixed at 3 percent\"",
+    "accessed": "2026-11-22"
+  }
+}
